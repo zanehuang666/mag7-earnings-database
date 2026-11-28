@@ -8,7 +8,7 @@ function renderMarketChart(){
   if(!qqq||qqq.points.length<2){box.innerHTML='<span class="muted">暂无行情快照</span>';return}
   const colors={QQQ:'#173f59',MSFT:'#268f74',AAPL:'#636b75',GOOGL:'#d29a24',AMZN:'#d26b36',NVDA:'#7756a8',META:'#2879a8',TSLA:'#b44949'};
   const focus=series[selectedTicker]?selectedTicker:null;
-  const visible=focus&&focus!=='QQQ'?['QQQ',focus]:['QQQ','MSFT','AAPL','GOOGL','AMZN','NVDA','META','TSLA'].filter(s=>series[s]);
+  const visible=focus&&focus!=='QQQ'?['QQQ',focus]:['QQQ',...Object.keys(series).filter(s=>s!=='QQQ')];
   const indexed={};for(const s of visible){const item=series[s],base=item.points[0].close;indexed[s]=item.points.map(p=>({...p,value:p.close/base*100}))}
   const W=1000,H=300,L=48,R=18,T=18,B=36,t0=dateOnly(qqq.points[0].date).getTime(),t1=dateOnly(qqq.points.at(-1).date).getTime();
   const values=visible.flatMap(s=>indexed[s].map(p=>p.value)),min=Math.floor(Math.min(...values)/10)*10,max=Math.ceil(Math.max(...values)/10)*10,span=max-min||1;
@@ -22,7 +22,7 @@ function renderMarketChart(){
   const years=[...new Set(qqq.points.map(p=>p.date.slice(0,4)))].map(year=>`<text x="${Math.max(L,x(year+'-01-01'))}" y="${H-10}" font-size="10" fill="#68736c">${year}</text>`).join('');
   box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="QQQ 与公司股价表现及 EPS 预期差">${grid}<line x1="${L}" y1="${y(100)}" x2="${W-R}" y2="${y(100)}" stroke="#68736c" stroke-opacity=".35" stroke-dasharray="4 4"/>${lines}${marks}${years}</svg><div class="chart-tip hidden" id="chartTip"></div>`;
   const tip=$('chartTip');box.querySelectorAll('.market-dot').forEach(dot=>{dot.onmouseenter=ev=>{const d=JSON.parse(decodeURIComponent(dot.dataset.tip)),cls=d.performance>=0?'positive':'negative',rel=d.relative>=0?'positive':'negative',result=d.result==='beat'?'超预期':d.result==='miss'?'低于预期':'符合预期';tip.innerHTML=`<strong>${esc(d.ticker)} · ${esc(d.quarter)}</strong><span class="tip-date">${d.date} 财报发布</span><div class="tip-grid"><span>收盘价</span><b>${d.currency==='USD'?'$':d.currency+' '}${d.close.toFixed(2)}</b><span>序列起点至今</span><b class="${cls}">${d.performance>=0?'+':''}${d.performance.toFixed(1)}%</b><span>相对 QQQ</span><b class="${rel}">${d.relative>=0?'+':''}${d.relative.toFixed(1)} pct</b><span>EPS 实际 / 预期</span><b>${d.actual} / ${d.consensus}</b><span>EPS 预期差</span><b>${result} ${d.surprise>=0?'+':''}${d.surprise}%</b></div>`;const rect=box.getBoundingClientRect();tip.style.left=`${Math.min(rect.width-130,Math.max(130,ev.clientX-rect.left))}px`;tip.style.top=`${ev.clientY-rect.top}px`;tip.classList.remove('hidden')};dot.onmouseleave=()=>tip.classList.add('hidden')});
-  $('marketTitle').textContent=focus?`${focus} 与 QQQ · 归一化表现`:'QQQ 与 Mag 7 · 归一化表现';
+  $('marketTitle').textContent=focus?`${focus} 与 QQQ · 归一化表现`:'QQQ 与全部公司 · 归一化表现';
   $('marketNote').innerHTML=`${qqq.points[0].date} 至 ${qqq.points.at(-1).date}，全部序列起点=100。圆点颜色表示该季度 EPS 相对市场一致预期的结果。`;
-  $('marketLegend').innerHTML=visible.map(s=>`<span class="line-key"><i style="background:${colors[s]||'#637d8d'}"></i>${s}</span>`).join('')+'<span><i style="background:#087052"></i>绿色＝超预期</span><span><i style="background:#b04c45"></i>红色＝低于预期</span><span><i style="background:#b87513"></i>橙色＝符合预期</span>';
+  $('marketLegend').innerHTML=(focus?visible:['QQQ','MSFT','AAPL','GOOGL','AMZN','NVDA','META','TSLA']).map(s=>`<span class="line-key"><i style="background:${colors[s]||'#637d8d'}"></i>${s}</span>`).join('')+(focus?'':'<span><i style="background:#637d8d"></i>其余公司</span>')+'<span><i style="background:#087052"></i>绿色＝超预期</span><span><i style="background:#b04c45"></i>红色＝低于预期</span><span><i style="background:#b87513"></i>橙色＝符合预期</span>';
 }
