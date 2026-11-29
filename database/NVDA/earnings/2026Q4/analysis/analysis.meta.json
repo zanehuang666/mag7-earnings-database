@@ -1,14 +1,12 @@
 {
-  "status": "generated_review_pending",
-  "source_digest": "dae29c51af4775fe5b5af5eaeeba9981fa19398331474120a49778fed44cd2ef",
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-29T09:23:12.918103+00:00",
   "cutoff": "2026-11-19T10:11:19.339698+00:00",
-  "generated_at": "2026-11-26T09:25:56.800741+00:00",
   "sources": [
-    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
-    "https://www.reuters.com/business/view-nvidia-earnings-beat-estimates-attention-turns-call-2026-11-17/",
-    "https://ca.investing.com/news/stock-market-news/nvidia-earnings-beat-estimates-attention-turns-to-call-4965206"
+    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
   ],
-  "rewrite_version": "market-analysis-20261126",
-  "model": "DeepSeek-V4.1-Flash",
-  "output_sha256": "711cf610a27b42791f8704219b3446466026d53a7ced13d11523b4bbfa700c92"
+  "historical_reconstruction": false,
+  "source_digest": "d6f6b06108f4c71ade629ad5ad13d8a8b1c7abad77a73ad63740b836af6bc425",
+  "output_sha256": "aa0395106792513f6d1c49a2ce20d0a73ec55aecb60f3aa9c9235a5fc7d3a663"
 }

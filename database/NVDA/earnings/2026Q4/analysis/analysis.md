@@ -1,27 +1,16 @@
-# NVDA 2026Q4 财报后市场分析
+# NVDA 2026Q4 财报后分析（资料有限草稿）
 
-## ① 主要结论
+资料截止：2026-11-19T10:11:19.339698+00:00。以下仅根据[公司或监管原件](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)可确认的项目整理。
 
-路透报道，英伟达在截至 2026 年 10 月 25 日的 2027 财年第三季度业绩超出华尔街预期，并给出高于分析师共识的第四季度收入指引，股价盘后一度上涨 2%。但路透同时指出，盘后反应相对温和，期权市场此前计入的波动更大，说明投资者更关注增长的资金来源、利润率的可持续性，以及公司在创始人黄仁勋离任后能否维持竞争地位。官方财报显示，该季度收入 1158 亿美元，同比增长 103%，GAAP 毛利率 74.8%，GAAP 摊薄每股收益 2.70 美元。
+## 已核事实
 
-## ② 核心业务变化及其机制
+- Fiscal 2027 Q3 ended October 25, 2026; this maps to calendar 2026Q4. [来源](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
+- Revenue was USD 115.8 billion, up 103% year over year. [来源](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
+- GAAP gross margin was 74.8%; GAAP diluted EPS was USD 2.70. [来源](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
+- Data Center revenue was USD 107.6 billion. [来源](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
 
-数据中心业务是绝对主体，该季度收入 1076 亿美元。路透报道，公司第四季度收入指引为 1260 亿至 1340 亿美元，高于 LSEG 汇编的分析师平均预期（略高于 1250 亿美元）。更关键的是，路透称该指引假设来自中国的数据中心芯片销售收入为零，意味着 AI 基础设施建设需求单独支撑了这份预测。路透还报道，临时 CEO 科莱特·克雷斯对投资者表示，公司预计 2028 财年收入增长 75%。
+## 初步判断与待核
 
-## ③ 这些变化如何改变增长、利润、现金流的预期
-
-收入指引上修直接抬高了增长预期，但结构上剔除了中国数据中心收入，增长来源更集中于中国以外的 AI 建设。Aptus Capital Advisors 的 David Wagner 对路透表示，本季报告强化了“特许经营权完好、需求未变”的判断，指引是看涨点，因为管理层在假设中国数据中心计算收入为零的情况下仍预计下一季度再上台阶。Futurum Equities 的 Shay Boloor 则指出，投资者真正关注的是增长如何融资、利润率能否持续，以及没有黄仁勋后公司能否保持竞争地位。这两类观点共同指向：增长预期被抬高，但利润率和现金流的质量需要后续验证。
-
-## ④ 市场如何定价，说明股价反应和具名机构分歧
-
-路透报道，英伟达股价在周二盘后上涨 2%，此前常规交易时段下跌 0.5%，为过去 15 个交易日中的第 12 次下跌，当月累计下跌 25%。机构分歧明显：Aptus 的 Wagner 认为指引在零中国收入假设下仍强劲，是需求未失的证据；Futurum 的 Boloor 认为盘后反应温和，说明市场在等待融资、利润率和竞争地位的答案；D.A. Davidson 的 Gil Luria 对路透表示，投资者更关注 2027 年指引和 CEO 搜寻，而非本季业绩本身。Ocean Park Asset Management 的 James St. Aubin 则把焦点放在领导层过渡，认为公司已成熟到不一定需要创始人掌舵，但继任者能否延续势头是关键问题。
-
-## ⑤ 下一季最重要的业务验证点
-
-下一季度最核心的验证点是第四季度收入能否落在 1260 亿至 1340 亿美元指引区间内，尤其是在中国数据中心收入假设为零的前提下。其次，GAAP 毛利率能否维持在 74.8% 附近，将检验增长融资和利润率可持续性的市场担忧。第三，CEO 搜寻进展将影响投资者对公司治理和竞争地位的判断。路透报道称，公司未在电话会上回答有关黄仁勋辞职的问题，也不计划让其复职。
-
-## 来源
-
-- [原始资料 1](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
-- [原始资料 2](https://www.reuters.com/business/view-nvidia-earnings-beat-estimates-attention-turns-call-2026-11-17/)
-- [原始资料 3](https://ca.investing.com/news/stock-market-news/nvidia-earnings-beat-estimates-attention-turns-to-call-4965206)
+本季已披露数据可用于观察业务规模及利润变化，但资料包缺少完整分部、指引和可靠市场共识，相关差异待核。
+无同期 Preview；不能事后补写预测再声称判断得到验证。
+现金流与利润差异的原因需回到原始财报附注核对。

@@ -1,6 +1,6 @@
 {
   "limit_rmb": 30.0,
-  "spent_rmb_estimate": 14.100648,
+  "spent_rmb_estimate": 14.207176,
   "reserved_rmb": 0,
   "calls": [
     {
@@ -4580,6 +4580,34 @@
       "input_tokens": 402,
       "output_tokens": 2596,
       "cost_rmb": 0.021572
+    },
+    {
+      "item": "MU/2026Q3/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 438,
+      "output_tokens": 3000,
+      "cost_rmb": 0.024876
+    },
+    {
+      "item": "MU/2026Q2/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 2247,
+      "output_tokens": 3000,
+      "cost_rmb": 0.028494
+    },
+    {
+      "item": "NVDA/2026Q3/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 2150,
+      "output_tokens": 3000,
+      "cost_rmb": 0.0283
+    },
+    {
+      "item": "NVDA/2026Q4/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 429,
+      "output_tokens": 3000,
+      "cost_rmb": 0.024858
     }
   ],
   "failed_items": [],
@@ -4650,7 +4678,11 @@
     "GOOGL/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "META/2026Q3/analysis": "JSONDecodeError('Unterminated string starting at: line 13 column 15 (char 917)')",
     "META/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-    "MSFT/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+    "MSFT/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "MU/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "MU/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "NVDA/2026Q3/analysis": "JSONDecodeError('Unterminated string starting at: line 13 column 15 (char 907)')",
+    "NVDA/2026Q4/analysis": "JSONDecodeError('Unterminated string starting at: line 1 column 700 (char 699)')"
   },
   "selected_model": "DeepSeek-V4.1-Flash",
   "fallback_items": [
@@ -4718,7 +4750,11 @@
     "GOOGL/2026Q2/analysis",
     "META/2026Q3/analysis",
     "META/2026Q2/analysis",
-    "MSFT/2026Q2/analysis"
+    "MSFT/2026Q2/analysis",
+    "MU/2026Q3/analysis",
+    "MU/2026Q2/analysis",
+    "NVDA/2026Q3/analysis",
+    "NVDA/2026Q4/analysis"
   ],
   "reconciliation_adjustments": [
     {
