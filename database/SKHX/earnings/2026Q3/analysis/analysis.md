@@ -1,36 +1,13 @@
-# SKHX 2026Q3 财报后市场分析
+# SKHX 2026Q3 财报后分析（资料有限草稿）
 
-## 一、主要结论
+资料截止：2026-11-19T05:59:23.950711+00:00。以下仅根据[公司或监管原件](https://news.skhynix.com/en/q3-2026-business-results/)可确认的项目整理。
 
-SK hynix 2026年第三季度营收首次突破100万亿韩元，营业利润创历史新高。公司官方数据显示，第三季度营收为104.6155万亿韩元，营业利润为83.3338万亿韩元，营业利润率80%，净利润39.7756万亿韩元，净利率38%。首席执行官Kwak Noh-Jung在财报说明会上表示，公司已停止对Solidigm IPO的审查，并将把Kioxia投资的大部分收益通过特别股息返还股东。
+## 已核事实
 
-## 二、核心业务变化及其机制
+- PRESS SK hynix Announces 3Q26 Financial Results ▪ Reports revenues of 104.6155 trillion won, operating profit of 83.3338 trillion won, net profit of 39.7756 trillion won; Quarterly sales surpass 100 trillion won for the first time ▪ CEO Kwak Noh-Jung explains the background to the decision to discontinue the review of Solidigm IPO, as well as the company’s shareholder return policy ▪ Sales of HBM4 and high-value-added server products expanded; HBM4 expected to be the mainstream product from the fourth quarter ▪ Long-term agreements secured for more than 50% of 2027~2028 production capacity; A structure that reflects market conditions and ensures stable profitability ▪ Most of the gains from the Kioxia investment to be shared with shareholders, with approximately 100 trillion won in shareholder returns to be executed this year Seoul, Octob [来源](https://news.skhynix.com/en/q3-2026-business-results/)
 
-高附加值产品是本季度业绩的主要驱动力。公司官方披露，DRAM业务受服务器DDR5销售大幅增长以及HBM4出货正式启动推动；NAND方面，321层TLC eSSD销售扩大，面向数据中心的高附加值产品全面增长。据Investing.com的财报电话会议记录，DRAM位出货量环比增长约10%，服务器DDR5出货量环比增长超过40%，DRAM平均售价环比上涨高20%区间。
+## 初步判断与待核
 
-公司同时披露，目前已与14家主要客户签署长期协议，覆盖2027至2028年总产能的50%以上。这些协议引入了反映市场状况的价格机制，在约定价格区间内可灵活调整，从而在需求可见性提升的同时保留价格弹性。公司还决定停止Solidigm IPO审查，理由是当前金融市场条件无法实现原定目标。
-
-## 三、这些变化如何改变增长、利润、现金流的预期
-
-营收和营业利润的环比增速分别为32%和38%，同比增速分别为328%和632%。营业利润率从上一季度的76%提升至80%。据Investing.com记录，EBITDA达到87.7万亿韩元，利润率84%；净利润低于营业利润，主要受外汇损失和投资资产估值损失等非经营性项目拖累。
-
-资产负债表结构方面，公司官方数据显示，截至第三季度末，现金及现金等价物为114.5万亿韩元，环比增加26.5万亿韩元；借款减少2.8万亿韩元至15.8万亿韩元；净现金增至98.7万亿韩元。公司预计第四季度HBM4在出货量和营收上均将超过HBM3E，成为主流产品。随着Yongin一期全面投产以及国内外基础设施投资提速，2027年投资预计将显著增加，但公司表示将在权衡客户需求、产品竞争力、盈利能力和投资效率后灵活调整投资规模与时机。
-
-## 四、市场如何定价
-
-据Investing.com报道，SK hynix股价在常规交易时段上涨1.92%至145.36美元，盘后进一步上涨6.11%至154.24美元，较前一交易日收盘价142.62美元高出约8.1%。该报道称，市场反应表明投资者关注三个因素：创纪录的盈利能力、HBM4的快速放量以及长期需求可见性。
-
-股东回报方面，公司官方披露2026财年股东回报总额约为100万亿韩元，包括300亿韩元以上的现金股息和600亿韩元以上的回购与注销（含8月宣布的400亿韩元）。其中8月宣布的400亿韩元回购已于上周完成，股份将很快注销。董事会已决议第三季度现金股息14万亿韩元及200亿韩元回购，其中100亿韩元用于股东回报并全额注销，其余约100亿韩元用于员工补偿，不计入股东回报总额。第三季度每股股息为20000韩元，由反映盈利改善的10000韩元股息和分享Kioxia投资收益的10000韩元特别股息构成。在所给资料中，未提供具名研究机构的评级或目标价，因此无法呈现机构间的具体分歧。
-
-## 五、下一季最重要的业务验证点
-
-据Investing.com的会议记录，公司对第四季度的指引为：DRAM出货量环比增长中20%区间，NAND出货量环比增长中个位数百分比。最重要的验证点是HBM4能否在出货量和营收上双双超越HBM3E，从而确立其主流产品地位。
-
-第二个验证点是NAND业务中321层工艺的产能占比。公司官方表示，第四季度将把321层工艺提升至国内产能的一半以上，以增加高性能、高容量eSSD的供应。这一目标的达成情况将直接影响NAND业务的利润率和产品组合优化进度。
-
-## 来源
-
-- [原始资料 1](https://news.skhynix.com/en/q3-2026-business-results/)
-- [原始资料 2](https://www.reuters.com/world/asia-pacific/sk-hynix-q3-profit-jumps-more-than-7-fold-beats-forecasts-2026-10-27/)
-- [原始资料 3](https://ng.investing.com/news/stock-market-news/earnings-call-transcript-sk-hynix-posts-record-q3-2026-results-shares-jump-after-hours-93CH-2761696)
-- [原始资料 4](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-sk-hynix-posts-record-q3-2026-results-shares-jump-after-hours-93CH-4935915)
+本季已披露数据可用于观察业务规模及利润变化，但资料包缺少完整分部、指引和可靠市场共识，相关差异待核。
+无同期 Preview；不能事后补写预测再声称判断得到验证。
+现金流与利润差异的原因需回到原始财报附注核对。

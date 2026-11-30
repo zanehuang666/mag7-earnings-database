@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T09:23:13.134960+00:00",
+  "generated_at": "2026-11-30T10:33:51.464418+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -5188,16 +5188,17 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "source_limited_deterministic",
           "path": "database/ORCL/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q2/materials/analysis.json",
-          "summary": "Oracle 2026财年第四季度总营收192亿美元，同比增长21%；云收入（IaaS加SaaS）99亿美元，同比增长47%，其中云基础设施58亿美元，同比大增93%，云应用41亿美元，同比增长10%。GAAP每股收益1.45美元，非GAAP每股收益2.11美元。剩余履约义务（RPO）从553亿美元增至638…",
+          "summary": "资料截止：2026-06-10T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
           "cutoff": "2026-06-10T23:59:59",
-          "generated_at": "2026-11-26T09:39:44.615130+00:00",
+          "generated_at": "2026-11-30T10:33:26.382165+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261120134321.md",
-            "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261126T093944614625Z.md"
+            "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261126T093944614625Z.md",
+            "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261130T103326381290Z.md"
           ]
         }
       }
@@ -5228,17 +5229,18 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "source_limited_deterministic",
           "path": "database/ORCL/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
-          "summary": "路透社报道，甲骨文（Oracle）2027财年第一季度营收超出华尔街预期，并上调全年利润指引，主要受企业AI支出推动的云服务需求提振。公司官方数据显示，截至2026年8月31日的季度总营收为193.45亿美元，同比增长30%；云收入为116.07亿美元，同比增长62%。路透社指出，这一业绩表明甲骨文在数据中心…",
+          "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
           "cutoff": "2026-11-19T12:00:00+08:00",
-          "generated_at": "2026-11-26T09:26:37.757957+00:00",
+          "generated_at": "2026-11-30T10:33:20.913807+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261120130640.md",
-            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261126T092637757501Z.md"
+            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261126T092637757501Z.md",
+            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T103320910621Z.md"
           ]
         }
       }
@@ -5492,17 +5494,18 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "source_limited_deterministic",
           "path": "database/SKHX/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/SKHX/earnings/2026Q2/materials/analysis.json",
-          "summary": "SK hynix 于 2026 年 7 月 29 日公布 2026 年第二季度业绩，营收 79.3187 万亿韩元，营业利润 60.5426 万亿韩元，净利润 93.9226 万亿韩元，均创公司单季历史新高（公司原文）。但 Reuters 报道，营业利润低于 LSEG SmartEstimate 的 64 万…",
+          "summary": "资料截止：2026-11-19T05:59:14.885795+00:00。以下仅根据公司或监管原件可确认的项目整理。",
           "cutoff": "2026-11-19T05:59:14.885795+00:00",
-          "generated_at": "2026-11-26T09:28:00.681123+00:00",
+          "generated_at": "2026-11-30T10:33:51.169272+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261119170730.md",
             "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261120133319.md",
-            "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261126T092800680541Z.md"
+            "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261126T092800680541Z.md",
+            "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261130T103351168359Z.md"
           ]
         }
       }
@@ -5533,17 +5536,18 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "source_limited_deterministic",
           "path": "database/SKHX/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/SKHX/earnings/2026Q3/materials/analysis.json",
-          "summary": "SK hynix 2026年第三季度营收首次突破100万亿韩元，营业利润创历史新高。公司官方数据显示，第三季度营收为104.6155万亿韩元，营业利润为83.3338万亿韩元，营业利润率80%，净利润39.7756万亿韩元，净利率38%。首席执行官Kwak Noh-Jung在财报说明会上表示，公司已停止对So…",
+          "summary": "资料截止：2026-11-19T05:59:23.950711+00:00。以下仅根据公司或监管原件可确认的项目整理。",
           "cutoff": "2026-11-19T05:59:23.950711+00:00",
-          "generated_at": "2026-11-26T09:27:35.430701+00:00",
+          "generated_at": "2026-11-30T10:33:50.508724+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261120124804.md",
-            "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261126T092735430212Z.md"
+            "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261126T092735430212Z.md",
+            "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261130T103350507736Z.md"
           ]
         }
       }

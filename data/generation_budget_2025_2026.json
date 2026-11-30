@@ -1,6 +1,6 @@
 {
   "limit_rmb": 30.0,
-  "spent_rmb_estimate": 14.207176,
+  "spent_rmb_estimate": 14.307272000000001,
   "reserved_rmb": 0,
   "calls": [
     {
@@ -4608,6 +4608,34 @@
       "input_tokens": 429,
       "output_tokens": 3000,
       "cost_rmb": 0.024858
+    },
+    {
+      "item": "ORCL/2026Q3/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 511,
+      "output_tokens": 3000,
+      "cost_rmb": 0.025022
+    },
+    {
+      "item": "ORCL/2026Q2/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 513,
+      "output_tokens": 3000,
+      "cost_rmb": 0.025026
+    },
+    {
+      "item": "SKHX/2026Q3/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 518,
+      "output_tokens": 3000,
+      "cost_rmb": 0.025036
+    },
+    {
+      "item": "SKHX/2026Q2/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 506,
+      "output_tokens": 3000,
+      "cost_rmb": 0.025012
     }
   ],
   "failed_items": [],
@@ -4682,7 +4710,11 @@
     "MU/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "MU/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "NVDA/2026Q3/analysis": "JSONDecodeError('Unterminated string starting at: line 13 column 15 (char 907)')",
-    "NVDA/2026Q4/analysis": "JSONDecodeError('Unterminated string starting at: line 1 column 700 (char 699)')"
+    "NVDA/2026Q4/analysis": "JSONDecodeError('Unterminated string starting at: line 1 column 700 (char 699)')",
+    "ORCL/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "ORCL/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "SKHX/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "SKHX/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "selected_model": "DeepSeek-V4.1-Flash",
   "fallback_items": [
@@ -4754,7 +4786,11 @@
     "MU/2026Q3/analysis",
     "MU/2026Q2/analysis",
     "NVDA/2026Q3/analysis",
-    "NVDA/2026Q4/analysis"
+    "NVDA/2026Q4/analysis",
+    "ORCL/2026Q3/analysis",
+    "ORCL/2026Q2/analysis",
+    "SKHX/2026Q3/analysis",
+    "SKHX/2026Q2/analysis"
   ],
   "reconciliation_adjustments": [
     {

@@ -1,15 +1,12 @@
 {
-  "status": "generated_review_pending",
-  "source_digest": "f4970efa8717b9830dedf726e3df3b4c20d50faf127ff0b0d7e5d0eb80aff768",
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-30T10:33:50.508724+00:00",
   "cutoff": "2026-11-19T05:59:23.950711+00:00",
-  "generated_at": "2026-11-26T09:27:35.430701+00:00",
   "sources": [
-    "https://news.skhynix.com/en/q3-2026-business-results/",
-    "https://www.reuters.com/world/asia-pacific/sk-hynix-q3-profit-jumps-more-than-7-fold-beats-forecasts-2026-10-27/",
-    "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-sk-hynix-posts-record-q3-2026-results-shares-jump-after-hours-93CH-2761696",
-    "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-sk-hynix-posts-record-q3-2026-results-shares-jump-after-hours-93CH-4935915"
+    "https://news.skhynix.com/en/q3-2026-business-results/"
   ],
-  "rewrite_version": "market-analysis-20261126",
-  "model": "DeepSeek-V4.1-Flash",
-  "output_sha256": "6d6ac35e1b2edabcacceb6ce5800e975473d1ae5c07415fba58103197b22d45c"
+  "historical_reconstruction": false,
+  "source_digest": "121fded4f94d28992d74aa8567b119635026c07a91b814f8cebe656ab14744b6",
+  "output_sha256": "3febdba5510818546ea3910554df241294b7d55553a2d0a0a36bd1e80d7c2b1c"
 }
