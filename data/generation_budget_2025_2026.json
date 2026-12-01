@@ -1,6 +1,6 @@
 {
   "limit_rmb": 30.0,
-  "spent_rmb_estimate": 14.307272000000001,
+  "spent_rmb_estimate": 14.357368000000001,
   "reserved_rmb": 0,
   "calls": [
     {
@@ -4636,6 +4636,20 @@
       "input_tokens": 506,
       "output_tokens": 3000,
       "cost_rmb": 0.025012
+    },
+    {
+      "item": "SMSN/2026Q3/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 523,
+      "output_tokens": 3000,
+      "cost_rmb": 0.025046
+    },
+    {
+      "item": "SMSN/2026Q2/analysis",
+      "model": "DeepSeek-V4.1-Flash",
+      "input_tokens": 525,
+      "output_tokens": 3000,
+      "cost_rmb": 0.02505
     }
   ],
   "failed_items": [],
@@ -4714,7 +4728,9 @@
     "ORCL/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "ORCL/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "SKHX/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-    "SKHX/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+    "SKHX/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "SMSN/2026Q3/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+    "SMSN/2026Q2/analysis": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "selected_model": "DeepSeek-V4.1-Flash",
   "fallback_items": [
@@ -4790,7 +4806,9 @@
     "ORCL/2026Q3/analysis",
     "ORCL/2026Q2/analysis",
     "SKHX/2026Q3/analysis",
-    "SKHX/2026Q2/analysis"
+    "SKHX/2026Q2/analysis",
+    "SMSN/2026Q3/analysis",
+    "SMSN/2026Q2/analysis"
   ],
   "reconciliation_adjustments": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T10:33:51.464418+00:00",
+  "generated_at": "2026-12-01T04:11:25.237662+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -5765,17 +5765,18 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "source_limited_deterministic",
           "path": "database/SMSN/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/SMSN/earnings/2026Q2/materials/analysis.json",
-          "summary": "三星电子2026年第二季度营收171.5万亿韩元，营业利润89.5万亿韩元，双双创下历史新高，普通股与优先股每股收益增长52%至10,849韩元。设备解决方案（DS）部门是利润核心，营收127.5万亿韩元、营业利润89.2万亿韩元；移动体验（MX）与网络业务则录得营业亏损0.7万亿韩元。业绩预告阶段，路透社报…",
+          "summary": "资料截止：2026-11-19T05:58:29.318383+00:00。以下仅根据公司或监管原件可确认的项目整理。",
           "cutoff": "2026-11-19T05:58:29.318383+00:00",
-          "generated_at": "2026-11-26T09:40:11.404989+00:00",
+          "generated_at": "2026-12-01T04:11:24.959088+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261119170730.md",
             "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261120132400.md",
-            "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261126T094011404457Z.md"
+            "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261126T094011404457Z.md",
+            "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261201T041124958365Z.md"
           ]
         }
       }
@@ -5806,17 +5807,18 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "source_limited_deterministic",
           "path": "database/SMSN/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/SMSN/earnings/2026Q3/materials/analysis.json",
-          "summary": "三星电子2026年第三季度营业利润达到107.4万亿韩元（约801.7亿美元），成为全球首家季度营业利润突破100万亿韩元的科技公司，略高于LSEG SmartEstimate调查的106.1万亿韩元预期。公司官方数据显示，当季合并营收195.3万亿韩元，环比增长14%，创历史新高。这标志着三星连续第四个季度…",
+          "summary": "资料截止：2026-11-19T05:58:31.328454+00:00。以下仅根据公司或监管原件可确认的项目整理。",
           "cutoff": "2026-11-19T05:58:31.328454+00:00",
-          "generated_at": "2026-11-26T09:28:21.206193+00:00",
+          "generated_at": "2026-12-01T04:11:21.030142+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261120123828.md",
-            "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261126T092821205707Z.md"
+            "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261126T092821205707Z.md",
+            "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261201T041121029424Z.md"
           ]
         }
       }
