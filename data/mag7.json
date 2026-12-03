@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T23:21:44+00:00",
+  "generated_at": "2026-12-03T16:03:54+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -41,7 +41,7 @@
   "calendar": {
     "formal": {
       "label": "正式日历",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "message": "历史日期来自 Nasdaq 日历并由最近四季接口自动校准；未来日期明确标记为预计，最终以公司 IR 为准。",
       "events": [
         {
@@ -5946,25 +5946,23 @@
           "ticker": "META",
           "company": "Meta",
           "date": "2027-01-27",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
+          "fiscal_period": "Dec/2026",
+          "status": "estimated",
+          "date_confidence": "estimated",
           "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-01-27"
           },
           "ir_source": {
             "label": "Meta IR",
             "url": "https://investor.atmeta.com/"
           },
           "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 91
+            "eps": "$8.14",
+            "analyst_count": "11",
+            "session": "time-not-supplied"
           },
-          "date_range": {
-            "from": "2027-01-20",
-            "to": "2027-02-03"
-          },
+          "date_range": {},
           "preview": {
             "verdict": "Meta 财报前检查清单（简版）",
             "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
@@ -5997,25 +5995,23 @@
           "ticker": "MSFT",
           "company": "Microsoft",
           "date": "2027-01-27",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
+          "fiscal_period": "Dec/2026",
+          "status": "estimated",
+          "date_confidence": "estimated",
           "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-01-27"
           },
           "ir_source": {
             "label": "Microsoft IR",
             "url": "https://www.microsoft.com/en-us/Investor/"
           },
           "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 91
+            "eps": "$4.86",
+            "analyst_count": "14",
+            "session": "time-not-supplied"
           },
-          "date_range": {
-            "from": "2027-01-20",
-            "to": "2027-02-03"
-          },
+          "date_range": {},
           "preview": {
             "verdict": "Microsoft 财报前检查清单（简版）",
             "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
@@ -6048,25 +6044,23 @@
           "ticker": "TSLA",
           "company": "Tesla",
           "date": "2027-01-27",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
+          "fiscal_period": "Dec/2026",
+          "status": "estimated",
+          "date_confidence": "estimated",
           "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-01-27"
           },
           "ir_source": {
             "label": "Tesla IR",
             "url": "https://ir.tesla.com/"
           },
           "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 92
+            "eps": "$0.24",
+            "analyst_count": "11",
+            "session": "time-not-supplied"
           },
-          "date_range": {
-            "from": "2027-01-20",
-            "to": "2027-02-03"
-          },
+          "date_range": {},
           "preview": {
             "verdict": "Tesla 财报前检查清单（简版）",
             "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
@@ -13279,8 +13273,8 @@
   },
   "sync": {
     "reported_count": 138,
-    "projected_count": 28,
-    "estimated_count": 0,
+    "projected_count": 25,
+    "estimated_count": 3,
     "confirmed_count": 0,
     "source": "Nasdaq public earnings endpoints",
     "errors": [],
@@ -13294,25 +13288,132 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "46993669792",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/46993669792"
+      "run_id": "47145854188",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/47145854188"
     },
     "source_check": {
-      "checked_at": "2026-12-02T23:21:44+00:00",
+      "checked_at": "2026-12-03T16:03:54+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
-      "future_observed": 0
+      "future_observed": 3
     },
     "audit": {
-      "previous_generated_at": "2026-12-02T11:59:06+00:00",
-      "current_generated_at": "2026-12-02T23:21:44+00:00",
+      "previous_generated_at": "2026-12-02T23:21:44+00:00",
+      "current_generated_at": "2026-12-03T16:03:54+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 0,
+      "content_change_count": 12,
       "date_changes": [],
-      "status_changes": [],
-      "field_changes": [],
+      "status_changes": [
+        {
+          "id": "meta-2027-01-27",
+          "ticker": "META",
+          "date": "2027-01-27",
+          "fiscal_period": "Dec/2026",
+          "from": "projected",
+          "to": "estimated"
+        },
+        {
+          "id": "msft-2027-01-27",
+          "ticker": "MSFT",
+          "date": "2027-01-27",
+          "fiscal_period": "Dec/2026",
+          "from": "projected",
+          "to": "estimated"
+        },
+        {
+          "id": "tsla-2027-01-27",
+          "ticker": "TSLA",
+          "date": "2027-01-27",
+          "fiscal_period": "Dec/2026",
+          "from": "projected",
+          "to": "estimated"
+        }
+      ],
+      "field_changes": [
+        {
+          "id": "meta-2027-01-27",
+          "ticker": "META",
+          "date": "2027-01-27",
+          "field": "eps_forecast",
+          "label": "EPS 预期",
+          "from": null,
+          "to": "$8.14"
+        },
+        {
+          "id": "meta-2027-01-27",
+          "ticker": "META",
+          "date": "2027-01-27",
+          "field": "analyst_count",
+          "label": "分析师数量",
+          "from": null,
+          "to": "11"
+        },
+        {
+          "id": "meta-2027-01-27",
+          "ticker": "META",
+          "date": "2027-01-27",
+          "field": "session",
+          "label": "发布时间段",
+          "from": null,
+          "to": "time-not-supplied"
+        },
+        {
+          "id": "msft-2027-01-27",
+          "ticker": "MSFT",
+          "date": "2027-01-27",
+          "field": "eps_forecast",
+          "label": "EPS 预期",
+          "from": null,
+          "to": "$4.86"
+        },
+        {
+          "id": "msft-2027-01-27",
+          "ticker": "MSFT",
+          "date": "2027-01-27",
+          "field": "analyst_count",
+          "label": "分析师数量",
+          "from": null,
+          "to": "14"
+        },
+        {
+          "id": "msft-2027-01-27",
+          "ticker": "MSFT",
+          "date": "2027-01-27",
+          "field": "session",
+          "label": "发布时间段",
+          "from": null,
+          "to": "time-not-supplied"
+        },
+        {
+          "id": "tsla-2027-01-27",
+          "ticker": "TSLA",
+          "date": "2027-01-27",
+          "field": "eps_forecast",
+          "label": "EPS 预期",
+          "from": null,
+          "to": "$0.24"
+        },
+        {
+          "id": "tsla-2027-01-27",
+          "ticker": "TSLA",
+          "date": "2027-01-27",
+          "field": "analyst_count",
+          "label": "分析师数量",
+          "from": null,
+          "to": "11"
+        },
+        {
+          "id": "tsla-2027-01-27",
+          "ticker": "TSLA",
+          "date": "2027-01-27",
+          "field": "session",
+          "label": "发布时间段",
+          "from": null,
+          "to": "time-not-supplied"
+        }
+      ],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
