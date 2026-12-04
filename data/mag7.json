@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T16:03:54+00:00",
+  "generated_at": "2026-12-04T02:32:22+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -41,7 +41,7 @@
   "calendar": {
     "formal": {
       "label": "正式日历",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "message": "历史日期来自 Nasdaq 日历并由最近四季接口自动校准；未来日期明确标记为预计，最终以公司 IR 为准。",
       "events": [
         {
@@ -13288,132 +13288,25 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "47145854188",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/47145854188"
+      "run_id": "47252179540",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/47252179540"
     },
     "source_check": {
-      "checked_at": "2026-12-03T16:03:54+00:00",
+      "checked_at": "2026-12-04T02:32:22+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 3
     },
     "audit": {
-      "previous_generated_at": "2026-12-02T23:21:44+00:00",
-      "current_generated_at": "2026-12-03T16:03:54+00:00",
+      "previous_generated_at": "2026-12-03T16:03:54+00:00",
+      "current_generated_at": "2026-12-04T02:32:22+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 12,
+      "content_change_count": 0,
       "date_changes": [],
-      "status_changes": [
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "fiscal_period": "Dec/2026",
-          "from": "projected",
-          "to": "estimated"
-        },
-        {
-          "id": "msft-2027-01-27",
-          "ticker": "MSFT",
-          "date": "2027-01-27",
-          "fiscal_period": "Dec/2026",
-          "from": "projected",
-          "to": "estimated"
-        },
-        {
-          "id": "tsla-2027-01-27",
-          "ticker": "TSLA",
-          "date": "2027-01-27",
-          "fiscal_period": "Dec/2026",
-          "from": "projected",
-          "to": "estimated"
-        }
-      ],
-      "field_changes": [
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": null,
-          "to": "$8.14"
-        },
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": null,
-          "to": "11"
-        },
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "session",
-          "label": "发布时间段",
-          "from": null,
-          "to": "time-not-supplied"
-        },
-        {
-          "id": "msft-2027-01-27",
-          "ticker": "MSFT",
-          "date": "2027-01-27",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": null,
-          "to": "$4.86"
-        },
-        {
-          "id": "msft-2027-01-27",
-          "ticker": "MSFT",
-          "date": "2027-01-27",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": null,
-          "to": "14"
-        },
-        {
-          "id": "msft-2027-01-27",
-          "ticker": "MSFT",
-          "date": "2027-01-27",
-          "field": "session",
-          "label": "发布时间段",
-          "from": null,
-          "to": "time-not-supplied"
-        },
-        {
-          "id": "tsla-2027-01-27",
-          "ticker": "TSLA",
-          "date": "2027-01-27",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": null,
-          "to": "$0.24"
-        },
-        {
-          "id": "tsla-2027-01-27",
-          "ticker": "TSLA",
-          "date": "2027-01-27",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": null,
-          "to": "11"
-        },
-        {
-          "id": "tsla-2027-01-27",
-          "ticker": "TSLA",
-          "date": "2027-01-27",
-          "field": "session",
-          "label": "发布时间段",
-          "from": null,
-          "to": "time-not-supplied"
-        }
-      ],
+      "status_changes": [],
+      "field_changes": [],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
