@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:32:23+00:00",
+  "generated_at": "2026-12-04T21:37:42+00:00",
   "events": [
     {
       "id": "macro-nfp-2026-06-05",
@@ -593,6 +593,34 @@
         "label": "bea",
         "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
+    },
+    {
+      "id": "macro-nfp-2026-12-04",
+      "type": "macro",
+      "code": "NFP",
+      "name": "美国非农就业",
+      "category": "labor",
+      "date": "2026-12-04",
+      "scheduled_at": "2026-12-04T13:30:00.000Z",
+      "period": "November 2026",
+      "actual": -6.0,
+      "actual_display": "-6K",
+      "previous": 144.0,
+      "previous_display": "144K",
+      "forecast": null,
+      "forecast_display": "免费官方链路不提供市场一致预期",
+      "comparison_basis": "实际值 vs 前值（不是市场预期差）",
+      "unit": "thousands, monthly change",
+      "headline": "就业增长较前值放缓",
+      "commentary": "就业降温有利于通胀再平衡和宽松预期，但若降幅过大也会增加盈利与衰退担忧。",
+      "source": {
+        "label": "官方数据聚合 / XOOMAR",
+        "url": "https://xoomar.com/markets/api/calendar"
+      },
+      "official_source": {
+        "label": "bls",
+        "url": "https://www.bls.gov/ces/"
+      }
     }
   ],
   "supported": [
@@ -603,7 +631,7 @@
   ],
   "consensus_policy": "unavailable_not_inferred",
   "source": "xoomar.com",
-  "source_updated_at": "2026-12-03T17:30:05.827Z",
+  "source_updated_at": "2026-12-04T13:32:01.696Z",
   "attribution": "Credit XOOMAR with a link to the dataset page on xoomar.com when you republish this data",
   "upstream_attribution": "Release dates and figures: Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau, Federal Reserve Board, FRED (Federal Reserve Bank of St. Louis) and U.S. Treasury. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.",
   "disclaimer": "Released events only. Previous is not consensus. Not investment advice."
