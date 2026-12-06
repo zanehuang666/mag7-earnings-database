@@ -1,35 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T09:45:24+00:00",
+  "generated_at": "2026-12-06T09:26:38+00:00",
   "events": [
-    {
-      "id": "macro-nfp-2026-06-05",
-      "type": "macro",
-      "code": "NFP",
-      "name": "美国非农就业",
-      "category": "labor",
-      "date": "2026-06-05",
-      "scheduled_at": "2026-06-05T12:30:00.000Z",
-      "period": "May 2026",
-      "actual": 63.0,
-      "actual_display": "63K",
-      "previous": 148.0,
-      "previous_display": "148K",
-      "forecast": null,
-      "forecast_display": "免费官方链路不提供市场一致预期",
-      "comparison_basis": "实际值 vs 前值（不是市场预期差）",
-      "unit": "thousands, monthly change",
-      "headline": "就业增长较前值放缓",
-      "commentary": "就业降温有利于通胀再平衡和宽松预期，但若降幅过大也会增加盈利与衰退担忧。",
-      "source": {
-        "label": "官方数据聚合 / XOOMAR",
-        "url": "https://xoomar.com/markets/api/calendar"
-      },
-      "official_source": {
-        "label": "bls",
-        "url": "https://www.bls.gov/ces/"
-      }
-    },
     {
       "id": "macro-cpi-2026-06-10",
       "type": "macro",
