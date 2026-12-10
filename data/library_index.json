@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:46:58.432485+00:00",
+  "generated_at": "2026-12-10T03:19:33.233517+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -3710,7 +3710,7 @@
       "tier": 1,
       "quarter": "2026Q3",
       "date": "2026-10-21",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/META/earnings/2026Q3",
       "html_path": "database/META/html-research/output/overview.html",
@@ -3744,7 +3744,9 @@
             "database/META/earnings/2026Q3/analysis/history/analysis-20261128T0924451898630000-source-limited-backup.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
     },
     {
       "id": "library-meta-2026q4",
@@ -5453,7 +5455,7 @@
       "tier": 1,
       "quarter": "2026Q1",
       "date": "2026-04-23",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/SKHX/earnings/2026Q1",
       "html_path": "database/SKHX/html-research/output/overview.html",
@@ -5482,7 +5484,9 @@
             "database/SKHX/earnings/2026Q1/analysis/history/analysis-20261120143233.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://news.skhynix.com/en/q1-2026-business-results/"
     },
     {
       "id": "skhx-2026-07-29",
@@ -5534,7 +5538,7 @@
       "tier": 1,
       "quarter": "2026Q3",
       "date": "2026-10-28",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/SKHX/earnings/2026Q3",
       "html_path": "database/SKHX/html-research/output/overview.html",
@@ -5568,7 +5572,9 @@
             "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261130T1033505087240000-source-limited-backup.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://news.skhynix.com/en/q3-2026-business-results/"
     },
     {
       "id": "library-smsn-2025q1",
@@ -5688,7 +5694,7 @@
       "tier": 1,
       "quarter": "2025Q4",
       "date": "2026-01-29",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/SMSN/earnings/2025Q4",
       "html_path": "database/SMSN/html-research/output/overview.html",
@@ -5717,7 +5723,9 @@
             "database/SMSN/earnings/2025Q4/analysis/history/analysis-20261120153950.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results"
     },
     {
       "id": "smsn-2026-04-30",
@@ -5726,7 +5734,7 @@
       "tier": 1,
       "quarter": "2026Q1",
       "date": "2026-04-30",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/SMSN/earnings/2026Q1",
       "html_path": "database/SMSN/html-research/output/overview.html",
@@ -5755,7 +5763,9 @@
             "database/SMSN/earnings/2026Q1/analysis/history/analysis-20261120140311.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results"
     },
     {
       "id": "smsn-2026-07-30",
@@ -5764,7 +5774,7 @@
       "tier": 1,
       "quarter": "2026Q2",
       "date": "2026-07-30",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/SMSN/earnings/2026Q2",
       "html_path": "database/SMSN/html-research/output/overview.html",
@@ -5798,7 +5808,9 @@
             "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261201T0411249590880000-source-limited-backup.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results"
     },
     {
       "id": "smsn-2026-10-29",

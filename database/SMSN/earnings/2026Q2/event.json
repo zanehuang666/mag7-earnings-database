@@ -2,6 +2,8 @@
   "ticker": "SMSN",
   "quarter": "2026Q2",
   "earnings_date": "2026-07-30",
+  "date_confidence": "reported",
+  "date_source": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
   "stages": {
     "preview": "generated_review_pending",
     "analysis": "generated_review_pending"

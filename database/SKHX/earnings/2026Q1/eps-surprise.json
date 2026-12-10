@@ -1,7 +1,7 @@
 {
   "ticker": "SKHX",
   "quarter": "2026Q1",
-  "report_date": "2026-04-22",
+  "report_date": "2026-04-23",
   "source_reported_period": "2026Q1",
   "source_period_type": "period_end_calendar_quarter",
   "currency": "KRW",
@@ -14,5 +14,8 @@
   "source_url": "https://www.investing.com/equities/sk-hynix-inc-earnings",
   "source_name": "Investing.com",
   "verified_at": "2026-11-26",
-  "review_note": null
+  "report_date_verified_at": "2026-12-10",
+  "eps_source_date": "2026-04-22",
+  "official_report_date_source_url": "https://news.skhynix.com/en/q1-2026-business-results/",
+  "review_note": "Report date uses the company's Korea-local earnings announcement date; EPS website date is one day earlier."
 }

@@ -98,7 +98,7 @@ def build():
                     "historical_reconstruction": bool(meta.get("historical_reconstruction") or packet.get("historical_reconstruction")),
                     "versions": [relative(x) for x in sorted((folder / "analysis" / "history").glob(f"{stage}-*.md"))],
                 }
-            if event.get("date_confidence") == "confirmed" and event.get("date_source") and release_date:
+            if event.get("date_confidence") in ("confirmed", "reported") and event.get("date_source") and release_date:
                 event_id, matched_date = f"{ticker.lower()}-{release_date[:10]}", release_date
             else:
                 event_id, matched_date = match_event(ticker, folder.name, release_date, calendar, old_index)
@@ -106,7 +106,7 @@ def build():
             date = date[:10] if date else None
             record = {"id": event_id, "ticker": ticker, "company": NAMES[ticker],
                             "tier": 1 if ticker in FIRST else 2, "quarter": folder.name, "date": date,
-                            "date_basis": ("company_ir" if event.get("date_confidence") == "confirmed" and event.get("date_source")
+                            "date_basis": ("company_ir" if event.get("date_confidence") in ("confirmed", "reported") and event.get("date_source")
                                            else "calendar" if event_id in {e["id"] for e in calendar}
                                            else "filing_or_source_cutoff"),
                             "released": released,

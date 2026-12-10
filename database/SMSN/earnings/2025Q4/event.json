@@ -2,6 +2,8 @@
   "ticker": "SMSN",
   "quarter": "2025Q4",
   "earnings_date": "2026-01-29",
+  "date_confidence": "reported",
+  "date_source": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
   "stages": {
     "preview": "baseline_source_limited",
     "analysis": "baseline_source_limited"

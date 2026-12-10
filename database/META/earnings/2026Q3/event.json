@@ -2,6 +2,8 @@
   "ticker": "META",
   "quarter": "2026Q3",
   "earnings_date": "2026-10-21",
+  "date_confidence": "reported",
+  "date_source": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
   "stages": {
     "preview": "generated_review_pending",
     "analysis": "generated_review_pending"

@@ -2,6 +2,8 @@
   "ticker": "SKHX",
   "quarter": "2026Q3",
   "earnings_date": "2026-10-28",
+  "date_confidence": "reported",
+  "date_source": "https://news.skhynix.com/en/q3-2026-business-results/",
   "stages": {
     "preview": "generated_review_pending",
     "analysis": "generated_review_pending"

@@ -25,36 +25,66 @@
     if (response.ok) updates = new Map((await response.json()).companies.map(row => [row.ticker, row]));
   } catch (_) { /* Optional freshness inventory. */ }
 
-  const knownCompanies = new Set(DATA.companies.map(company => company.ticker));
-  const companyEntries = new Map(library.companies.map(company => [company.ticker, company]));
-  for (const company of library.companies) {
-    if (!knownCompanies.has(company.ticker)) {
-      DATA.companies.push({ticker: company.ticker, company: company.company});
-      knownCompanies.add(company.ticker);
+  let companyEntries = new Map();
+  function syncLibraryCalendar() {
+    const knownCompanies = new Set(DATA.companies.map(company => company.ticker));
+    companyEntries = new Map(library.companies.map(company => [company.ticker, company]));
+    for (const company of library.companies) {
+      if (!knownCompanies.has(company.ticker)) {
+        DATA.companies.push({ticker: company.ticker, company: company.company});
+        knownCompanies.add(company.ticker);
+      }
+      FIRST_TIER_RESEARCH.add(company.ticker);
+      if (company.html_path) {
+        REPORT_META[company.ticker] = {...(REPORT_META[company.ticker] || {}), path: company.html_path};
+      }
     }
-    FIRST_TIER_RESEARCH.add(company.ticker);
-    if (company.html_path) {
-      REPORT_META[company.ticker] = {...(REPORT_META[company.ticker] || {}), path: company.html_path};
-    }
-  }
 
-  const knownEvents = new Set(DATA.calendar.formal.events.map(event => event.id));
-  for (const record of library.events) {
-    QUARTER_RESEARCH[record.id] = record;
-    if (!record.date || knownEvents.has(record.id)) continue;
-    const officialDate = record.date_confidence === 'confirmed' && Boolean(record.date_source);
-    const empty = {verdict: '等待官方资料', summary: '季度原始资料与研究稿见公司文件夹。',
-                   points: ['核对官方财报与下一季指引'], risks: ['资料与日期仍需复核']};
-    DATA.calendar.formal.events.push({id: record.id, ticker: record.ticker, company: record.company,
-      date: record.date, fiscal_period: record.quarter,
-      status: record.released ? 'reported' : officialDate ? 'confirmed' : 'estimated',
-      preview: empty, aftercheck: empty,
-      source: officialDate
-        ? {label: '公司 IR 已确认', url: record.date_source}
-        : {label: record.date_basis === 'calendar' ? '财报日历' : '公司或监管资料（日期可能为申报日）',
-           url: record.stages.analysis?.source_packet || record.stages.preview?.source_packet || '#'}});
-    knownEvents.add(record.id);
+    // A saved custom ticker is obsolete once the same company is in the library.
+    const removedCustom = customTickers.filter(ticker => companyEntries.has(ticker));
+    if (removedCustom.length) {
+      customTickers = customTickers.filter(ticker => !companyEntries.has(ticker));
+      for (const ticker of removedCustom) delete customCache[ticker];
+      rebuildCustom();
+    }
+    const formal = DATA.calendar.formal.events;
+    const sameQuarterEvent = (event, record) => event.ticker === record.ticker &&
+      Math.abs(Date.parse(`${event.date}T00:00:00Z`) - Date.parse(`${record.date}T00:00:00Z`)) <= 45 * 86400000;
+    for (const record of library.events) {
+      QUARTER_RESEARCH[record.id] = record;
+      if (!record.date) continue;
+      const officialDate = record.date_confidence === 'confirmed' && Boolean(record.date_source);
+      const aliases = formal.filter(event => sameQuarterEvent(event, record));
+      // Never demote an already reported market event because a file is still pending.
+      if (aliases.some(event => event.status === 'reported') && !record.released && !officialDate) continue;
+      const existing = aliases.find(event => event.id === record.id) ||
+        aliases.find(event => event.date === record.date) || aliases[0];
+      const empty = {verdict: '等待官方资料', summary: '季度原始资料与研究稿见公司文件夹。',
+                     points: ['核对官方财报与下一季指引'], risks: ['资料与日期仍需复核']};
+      const source = record.released && record.date_source
+        ? {label: '财报实绩来源', url: record.date_source}
+        : record.released && record.stages.analysis?.source_packet
+          ? {label: '财报原始材料', url: record.stages.analysis.source_packet}
+          : officialDate
+          ? {label: '公司 IR 已确认', url: record.date_source}
+          : existing?.source || {label: record.date_basis === 'calendar' ? '财报日历' : '公司或监管资料',
+                                 url: record.stages.analysis?.source_packet || record.stages.preview?.source_packet || '#'};
+      const replacement = {...(existing || {}), id: record.id, ticker: record.ticker, company: record.company,
+        date: record.date, fiscal_period: existing?.fiscal_period || record.quarter,
+        status: record.released ? 'reported' : officialDate ? 'confirmed' : existing?.status || 'estimated',
+        date_confidence: record.released ? 'reported' : officialDate ? 'confirmed' : existing?.date_confidence || 'estimated',
+        preview: existing?.preview || empty, aftercheck: existing?.aftercheck || empty, source};
+      for (let i = formal.length - 1; i >= 0; i--) {
+        if (sameQuarterEvent(formal[i], record)) formal.splice(i, 1);
+      }
+      formal.push(replacement);
+      if (selected && sameQuarterEvent(selected, record)) {
+        selected = replacement;
+        selectedDate = replacement.date;
+      }
+    }
   }
+  syncLibraryCalendar();
 
   const previousSelectCompany = selectCompany;
   selectCompany = function selectLibraryCompany(ticker) {
@@ -107,7 +137,7 @@
       const links = item.versions.map(path => `<li><a href="./${encodeURI(path)}" download>${esc(path.split('/').pop())}</a></li>`).join('');
       box.insertAdjacentHTML('beforeend', `<details><summary>查看历史版本（${item.versions.length}）</summary><ul>${links}</ul></details>`);
     }
-    if (record.date_basis !== 'calendar' && record.date_confidence !== 'confirmed') {
+    if (record.date_basis !== 'calendar' && !['confirmed', 'reported'].includes(record.date_confidence)) {
       document.getElementById('researchMeta').textContent += ' · 日历日期待 IR 核对';
     }
   };
@@ -119,6 +149,28 @@
     '<a href="./data/html_update_queue.json" target="_blank">HTML 更新队列 ↗</a>' +
     '<a href="https://github.com/zanehuang666/mag7-earnings-database/blob/main/HTML_AUTOMATION.md" target="_blank" rel="noopener">自动更新说明 ↗</a>' +
     '<a href="https://github.com/zanehuang666/mag7-earnings-database/blob/main/RESEARCH_EXPANSION_INDEX.md" target="_blank">GitHub 下载目录 ↗</a>');
+  const previousCheckLatestData = checkLatestData;
+  checkLatestData = async function checkLatestLibraryData() {
+    const calendarState = rows => JSON.stringify(rows.map(row =>
+      [row.ticker, row.quarter, row.date, row.released, row.date_confidence]).sort());
+    const before = calendarState(library.events);
+    await previousCheckLatestData();
+    try {
+      const response = await fetch(`./data/library_index.json?v=${Date.now()}`, {cache: 'no-store'});
+      if (response.ok) library = await response.json();
+    } catch (_) { /* Keep the last verified library when refresh is unavailable. */ }
+    syncLibraryCalendar();
+    renderCompanyButtons();
+    renderCalendar();
+    if (calendarState(library.events) !== before) {
+      document.getElementById('syncResult').textContent = '季度日历的日期或发布状态已更新。';
+    }
+    if (selected && mode === 'formal') {
+      kind = selected.status === 'reported' ? 'aftercheck' : 'preview';
+      renderPanel();
+    }
+  };
+  document.getElementById('checkUpdate').onclick = checkLatestData;
   renderCompanyButtons();
   renderCalendar();
 })();

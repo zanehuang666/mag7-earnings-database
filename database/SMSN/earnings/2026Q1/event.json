@@ -2,6 +2,8 @@
   "ticker": "SMSN",
   "quarter": "2026Q1",
   "earnings_date": "2026-04-30",
+  "date_confidence": "reported",
+  "date_source": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
   "stages": {
     "preview": "baseline_source_limited",
     "analysis": "baseline_source_limited"

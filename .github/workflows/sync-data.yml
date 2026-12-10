@@ -55,6 +55,8 @@ jobs:
         run: python backend/build_eps_chart_index.py
       - name: Rebuild quarterly file index
         run: python backend/build_library_index.py
+      - name: Check calendar dates and release states
+        run: python backend/check_calendar_consistency.py
       - name: Audit HTML research history
         run: python backend/audit_html_coverage.py
       - name: Flag HTML research awaiting source mapping

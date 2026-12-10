@@ -2,6 +2,8 @@
   "ticker": "SKHX",
   "quarter": "2026Q1",
   "earnings_date": "2026-04-23",
+  "date_confidence": "reported",
+  "date_source": "https://news.skhynix.com/en/q1-2026-business-results/",
   "stages": {
     "preview": "baseline_source_limited",
     "analysis": "baseline_source_limited"
