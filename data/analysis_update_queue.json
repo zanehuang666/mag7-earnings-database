@@ -1,4 +1,621 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "ticker": "AAPL",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AAPL/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AAPL/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AAPL/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AAPL/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AMAT/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AMAT/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AMAT/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AMAT/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AMD/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AMD/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AMD/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AMD/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AMZN/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AMZN/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AMZN/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AMZN/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/ASML/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/ASML/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/ASML/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/ASML/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/AVGO/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/AVGO/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/CRWV/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/CRWV/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/CRWV/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/CRWV/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/CSCO/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/CSCO/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/CSCO/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/CSCO/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/GOOGL/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/GOOGL/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/GOOGL/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/GOOGL/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/INTC/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/INTC/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/INTC/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/INTC/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/LRCX/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/LRCX/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/LRCX/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/LRCX/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "META",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/META/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/META/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "META",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/META/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/META/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/MSFT/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/MSFT/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/MSFT/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/MSFT/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/MU/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/MU/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/MU/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/MU/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/NBIS/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/NBIS/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/NBIS/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/NBIS/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/NVDA/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/NVDA/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/NVDA/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/NVDA/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/ORCL/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/ORCL/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "SKHX",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/SKHX/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/SKHX/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "SKHX",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/SKHX/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/SKHX/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "SMSN",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/SMSN/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/SMSN/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "SMSN",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/SMSN/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/SMSN/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/SNDK/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/SNDK/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/SNDK/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/SNDK/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/STX/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/STX/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/STX/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/STX/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "quarter": "2026Q2",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/TSLA/earnings/2026Q2/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/TSLA/earnings/2026Q2/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/TSLA/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/TSLA/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "quarter": "2026Q3",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/WDC/earnings/2026Q3/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/WDC/earnings/2026Q3/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "quarter": "2026Q4",
+      "status": "legacy_analysis_market_review_pending",
+      "official_source_packet": "database/WDC/earnings/2026Q4/materials/analysis.json",
+      "release_evidence": {
+        "kind": "official_packet",
+        "path": "database/WDC/earnings/2026Q4/materials/analysis.json"
+      },
+      "existing_analysis_preserved": true,
+      "required_evidence": [
+        "post_release_market_reporting_or_named_institutional_view"
+      ]
+    }
+  ]
 }

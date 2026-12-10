@@ -2,6 +2,7 @@
   "ticker": "AVGO",
   "calendar_quarter": "2026Q4",
   "fiscal_period": "FY2026Q4",
+  "release_date": "2026-12-09",
   "cutoff": "2026-12-10",
   "sources": [
     "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"

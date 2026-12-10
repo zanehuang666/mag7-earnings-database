@@ -21,16 +21,21 @@ let library = {companies: [{ticker: 'ORCL', company: 'Oracle'}], events: [
     date: '2026-01-27', released: false, stages: {preview: {}, analysis: {}}},
 ]};
 const element = {insertAdjacentHTML() {}, appendChild() {}, onclick: null};
+let calendarButtons = [];
 const context = {
   DATA: newData(), customTickers: ['ORCL'], customEvents: [
     {id: 'custom-orcl-2026-12-14', ticker: 'ORCL', date: '2026-12-14', status: 'estimated'}],
   customCompanies: [{ticker: 'ORCL'}], customCache: {ORCL: {date: '2026-12-09'}},
   FIRST_TIER_RESEARCH: new Set(), REPORT_META: {}, QUARTER_RESEARCH: {},
   selected: null, selectedDate: null, mode: 'formal', kind: 'preview',
-  document: {getElementById: () => element},
+  document: {getElementById: () => element,
+    querySelectorAll: selector => selector === '.earnings' ? calendarButtons : []},
   fetch: async url => ({ok: true, json: async () => url.includes('library_index') ? library : {companies: []}}),
   rebuildCustom: () => {context.customEvents = []; context.customCompanies = [];},
-  selectCompany() {}, renderPanel() {}, renderCompanyButtons() {}, renderCalendar() {},
+  selectCompany() {}, renderPanel() {}, renderCompanyButtons() {}, renderCalendar() {
+    calendarButtons = context.DATA.calendar.formal.events.map(event => ({dataset: {id: event.id},
+      textContent: '', classList: {add(value) {this[value] = true;}}}));
+  },
   checkLatestData: async () => {context.DATA = newData();},
   setTimeout,
 };
@@ -54,5 +59,11 @@ const context = {
   assert.equal(events.some(event => event.id === 'orcl-2026-12-09'), false);
   assert.equal(events.find(event => event.id === 'msft-2026-01-27').status, 'reported');
   assert.match(element.textContent, /日期或发布状态已更新/);
+  library = {...library, events: [{...oracle('2026-12-15', true), release_date_review_pending: true},
+    library.events[1]]};
+  await context.checkLatestData();
+  const pendingButton = calendarButtons.find(button => button.dataset.id === 'orcl-2026-12-15');
+  assert.match(pendingButton.textContent, /已发布·日期待核/);
+  assert.equal(pendingButton.classList['date-pending'], true);
   console.log('calendar reconciliation passed');
 })().catch(error => {console.error(error); process.exitCode = 1;});

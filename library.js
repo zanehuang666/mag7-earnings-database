@@ -71,6 +71,7 @@
                                  url: record.stages.analysis?.source_packet || record.stages.preview?.source_packet || '#'};
       const replacement = {...(existing || {}), id: record.id, ticker: record.ticker, company: record.company,
         date: record.date, fiscal_period: existing?.fiscal_period || record.quarter,
+        release_date_review_pending: Boolean(record.release_date_review_pending),
         status: record.released ? 'reported' : officialDate ? 'confirmed' : existing?.status || 'estimated',
         date_confidence: record.released ? 'reported' : officialDate ? 'confirmed' : existing?.date_confidence || 'estimated',
         preview: existing?.preview || empty, aftercheck: existing?.aftercheck || empty, source};
@@ -121,12 +122,27 @@
     }
   };
 
+  const previousRenderCalendar = renderCalendar;
+  renderCalendar = function renderLibraryCalendar() {
+    previousRenderCalendar();
+    for (const button of document.querySelectorAll('.earnings')) {
+      const event = DATA.calendar.formal.events.find(row => row.id === button.dataset.id);
+      if (event?.release_date_review_pending) {
+        button.textContent = `${event.ticker} · 已发布·日期待核`;
+        button.classList.add('date-pending');
+      }
+    }
+  };
+
   const previousRenderPanel = renderPanel;
   renderPanel = function renderLibraryPanel() {
     previousRenderPanel();
     if (mode !== 'formal' || !selected) return;
     const record = QUARTER_RESEARCH[selected.id];
     if (!record) return;
+    if (record.release_date_review_pending) {
+      document.getElementById('eventDate').textContent = `${selected.date} · 已发布·日期待核`;
+    }
     const stage = kind === 'aftercheck' ? 'analysis' : 'preview';
     const item = record.stages[stage];
     if (item?.path) {

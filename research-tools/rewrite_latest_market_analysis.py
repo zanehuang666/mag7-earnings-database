@@ -241,8 +241,8 @@ def main():
     if not os.environ.get("PARATERA_API_KEY"):
         raise SystemExit("PARATERA_API_KEY missing; no paid calls")
     evidence = load(EVIDENCE, {})
-    if len(evidence) != 46:
-        raise SystemExit(f"Expected 46 target quarters; got {len(evidence)}")
+    if not evidence:
+        raise SystemExit("No curated market evidence is available")
     ledger = load(LEDGER)
     if ledger is None:
         raise SystemExit("Cost ledger absent")

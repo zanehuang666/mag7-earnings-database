@@ -5,5 +5,7 @@
   "stages": {
     "preview": "generated_review_pending",
     "analysis": "generated_review_pending"
-  }
+  },
+  "date_confidence": "reported",
+  "date_source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
 }

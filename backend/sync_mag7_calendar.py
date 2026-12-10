@@ -478,7 +478,7 @@ def build() -> tuple[dict, dict]:
             "forward_days": int(os.getenv("MAG7_FORWARD_DAYS", "120")),
             "automatic": True,
             "schedule_timezone": "Asia/Shanghai",
-            "schedule": ["工作日 09:37", "工作日 21:37", "周末 09:37 心跳验证"],
+            "schedule": ["每日 08:00", "每日 21:00"],
             "run": {
                 "trigger": os.getenv("GITHUB_EVENT_NAME", "local"),
                 "run_id": run_id or None,

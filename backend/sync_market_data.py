@@ -82,7 +82,7 @@ def fetch() -> dict:
     return {
         "schema_version": 2,
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
-        "refresh_schedule": "GitHub Actions weekdays at approximately 09:37 and 21:37 Asia/Shanghai",
+        "refresh_schedule": "GitHub Actions daily at approximately 08:00 and 21:00 Asia/Shanghai",
         "source": {
             "label": "Yahoo Finance chart (keyless cached snapshot)",
             "url": "https://finance.yahoo.com/quote/QQQ/history/",

@@ -4,12 +4,14 @@
 
 ## 定时执行
 
-`.github/workflows/sync-data.yml` 在工作日每天两次、周末每天一次检查快照，依次执行：
+`.github/workflows/sync-data.yml` 每天北京时间 08:00 和 21:00 检查快照，依次执行：
 
 1. 从 SEC 及公司官网发现已发布财报，保存原件链接、日期和可核查资料包。2021—2024 年 SEC 摘要存入 `html-research/materials/official-filings/`，2025 年以来的季度资料存入 `earnings/`。
-2. 通过 `research-tools/generate_budgeted.py` 生成季度 Markdown 草稿；费用计入 `data/generation_budget_2025_2026.json`，达到 ¥40 累计估算上限前停止调用。资料稀疏时生成“资料有限”草稿，不耗模型费用。已有自动稿记录来源指纹和文件哈希；来源变化时旧版进入 `analysis/history/`，人工稿或被人工修改的文件不会自动覆盖。
+2. 通过 `research-tools/generate_budgeted.py` 生成 Preview 草稿；费用计入 `data/generation_budget_2025_2026.json`。另由 `auto_market_analysis.py` 以财报后市场报道生成最新 Analysis，通过来源、结构和字数校验后才写入正式路径。人工稿或被人工修改的文件不会自动覆盖。
 3. 运行 `research-tools/build_diagnostic_html.py`。只有带 `auto_generated_from_official_packets` 标记、且页面哈希未被人工修改的诊断报告才会自动重建。新增资料无变化时跳过。报告以五类 JSON 和单文件 HTML 保存，模板运行器在 `research-tools/report-renderer/`。
 4. 重建 `data/library_index.json`、`data/html_coverage.json` 和 `data/html_update_queue.json`，网页从索引显示现行报告、自动候选稿、原始 Markdown 与更新状态。
+
+新季度的完整 HTML 使用 `html_quarter_candidate.py` 和 `publish_latest_html.py`：官方来源不足时只保存候选，五类 JSON、分部/利润/现金流和逐期来源核验都齐全时才运行静态与 Chrome 检查并替换正式页面；状态保存在 `data/quarterly_auto_update.json`。
 
 ## 资料与验收边界
 

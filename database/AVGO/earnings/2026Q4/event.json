@@ -5,5 +5,7 @@
   "stages": {
     "preview": "generated_review_pending",
     "analysis": "manual_verified"
-  }
+  },
+  "date_confidence": "reported",
+  "date_source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
 }

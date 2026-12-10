@@ -55,6 +55,8 @@ def build():
     old_index = load(ROOT / "data" / "research_index.json", {}).get("events", {})
     pending = {(item["ticker"], item["quarter"]): item["status"]
                for item in load(ROOT / "data" / "analysis_update_queue.json", {}).get("items", [])}
+    pending_release_dates = {(item.get("ticker"), item.get("quarter"))
+                             for item in load(ROOT / "data" / "calendar_update_queue.json", {}).get("pending", [])}
     records = []
     for company_folder in sorted((ROOT / "database").iterdir()):
         ticker = company_folder.name
@@ -82,6 +84,7 @@ def build():
                 if adopted:
                     waiting = pending.get((ticker, folder.name)) if stage == "analysis" else None
                     status = ("legacy_analysis_market_review_pending" if waiting == "legacy_analysis_market_review_pending"
+                              and not str(meta.get("rewrite_version", "")).startswith("market-analysis-")
                               else meta.get("status") or "manual")
                 elif stage == "analysis" and released:
                     waiting = pending.get((ticker, folder.name))
@@ -112,6 +115,8 @@ def build():
                             "released": released,
                             "folder": relative(folder), "html_path": relative(html) if html.exists() else None,
                             "stages": stages}
+            if (ticker, folder.name) in pending_release_dates:
+                record["release_date_review_pending"] = True
             if event.get("date_confidence"):
                 record["date_confidence"] = event["date_confidence"]
                 record["date_source"] = event.get("date_source")

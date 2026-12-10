@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 
@@ -27,7 +28,10 @@ def main() -> None:
     library = load(ROOT / "data" / "library_index.json").get("events", [])
     research = load(ROOT / "data" / "research_index.json").get("events", {})
     snapshot = embedded_research()
+    market_events = load(ROOT / "data" / "mag7.json").get("calendar", {}).get("formal", {}).get("events", [])
     issues: list[str] = []
+    pending_dates = {(item.get("ticker"), item.get("quarter"))
+                     for item in load(ROOT / "data" / "calendar_update_queue.json").get("pending", [])}
 
     library_keys = Counter((row.get("ticker"), row.get("quarter")) for row in library)
     research_keys = Counter((row.get("ticker"), row.get("quarter")) for row in research.values())
@@ -35,6 +39,17 @@ def main() -> None:
     for label, keys in (("library", library_keys), ("research", research_keys), ("embedded", snapshot_keys)):
         issues.extend(f"{label}: duplicate {ticker}/{quarter} ({count})"
                       for (ticker, quarter), count in keys.items() if count > 1)
+
+    by_ticker: dict[str, list[dict]] = {}
+    for event in market_events:
+        if event.get("ticker") and event.get("date"):
+            by_ticker.setdefault(event["ticker"], []).append(event)
+    for ticker, events in by_ticker.items():
+        ordered = sorted(events, key=lambda event: event["date"])
+        for earlier, later in zip(ordered, ordered[1:]):
+            if (date.fromisoformat(later["date"][:10]) -
+                    date.fromisoformat(earlier["date"][:10])).days <= 45:
+                issues.append(f"{ticker}: duplicate calendar dates {earlier['date']} and {later['date']}")
 
     research_by_quarter = {(row.get("ticker"), row.get("quarter")): (event_id, row)
                            for event_id, row in research.items()}
@@ -68,13 +83,19 @@ def main() -> None:
             if row.get("date_confidence") != confidence:
                 issues.append(f"{label}: date confidence differs from event record")
             if confidence == "confirmed" and row.get("released"):
-                issues.append(f"{label}: released quarter still marked confirmed; promote date to reported")
+                message = f"{label}: released quarter still marked confirmed; verify actual release date"
+                (warnings if (ticker, quarter) in pending_dates else issues).append(message)
             if confidence == "reported" and not row.get("released"):
                 issues.append(f"{label}: reported date without released financial evidence")
             if confidence == "reported" and valid_eps and eps["report_date"] != official_date:
                 warnings.append(f"{label}: EPS website date differs from official release date; verify time zone")
 
         indexed = research_by_quarter.get((ticker, quarter))
+        if confidence == "reported" and official_date and official_date >= "2026-12-10":
+            if not indexed:
+                issues.append(f"{label}: new reported quarter missing research index")
+            if (ticker, quarter) not in snapshot_by_quarter:
+                issues.append(f"{label}: new reported quarter missing embedded research entry")
         if indexed and indexed[1].get("date") != row.get("date"):
             message = f"{label}: research index differs from library date"
             (issues if confidence in {"confirmed", "reported"} else warnings).append(message)

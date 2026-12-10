@@ -1,6 +1,7 @@
 """Budget-capped incremental Preview drafts and a pending Analysis queue."""
 from __future__ import annotations
 
+import argparse
 import concurrent.futures
 import hashlib
 import json
@@ -112,7 +113,8 @@ def queue_analysis_updates():
         for quarter, packet_path, eps_path, eps, official_ready in sorted(released, key=lambda item: item[0].name)[-2:]:
             output = quarter / "analysis" / "analysis.md"
             meta = load(output.with_suffix(".meta.json"), {})
-            if output.exists() and meta.get("rewrite_version", "").startswith("market-analysis-"):
+            if (output.exists() and meta.get("status") in ("manual_verified", "automated_source_checked")
+                    and meta.get("rewrite_version", "").startswith("market-analysis-")):
                 continue
             has_market_packet = bool(market_evidence.get(f"{ticker}_{quarter.name}"))
             status = ("legacy_analysis_market_review_pending" if output.exists() else
@@ -244,7 +246,8 @@ def generate(item):
         # Pessimistic allowance at the expensive model's rate, including a
         # large prompt and a complete 3000-token response.
         reservation = 0.25
-        if STATE["ledger"]["spent_rmb_estimate"] + STATE["ledger"]["reserved_rmb"] + reservation > LIMIT_RMB:
+        limit = min(LIMIT_RMB, float(STATE["ledger"].get("limit_rmb", LIMIT_RMB)))
+        if STATE["ledger"]["spent_rmb_estimate"] + STATE["ledger"]["reserved_rmb"] + reservation > limit:
             return label, "BUDGET_STOP"
         STATE["ledger"]["reserved_rmb"] += reservation
         save(LEDGER, STATE["ledger"])
@@ -318,6 +321,12 @@ def generate(item):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--queue-only", action="store_true", help="refresh the rolling Analysis queue without model calls")
+    args = parser.parse_args()
+    if args.queue_only:
+        print(f"Analysis awaiting market research: {len(queue_analysis_updates())}", flush=True)
+        return
     has_key = bool(os.getenv("PARATERA_API_KEY"))
     STATE["ledger"] = load(LEDGER, {"limit_rmb": LIMIT_RMB, "spent_rmb_estimate": 0.0,
                                     "reserved_rmb": 0.0, "calls": [], "failed_items": [], "errors": {}, "fallback_items": []})

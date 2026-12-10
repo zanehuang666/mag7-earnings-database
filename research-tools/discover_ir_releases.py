@@ -14,6 +14,8 @@ from datetime import date, datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
+from bs4 import BeautifulSoup
+
 ROOT = Path(__file__).resolve().parents[1]
 WORDS = {1: "first", 2: "second", 3: "third", 4: "fourth"}
 
@@ -44,7 +46,8 @@ def urls(ticker, year, quarter):
         base = f"https://news.samsung.com/global/samsung-electronics-announces-{WORDS[quarter]}-quarter"
         return [f"{base}-{year}-results", f"{base}-and-fy-{year}-results"]
     if ticker == "SKHX":
-        return [f"https://news.skhynix.com/en/sk-hynix-announces-{quarter}q{str(year)[2:]}-financial-results/",
+        return [f"https://news.skhynix.com/en/q{quarter}-{year}-business-results/",
+                f"https://news.skhynix.com/en/sk-hynix-announces-{quarter}q{str(year)[2:]}-financial-results/",
                 f"https://news.skhynix.com/en/sk-hynix-announces-fy{str(year)[2:]}-financial-results/"]
     if ticker == "NBIS":
         base = "https://nebius.com/newsroom/"
@@ -71,9 +74,28 @@ def probe(url, year, quarter):
         return None
     if not (f"Q{quarter}" in text[:10000] or qword in text[:10000].lower() or f"{quarter}Q" in text[:10000]):
         return None
+    local_date = re.search(r"(?:Seoul,|Korea on)\s+([A-Z][a-z]+\s+\d{1,2},?\s+20\d{2})", text)
     published = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', body)
-    return {"url": url, "published": published.group(1) if published else None,
-            "excerpt": text[:900]}
+    day = None
+    if local_date:
+        try:
+            day = datetime.strptime(local_date.group(1).replace(",", ""), "%B %d %Y").date().isoformat()
+        except ValueError:
+            pass
+    if not day and published:
+        day = published.group(1)
+    page = BeautifulSoup(body, "html.parser")
+    facts = []
+    for tag in page.select("p, li, tr"):
+        line = " ".join(" ".join(tag.stripped_strings).split())
+        if (18 <= len(line) <= 650 and re.search(r"\d", line) and
+                re.search(r"revenue|sales|operating profit|operating income|net income|earnings per|cash flow|capital expenditure|guidance|outlook|segment", line, re.I)
+                and line not in facts):
+            facts.append(line)
+        if len(facts) >= 30:
+            break
+    return {"url": url, "published": day,
+            "excerpt": text[:900], "facts": facts}
 
 
 def save(ticker, year, quarter, result):
@@ -86,10 +108,12 @@ def save(ticker, year, quarter, result):
     now = datetime.now(timezone.utc).isoformat()
     packet = {"ticker": ticker, "calendar_quarter": q, "cutoff": now,
               "sources": [result["url"]],
-              "facts": [f"Official {ticker} {q} results announcement is available. Numeric results and guidance remain to be checked against the source."],
+              "facts": result["facts"] or [f"Official {ticker} {q} results announcement is available. Numeric results and guidance remain to be checked against the source."],
               "official_release_confirmed": True, "verification_status": "official_release_discovered",
               "source_excerpt_for_review": result["excerpt"],
               "note": "Official issuer announcement found automatically; financial values are not extracted or verified."}
+    if result["published"]:
+        packet["release_date"] = result["published"]
     target.write_text(json.dumps(packet, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (target.parent / "README.md").write_text(
         f"# {ticker} {q} 官方公告\n\n[财报原件]({result['url']})\n\n"
