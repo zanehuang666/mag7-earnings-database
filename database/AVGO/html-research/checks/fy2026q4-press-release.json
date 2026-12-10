@@ -1,0 +1,23 @@
+{
+  "period_id": "2026Q4",
+  "quarter_end": "2026-11-01",
+  "published_at": "2026-12-09",
+  "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+  "source_title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+  "unit": "USD millions",
+  "reported": {
+    "consolidated_revenue": 35442,
+    "consolidated_operating_profit": 19436,
+    "semiconductor_solutions_revenue": 26534,
+    "infrastructure_software_revenue": 8908,
+    "ai_semiconductor_revenue_rounded": 22300,
+    "ocf": 14289,
+    "cash_capex": 945,
+    "company_reported_fcf": 13344
+  },
+  "checks": {
+    "segment_revenue_sum": "26534 + 8908 = 35442",
+    "free_cash_flow_reconciliation": "14289 - 945 = 13344",
+    "segment_operating_profit": "Not disclosed in FY2026Q4 release; pending Form 10-K."
+  }
+}

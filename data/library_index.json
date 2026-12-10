@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T13:35:54.853849+00:00",
+  "generated_at": "2026-12-10T01:57:57.144444+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -173,14 +173,14 @@
   ],
   "events": [
     {
-      "id": "library-aapl-2025q1",
+      "id": "aapl-2025-01-30",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2025Q1",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2025-01-30",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/AAPL/earnings/2025Q1",
       "html_path": "database/AAPL/html-research/output/overview.html",
       "stages": {
@@ -195,7 +195,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -207,14 +207,14 @@
       }
     },
     {
-      "id": "library-aapl-2025q2",
+      "id": "aapl-2025-05-01",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2025Q2",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2025-05-01",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/AAPL/earnings/2025Q2",
       "html_path": "database/AAPL/html-research/output/overview.html",
       "stages": {
@@ -229,7 +229,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -241,14 +241,14 @@
       }
     },
     {
-      "id": "library-aapl-2025q3",
+      "id": "aapl-2025-07-31",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2025Q3",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2025-07-31",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/AAPL/earnings/2025Q3",
       "html_path": "database/AAPL/html-research/output/overview.html",
       "stages": {
@@ -263,7 +263,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -280,9 +280,9 @@
       "company": "Apple",
       "tier": 1,
       "quarter": "2025Q4",
-      "date": null,
+      "date": "2025-10-30",
       "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "released": true,
       "folder": "database/AAPL/earnings/2025Q4",
       "html_path": "database/AAPL/html-research/output/overview.html",
       "stages": {
@@ -297,7 +297,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -309,14 +309,14 @@
       }
     },
     {
-      "id": "library-aapl-2026q1",
+      "id": "aapl-2026-01-29",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2026Q1",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2026-01-29",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/AAPL/earnings/2026Q1",
       "html_path": "database/AAPL/html-research/output/overview.html",
       "stages": {
@@ -331,7 +331,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -343,14 +343,14 @@
       }
     },
     {
-      "id": "library-aapl-2026q2",
+      "id": "aapl-2026-04-30",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2026Q2",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2026-04-30",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/AAPL/earnings/2026Q2",
       "html_path": "database/AAPL/html-research/output/overview.html",
       "stages": {
@@ -365,7 +365,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -377,13 +377,13 @@
       }
     },
     {
-      "id": "library-aapl-2026q3",
+      "id": "aapl-2026-07-30",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2026Q3",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
+      "date": "2026-07-30",
+      "date_basis": "calendar",
       "released": true,
       "folder": "database/AAPL/earnings/2026Q3",
       "html_path": "database/AAPL/html-research/output/overview.html",
@@ -411,13 +411,13 @@
       }
     },
     {
-      "id": "library-aapl-2026q4",
+      "id": "aapl-2026-11-02",
       "ticker": "AAPL",
       "company": "Apple",
       "tier": 1,
       "quarter": "2026Q4",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
+      "date": "2026-11-02",
+      "date_basis": "calendar",
       "released": true,
       "folder": "database/AAPL/earnings/2026Q4",
       "html_path": "database/AAPL/html-research/output/overview.html",
@@ -706,14 +706,14 @@
       }
     },
     {
-      "id": "library-amat-2026q4",
+      "id": "amat-2026-11-12",
       "ticker": "AMAT",
       "company": "Applied Materials",
       "tier": 2,
       "quarter": "2026Q4",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2026-11-12",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/AMAT/earnings/2026Q4",
       "html_path": "database/AMAT/html-research/output/overview.html",
       "stages": {
@@ -728,7 +728,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -1894,7 +1894,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/AVGO/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/AVGO/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -1918,7 +1918,7 @@
       "quarter": "2026Q4",
       "date": "2026-12-09",
       "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "released": true,
       "folder": "database/AVGO/earnings/2026Q4",
       "html_path": "database/AVGO/html-research/output/overview.html",
       "stages": {
@@ -1937,7 +1937,7 @@
           ]
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -2787,7 +2787,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/GOOGL/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/GOOGL/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-07-22T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
@@ -3087,7 +3087,7 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/INTC/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/INTC/earnings/2026Q2/materials/analysis.json",
           "summary": "来源：Intel 官方新闻稿《Intel Reports Second-Quarter 2026 Financial Results》，2026 年 7 月 23 日发布（官方链接）。",
@@ -3683,7 +3683,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/META/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/META/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-07-29T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
@@ -3725,7 +3725,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/META/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/META/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -3987,7 +3987,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/MSFT/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/MSFT/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-07-29T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
@@ -4027,7 +4027,7 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/MSFT/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/MSFT/earnings/2026Q3/materials/analysis.json",
           "summary": "口径说明：用户所称“MSFT 2026Q3”，按日历季度对应微软 FY2027 Q1。该季度截至 2026年9月30日，官方新闻稿/网播于 2026年10月28日 发布。币种为美元。来源：Microsoft FY2027 Q1 press release webcast。",
@@ -4288,7 +4288,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/MU/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/MU/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-06-24T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
@@ -4328,7 +4328,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/MU/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/MU/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-11-19T10:11:19.340697+00:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -4921,7 +4921,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/NVDA/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/NVDA/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-08-26T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
@@ -4961,7 +4961,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/NVDA/earnings/2026Q4/analysis/analysis.md",
           "source_packet": "database/NVDA/earnings/2026Q4/materials/analysis.json",
           "summary": "资料截止：2026-11-19T10:11:19.339698+00:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -5188,7 +5188,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/ORCL/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-06-10T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
@@ -5229,7 +5229,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/ORCL/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -5494,7 +5494,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/SKHX/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/SKHX/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-11-19T05:59:14.885795+00:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -5536,7 +5536,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/SKHX/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/SKHX/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-11-19T05:59:23.950711+00:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -5765,7 +5765,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/SMSN/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/SMSN/earnings/2026Q2/materials/analysis.json",
           "summary": "资料截止：2026-11-19T05:58:29.318383+00:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -5807,7 +5807,7 @@
           ]
         },
         "analysis": {
-          "status": "source_limited_deterministic",
+          "status": "legacy_analysis_market_review_pending",
           "path": "database/SMSN/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/SMSN/earnings/2026Q3/materials/analysis.json",
           "summary": "资料截止：2026-11-19T05:58:31.328454+00:00。以下仅根据公司或监管原件可确认的项目整理。",
@@ -6414,14 +6414,14 @@
       }
     },
     {
-      "id": "library-tsla-2025q1",
+      "id": "tsla-2025-04-22",
       "ticker": "TSLA",
       "company": "Tesla",
       "tier": 1,
       "quarter": "2025Q1",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2025-04-22",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/TSLA/earnings/2025Q1",
       "html_path": "database/TSLA/html-research/output/overview.html",
       "stages": {
@@ -6436,7 +6436,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -6448,14 +6448,14 @@
       }
     },
     {
-      "id": "library-tsla-2025q2",
+      "id": "tsla-2025-07-23",
       "ticker": "TSLA",
       "company": "Tesla",
       "tier": 1,
       "quarter": "2025Q2",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2025-07-23",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/TSLA/earnings/2025Q2",
       "html_path": "database/TSLA/html-research/output/overview.html",
       "stages": {
@@ -6470,7 +6470,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -6487,9 +6487,9 @@
       "company": "Tesla",
       "tier": 1,
       "quarter": "2025Q3",
-      "date": null,
+      "date": "2025-10-23",
       "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "released": true,
       "folder": "database/TSLA/earnings/2025Q3",
       "html_path": "database/TSLA/html-research/output/overview.html",
       "stages": {
@@ -6504,7 +6504,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -6516,14 +6516,14 @@
       }
     },
     {
-      "id": "library-tsla-2025q4",
+      "id": "tsla-2026-01-28",
       "ticker": "TSLA",
       "company": "Tesla",
       "tier": 1,
       "quarter": "2025Q4",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2026-01-28",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/TSLA/earnings/2025Q4",
       "html_path": "database/TSLA/html-research/output/overview.html",
       "stages": {
@@ -6538,7 +6538,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -6550,14 +6550,14 @@
       }
     },
     {
-      "id": "library-tsla-2026q1",
+      "id": "tsla-2026-04-22",
       "ticker": "TSLA",
       "company": "Tesla",
       "tier": 1,
       "quarter": "2026Q1",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
-      "released": false,
+      "date": "2026-04-22",
+      "date_basis": "calendar",
+      "released": true,
       "folder": "database/TSLA/earnings/2026Q1",
       "html_path": "database/TSLA/html-research/output/overview.html",
       "stages": {
@@ -6572,7 +6572,7 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
           "source_packet": null,
           "summary": "",
@@ -6584,13 +6584,13 @@
       }
     },
     {
-      "id": "library-tsla-2026q2",
+      "id": "tsla-2026-07-22",
       "ticker": "TSLA",
       "company": "Tesla",
       "tier": 1,
       "quarter": "2026Q2",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
+      "date": "2026-07-22",
+      "date_basis": "calendar",
       "released": true,
       "folder": "database/TSLA/earnings/2026Q2",
       "html_path": "database/TSLA/html-research/output/overview.html",
@@ -6618,13 +6618,13 @@
       }
     },
     {
-      "id": "library-tsla-2026q3",
+      "id": "tsla-2026-10-21",
       "ticker": "TSLA",
       "company": "Tesla",
       "tier": 1,
       "quarter": "2026Q3",
-      "date": null,
-      "date_basis": "filing_or_source_cutoff",
+      "date": "2026-10-21",
+      "date_basis": "calendar",
       "released": true,
       "folder": "database/TSLA/earnings/2026Q3",
       "html_path": "database/TSLA/html-research/output/overview.html",

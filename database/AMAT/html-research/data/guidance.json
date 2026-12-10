@@ -1,6 +1,27 @@
 {
   "schema_version": "diagnostic-official-v1",
   "company_id": "amat",
-  "updated_at": "2026-11-26",
-  "records": []
+  "updated_at": "2026-12-10",
+  "records": [
+    {
+      "guidance_id": "amat:2026Q4:2027Q1:revenue",
+      "issued_at": "2026-11-12",
+      "source_id": "official_2026Q4",
+      "locator": "Q4 FY2026 earnings release, Business Outlook, Q1 FY2027 Total revenue",
+      "target_period_id": "2027Q1",
+      "metric_id": "consolidated_revenue",
+      "original_wording": "Total revenue: $11,100 million +/- $500 million",
+      "guidance_kind": "range",
+      "low": 10600,
+      "high": 11600,
+      "point": 11100,
+      "unit": "million",
+      "currency": "USD",
+      "gaap_basis": "US GAAP",
+      "definition_version": "AMAT-FY2027Q1-revenue-outlook",
+      "display_mode": "original_amount",
+      "comparability_status": "comparable",
+      "hit_status": "pending"
+    }
+  ]
 }

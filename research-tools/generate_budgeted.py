@@ -1,4 +1,4 @@
-"""Budget-capped incremental Markdown drafts for both tiers from 2025 onward."""
+"""Budget-capped incremental Preview drafts and a pending Analysis queue."""
 from __future__ import annotations
 
 import concurrent.futures
@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 FIRST = {"MSFT", "AMZN", "META", "GOOGL", "ORCL", "NVDA", "AVGO", "AMD", "MU", "INTC", "SKHX", "SMSN"}
 SECOND = {"CRWV", "NBIS", "SNDK", "WDC", "STX", "AMAT", "CSCO", "LRCX", "ASML"}
 LEDGER = ROOT / "data" / "generation_budget_2025_2026.json"
+ANALYSIS_QUEUE = ROOT / "data" / "analysis_update_queue.json"
+MARKET_EVIDENCE = ROOT / "data" / "market_evidence_latest.json"
 LIMIT_RMB = 40.0
 PRICE = {"DeepSeek-V3.2-Exp": (2.0, 3.0), "DeepSeek-V4.1-Flash": (2.0, 8.0)}
 LOCK = threading.Lock()
@@ -61,7 +63,9 @@ def candidates():
         for quarter in sorted((folder / "earnings").glob("20*Q*")):
             if int(quarter.name[:4]) < 2025:
                 continue
-            for stage in ("preview", "analysis"):
+            # Official-only packets cannot establish a post-release market view.
+            # Analysis is written by the separate market-research workflow.
+            for stage in ("preview",):
                 packet_path = quarter / "materials" / (stage + ".json")
                 output = quarter / "analysis" / (stage + ".md")
                 if f"{ticker}/{quarter.name}/{stage}" in failed:
@@ -83,6 +87,52 @@ def candidates():
                         if meta.get("output_sha256") != file_hash(output) or meta["source_digest"] == digest(packet):
                             continue
                     yield ticker, quarter.name, stage, packet, output
+
+
+def queue_analysis_updates():
+    """Keep the latest two released quarters pending without touching old drafts."""
+    market_evidence = load(MARKET_EVIDENCE, {})
+    items = []
+    for folder in sorted((ROOT / "database").iterdir()):
+        ticker = folder.name
+        if ticker not in FIRST | SECOND | {"AAPL", "TSLA", "SPACEX"}:
+            continue
+        released = []
+        for quarter in (folder / "earnings").glob("20*Q*"):
+            packet_path = quarter / "materials" / "analysis.json"
+            packet = load(packet_path, {})
+            eps_path = quarter / "eps-surprise.json"
+            eps = load(eps_path, {})
+            official_ready = bool(packet.get("official_release_confirmed") and packet.get("sources"))
+            eps_reported = (eps.get("actual_eps") is not None and
+                            eps.get("result") in ("beat", "miss", "in_line", "inline", "meet") and
+                            bool(eps.get("source_url") and eps.get("report_date")))
+            if official_ready or eps_reported:
+                released.append((quarter, packet_path, eps_path, eps, official_ready))
+        for quarter, packet_path, eps_path, eps, official_ready in sorted(released, key=lambda item: item[0].name)[-2:]:
+            output = quarter / "analysis" / "analysis.md"
+            meta = load(output.with_suffix(".meta.json"), {})
+            if output.exists() and meta.get("rewrite_version", "").startswith("market-analysis-"):
+                continue
+            has_market_packet = bool(market_evidence.get(f"{ticker}_{quarter.name}"))
+            status = ("legacy_analysis_market_review_pending" if output.exists() else
+                      "market_evidence_review_pending" if has_market_packet else
+                      "awaiting_market_evidence")
+            items.append({
+                "ticker": ticker,
+                "quarter": quarter.name,
+                "status": status,
+                "official_source_packet": packet_path.relative_to(ROOT).as_posix() if official_ready else None,
+                "release_evidence": ({"kind": "official_packet", "path": packet_path.relative_to(ROOT).as_posix()}
+                                     if official_ready else
+                                     {"kind": "eps_result", "path": eps_path.relative_to(ROOT).as_posix(),
+                                      "url": eps["source_url"]}),
+                "existing_analysis_preserved": output.exists(),
+                "required_evidence": ([] if official_ready else ["verified_official_release_facts"]) +
+                                     ["post_release_market_reporting_or_named_institutional_view"],
+            })
+    save(ANALYSIS_QUEUE, {"schema_version": 1, "items": items})
+    return items
 
 
 def compact(packet):
@@ -139,6 +189,8 @@ def charge(model, usage, label):
 
 def deterministic_draft(ticker, quarter, stage, packet, evidence, output, reason):
     """Preserve source-limited coverage if the cheap model exhausts its output."""
+    if stage != "preview":
+        raise ValueError("Official-only Analysis drafts must remain pending")
     url = evidence["sources"][0]
     historical = stage == "preview" and packet.get("historical_reconstruction")
     title = f"# {'历史资料重建：' if historical else ''}{ticker} {quarter} {'财报前瞻' if stage == 'preview' else '财报后分析'}（资料有限草稿）"
@@ -180,6 +232,8 @@ def deterministic_draft(ticker, quarter, stage, packet, evidence, output, reason
 
 def generate(item):
     ticker, quarter, stage, packet, output = item
+    if stage != "preview":
+        raise ValueError("Analysis must use the market-research workflow")
     label = f"{ticker}/{quarter}/{stage}"
     evidence = compact(packet)
     if packet.get("verification_status") in ("official_filing_text_collected", "official_release_discovered") and len(evidence["facts"]) <= 4:
@@ -269,6 +323,8 @@ def main():
                                     "reserved_rmb": 0.0, "calls": [], "failed_items": [], "errors": {}, "fallback_items": []})
     STATE["ledger"]["reserved_rmb"] = 0.0
     STATE["model"] = STATE["ledger"].get("selected_model", "DeepSeek-V3.2-Exp")
+    pending = queue_analysis_updates()
+    print(f"Analysis awaiting market research: {len(pending)}", flush=True)
     all_items = list(candidates())
     if not has_key:
         print("PARATERA_API_KEY missing; no paid calls; source packets retained", flush=True)

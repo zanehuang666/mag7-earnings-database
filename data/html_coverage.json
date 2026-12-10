@@ -1,6 +1,6 @@
 {
   "scope": "HTML research from FY2021Q1 to latest officially published quarter",
-  "generated_at": "2026-12-09T13:35:54.949037+00:00",
+  "generated_at": "2026-12-10T01:57:58.230567+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -18,11 +18,11 @@
       "ticker": "AMAT",
       "tier": 2,
       "status": "periods_2021_onward_present",
-      "period_count": 23,
-      "sourced_revenue_quarters": 23,
+      "period_count": 24,
+      "sourced_revenue_quarters": 24,
       "research_status": "financial_history_draft",
       "first_period": "2021Q1",
-      "last_period": "2026Q3",
+      "last_period": "2026Q4",
       "html_path": "database/AMAT/html-research/output/overview.html",
       "note": "Period coverage alone does not validate chart values or source quality."
     },
@@ -66,11 +66,11 @@
       "ticker": "AVGO",
       "tier": 1,
       "status": "periods_2021_onward_present",
-      "period_count": 23,
-      "sourced_revenue_quarters": 23,
+      "period_count": 24,
+      "sourced_revenue_quarters": 24,
       "research_status": "financial_history_draft",
       "first_period": "2021Q1",
-      "last_period": "2026Q3",
+      "last_period": "2026Q4",
       "html_path": "database/AVGO/html-research/output/overview.html",
       "note": "Period coverage alone does not validate chart values or source quality."
     },

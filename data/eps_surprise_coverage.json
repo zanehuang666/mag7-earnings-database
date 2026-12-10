@@ -1,15 +1,15 @@
 {
   "scope_start": "2024-11-26",
-  "scope_end": "2026-11-26",
+  "scope_end": "2026-12-09",
   "companies": 23,
-  "records": 182,
+  "records": 183,
   "by_company": {
     "AAPL": 8,
     "AMAT": 8,
     "AMD": 8,
     "AMZN": 8,
     "ASML": 8,
-    "AVGO": 8,
+    "AVGO": 9,
     "CRWV": 7,
     "CSCO": 8,
     "GOOGL": 8,

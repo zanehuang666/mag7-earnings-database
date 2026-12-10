@@ -1,0 +1,21 @@
+{
+  "ticker": "AVGO",
+  "quarter": "2026Q4",
+  "report_date": "2026-12-09",
+  "source_reported_period": "2026Q4",
+  "source_period_type": "fiscal_quarter",
+  "currency": "USD",
+  "eps_basis": "adjusted/non-GAAP diluted EPS actual and Zacks consensus reported together by Associated Press",
+  "actual_eps": 3.91,
+  "consensus_eps": 3.82,
+  "difference": 0.09,
+  "surprise_pct": 2.36,
+  "result": "beat",
+  "source_url": "https://www.greenwichtime.com/business/article/broadcom-inc-fiscal-q4-earnings-snapshot-22573310.php",
+  "source_name": "Associated Press / Zacks Investment Research",
+  "supporting_source_urls": [
+    "https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend"
+  ],
+  "verified_at": "2026-12-10",
+  "review_note": "Company release confirms non-GAAP diluted EPS 3.91; AP/Zacks gives comparable adjusted consensus 3.82 from 12 analysts. Surprise percentage calculated from displayed rounded figures."
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "full-history-draft-v1",
   "company_id": "avgo",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-10",
   "records": [
     {
       "source_id": "official_2021Q1",
@@ -309,6 +309,15 @@
       "published_at": null,
       "is_company_official": true,
       "tier2_segment_research": true
+    },
+    {
+      "source_id": "avgo_fy2026q4_release",
+      "publisher": "Broadcom Inc. via PRNewswire",
+      "document_type": "issuer earnings release",
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "published_at": "2026-12-09",
+      "is_company_official": true
     }
   ]
 }

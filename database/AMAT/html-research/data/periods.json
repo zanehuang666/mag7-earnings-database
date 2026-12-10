@@ -1,7 +1,7 @@
 {
   "schema_version": "full-history-draft-v1",
   "company_id": "amat",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-10",
   "records": [
     {
       "period_id": "2021Q1",
@@ -255,6 +255,21 @@
       "comparability_events": [
         "以报告期末所在日历季度归档；不等于公司财年季度。"
       ]
+    },
+    {
+      "period_id": "2026Q4",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 4,
+      "fiscal_label": "2026Q4（日历归档）",
+      "quarter_end": "2026-10-25",
+      "status": "reported",
+      "comparability_events": [
+        "以报告期末所在日历季度归档；本期同时为公司 FY2026Q4。",
+        "公司自 FY2026Q1 将 200 毫米设备业务从 Applied Global Services 转入 Semiconductor Systems，并将总部支持成本分配至业务分部；同比数已重列。"
+      ],
+      "quarter_start": "2026-07-27",
+      "earnings_published_at": "2026-11-12",
+      "annual_10k_status": "pending_filing"
     }
   ]
 }

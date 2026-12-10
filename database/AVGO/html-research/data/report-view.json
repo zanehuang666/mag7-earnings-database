@@ -9,7 +9,7 @@
   "group_profit_metric": "consolidated_operating_profit",
   "group_profit_label": "集团营业利润",
   "preserve_full_axis": true,
-  "traditional_intro": "按正式报告分部列示半导体解决方案与基础设施软件；营业利润另含集团未分配费用。",
+  "traditional_intro": "2026Q4 集团 GAAP 营业利润 194.36 亿美元；分部营业利润待年度 10-K 披露。",
   "ai_intro": "AI 半导体收入是半导体分部的子集，仅列示官方公告明确给出实际金额的季度。",
   "chart_context_notes": {
     "g10": "管理层 CapEx 指引修订尚未逐次核实。"

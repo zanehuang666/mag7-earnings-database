@@ -1,11 +1,6 @@
 name: Rewrite latest market analysis
 
 on:
-  push:
-    paths:
-      - .github/workflows/rewrite-latest-market-analysis.yml
-      - research-tools/rewrite_latest_market_analysis.py
-      - data/market_evidence_latest.json
   workflow_dispatch:
 
 permissions:

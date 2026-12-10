@@ -1,0 +1,9 @@
+# 新季度更新核对
+
+每家公司公布财报后，以**公司财季**为单位处理同一季度的三项资料，并核对网页显示。
+
+1. **Analysis**：收集公司公告及电话会，并另外收集财报发布后的市场新闻或具名研究机构观点。正文以这些外部来源的结论为主，说明业务变化如何改变增长、利润、现金流预期及市场定价；公司材料只用于核对经营数字。不能用 Preview 或仅凭公司公告填充市场结论。证据不足时进入 `data/analysis_update_queue.json`，不要发表官方材料限定稿。
+2. **HTML 季度研究**：按公司的云业务或硬件 skill，补最新已发布季度的 `html-research/data/` 及 `output/overview.html`。逐项核对分部收入、利润、现金流和图表；尚未披露的字段留空并标明待正式文件。运行 `backend/audit_html_coverage.py` 和 `backend/check_html_freshness.py`。旧版内嵌数据 HTML 无法由季度 JSON 检查器确认，按 `legacy_html_unverified` 人工核验。
+3. **EPS 预期差**：用同一 EPS 口径核对实际值和财报前一致预期，在 `database/<ticker>/earnings/<YYYYQn>/eps-surprise.json` 记录两项数值、差额、幅度、结果、来源和财报日期。运行 `backend/build_eps_chart_index.py`，核对 `data/eps_chart_markers.json` 的新季度圆点及 `data/eps_surprise_coverage.json`。
+
+定时 `sync-data.yml` 会收集可取得的资料、重建索引与检查队列；它不会自动取得可靠的一致预期或财报后市场研究，也不会替旧版手工 HTML 补齐新季度。季度报告和 EPS JSON 完成来源复核后再发布。

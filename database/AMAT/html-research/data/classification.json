@@ -1,7 +1,7 @@
 {
   "schema_version": "full-history-draft-v1",
   "company_id": "amat",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-10",
   "records": [
     {
       "classification_id": "tier2:semiconductor_systems",
@@ -10,7 +10,7 @@
       "parent_entity_id": "group",
       "entity_level": "reportable_segment",
       "valid_from_period_id": "2021Q1",
-      "valid_to_period_id": "2026Q3",
+      "valid_to_period_id": "2026Q4",
       "source_id": "official_2021Q1",
       "locator": "SEC Note: segment information",
       "side": "traditional",
@@ -25,7 +25,7 @@
       "parent_entity_id": "group",
       "entity_level": "reportable_segment",
       "valid_from_period_id": "2021Q1",
-      "valid_to_period_id": "2026Q3",
+      "valid_to_period_id": "2026Q4",
       "source_id": "official_2021Q1",
       "locator": "SEC Note: segment information",
       "side": "traditional",
@@ -85,7 +85,7 @@
       "parent_entity_id": "group",
       "entity_level": "adjustment",
       "valid_from_period_id": "2025Q4",
-      "valid_to_period_id": "2026Q3",
+      "valid_to_period_id": "2026Q4",
       "source_id": "official_2025Q4",
       "locator": "SEC Note: segment information",
       "side": "traditional",

@@ -53,6 +53,8 @@ def match_event(ticker: str, quarter: str, release_date: str | None, calendar: l
 def build():
     calendar = load(ROOT / "data" / "mag7.json", {}).get("calendar", {}).get("formal", {}).get("events", [])
     old_index = load(ROOT / "data" / "research_index.json", {}).get("events", {})
+    pending = {(item["ticker"], item["quarter"]): item["status"]
+               for item in load(ROOT / "data" / "analysis_update_queue.json", {}).get("items", [])}
     records = []
     for company_folder in sorted((ROOT / "database").iterdir()):
         ticker = company_folder.name
@@ -63,7 +65,13 @@ def build():
             if folder.name[:4] < "2025":
                 continue
             event = load(folder / "event.json", {})
-            release_date = event.get("earnings_date") or event.get("release_date")
+            eps = load(folder / "eps-surprise.json", {})
+            release_date = event.get("earnings_date") or event.get("release_date") or eps.get("report_date")
+            eps_reported = (eps.get("actual_eps") is not None and
+                            eps.get("result") in ("beat", "miss", "in_line", "inline", "meet") and
+                            bool(eps.get("source_url") and eps.get("report_date")))
+            official_reported = bool(load(folder / "materials" / "analysis.json", {}).get("official_release_confirmed"))
+            released = official_reported or eps_reported
             stages = {}
             for stage in ("preview", "analysis"):
                 md = folder / "analysis" / f"{stage}.md"
@@ -71,8 +79,17 @@ def build():
                 packet_path = folder / "materials" / f"{stage}.json"
                 packet = load(packet_path, {})
                 adopted = meta.get("status") not in ("rejected", "superseded") and md.exists()
+                if adopted:
+                    waiting = pending.get((ticker, folder.name)) if stage == "analysis" else None
+                    status = ("legacy_analysis_market_review_pending" if waiting == "legacy_analysis_market_review_pending"
+                              else meta.get("status") or "manual")
+                elif stage == "analysis" and released:
+                    waiting = pending.get((ticker, folder.name))
+                    status = waiting if waiting in ("awaiting_market_evidence", "market_evidence_review_pending") else "awaiting_market_evidence"
+                else:
+                    status = "source_ready" if packet.get("sources") else "unavailable"
                 stages[stage] = {
-                    "status": (meta.get("status") or "manual") if adopted else ("source_ready" if packet.get("sources") else "unavailable"),
+                    "status": status,
                     "path": relative(md) if adopted else None,
                     "source_packet": relative(packet_path) if packet_path.exists() else None,
                     "summary": summary(md.read_text(encoding="utf-8")) if adopted else "",
@@ -87,7 +104,7 @@ def build():
             records.append({"id": event_id, "ticker": ticker, "company": NAMES[ticker],
                             "tier": 1 if ticker in FIRST else 2, "quarter": folder.name, "date": date,
                             "date_basis": "calendar" if event_id in {e["id"] for e in calendar} else "filing_or_source_cutoff",
-                            "released": bool(load(folder / "materials" / "analysis.json", {}).get("official_release_confirmed")),
+                            "released": released,
                             "folder": relative(folder), "html_path": relative(html) if html.exists() else None,
                             "stages": stages})
     result = {"schema_version": 1, "generated_at": datetime.now(timezone.utc).isoformat(),

@@ -1,7 +1,7 @@
 {
   "schema_version": "diagnostic-official-v1",
   "company_id": "amat",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-10",
   "records": [
     {
       "source_id": "official_2021Q1",
@@ -209,6 +209,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
       "published_at": "2026-08-20",
       "is_company_official": true
+    },
+    {
+      "source_id": "official_2026Q4",
+      "publisher": "Applied Materials",
+      "document_type": "earnings release (Form 8-K Exhibit 99.1)",
+      "title": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+      "published_at": "2026-11-12",
+      "is_company_official": true,
+      "annual_10k_status": "pending_filing"
     }
   ]
 }
