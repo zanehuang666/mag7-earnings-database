@@ -104,6 +104,8 @@ def candidates():
         meta = read(md.with_suffix(".meta.json"), {})
         if meta.get("status") not in {"generated_review_pending", "source_limited_deterministic"}:
             continue
+        if str(meta.get("rewrite_version", "")).startswith("market-analysis-"):
+            continue  # The official-only legacy rewriter must not replace market research.
         if not matches_recorded_hash(md, meta.get("output_sha256")):
             continue  # human edit: do not overwrite
         if meta.get("rewrite_version") == VERSION:
