@@ -47,6 +47,20 @@ class HtmlQuarterCandidateTests(unittest.TestCase):
             self.assertEqual(result["status"], "pending")
             self.assertEqual(result["patch"]["facts"], [])
 
+    def test_explicit_10k_q4_interval_enters_candidate_only(self):
+        with tempfile.TemporaryDirectory() as temp:
+            self.packet(temp, "META", "2026Q4", [
+                "Revenue: USD 400,000,000,000 (full fiscal year, not Q4 alone; 2025-10-01 to 2026-09-30; US GAAP tag Revenues).",
+                "Revenue: USD 105,000,000,000 (quarter; 2026-07-01 to 2026-09-30; US GAAP tag Revenues)."])
+            root = Path(temp)
+            (root / "database/META/earnings/2026Q4/event.json").write_text(json.dumps({
+                "period_end": "2026-09-30", "filing_form": "10-K"}), encoding="utf-8")
+            result = module.extract("META", "2026Q4", root)
+            self.assertEqual(result["status"], "candidate_only")
+            self.assertEqual(result["patch"]["facts"][0]["value"], 105000.0)
+            self.assertEqual(result["patch"]["periods"][0]["research_coverage"]["revenue"]["status"],
+                             "not_verified")
+
     def test_fiscal_period_uses_existing_html_label(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -63,6 +77,26 @@ class HtmlQuarterCandidateTests(unittest.TestCase):
             self.assertEqual(result["html_period"], "FY2027Q1")
             self.assertEqual(result["patch"]["periods"][0]["fiscal_year"], 2027)
             self.assertEqual(result["patch"]["periods"][0]["fiscal_quarter"], 1)
+
+    def test_issuer_release_preserves_numeric_excerpts_for_review(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root / "database/AVGO/earnings/2027Q1/materials"
+            folder.mkdir(parents=True)
+            (folder / "analysis.json").write_text(json.dumps({
+                "official_release_confirmed": True,
+                "verification_status": "sec_8k_earnings_exhibit_discovered",
+                "release_date": "2027-03-10",
+                "sources": ["https://www.sec.gov/Archives/edgar/data/1/ex991.htm"],
+                "facts": ["Revenue $38.7 billion in the first quarter.",
+                          "This page has navigation and no financial amount.",
+                          "Operating cash flow was $15.2 billion."]}), encoding="utf-8")
+            result = module.extract("AVGO", "2027Q1", root)
+            self.assertEqual(result["status"], "candidate_only")
+            self.assertEqual(len(result["review_evidence"]), 2)
+            self.assertEqual(result["patch"]["facts"], [])
+            self.assertEqual(result["patch"]["sources"][0]["url"],
+                             "https://www.sec.gov/Archives/edgar/data/1/ex991.htm")
 
 
 if __name__ == "__main__":

@@ -26,6 +26,7 @@ SEC_QUARTER = re.compile(
 METRICS = {"Revenue": "consolidated_revenue", "Operating income": "consolidated_operating_profit",
            "Net income": "consolidated_net_profit", "Operating cash flow": "ocf"}
 TOPICS = ("source", "business_classification", "revenue", "profit", "cash_flow", "guidance", "quantity_price")
+FINANCIAL_TERMS = re.compile(r"revenue|income|profit|cash flow|capex|capital expenditure|guidance|outlook|segment|sales", re.I)
 
 
 def load(path: Path) -> dict:
@@ -42,10 +43,32 @@ def extract(ticker: str, quarter: str, root: Path = ROOT) -> dict:
               "html_period": period, "status": "pending", "reason": None,
               "source_packet": str((folder / "materials" / "analysis.json").relative_to(root)).replace("\\", "/"),
               "patch": {name: [] for name in ("sources", "periods", "facts", "classification", "guidance")},
+              "review_evidence": [],
               "research_coverage": {topic: "not_verified" for topic in TOPICS}}
     source = (packet.get("sources") or [None])[0]
-    if not packet.get("official_release_confirmed") or packet.get("verification_status") != "official_filing_text_collected" or not source or not source.startswith("https://www.sec.gov/"):
-        result["reason"] = "quarterly SEC filing packet unavailable; issuer release needs company-specific extraction"
+    if not packet.get("official_release_confirmed") or not source or not source.startswith("https://"):
+        result["reason"] = "confirmed official earnings release with HTTPS source is unavailable"
+        return result
+    if (packet.get("verification_status") != "official_filing_text_collected"
+            or not source.startswith("https://www.sec.gov/")):
+        source_id = f"candidate_release_{period}"
+        result["patch"]["sources"].append({
+            "source_id": source_id, "publisher": ticker,
+            "document_type": "issuer earnings release or SEC 8-K exhibit",
+            "title": f"{ticker} {quarter} official earnings release",
+            "url": source, "published_at": packet.get("release_date") or event.get("earnings_date"),
+            "is_company_official": True})
+        result["review_evidence"] = [
+            {"source_id": source_id, "locator": f"materials/analysis.json facts[{index}]",
+             "excerpt": " ".join(str(line).split())[:450]}
+            for index, line in enumerate(packet.get("facts") or [])
+            if re.search(r"\d", str(line)) and FINANCIAL_TERMS.search(str(line))
+        ][:20]
+        if result["review_evidence"]:
+            result["status"] = "candidate_only"
+            result["reason"] = "official release excerpts collected; structured segments and cash-flow topics require source review"
+        else:
+            result["reason"] = "official release has no extractable numeric financial lines"
         return result
     parsed = []
     for statement in packet.get("facts", []):

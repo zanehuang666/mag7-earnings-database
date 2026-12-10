@@ -11,7 +11,7 @@
 3. 运行 `research-tools/build_diagnostic_html.py`。只有带 `auto_generated_from_official_packets` 标记、且页面哈希未被人工修改的诊断报告才会自动重建。新增资料无变化时跳过。报告以五类 JSON 和单文件 HTML 保存，模板运行器在 `research-tools/report-renderer/`。
 4. 重建 `data/library_index.json`、`data/html_coverage.json` 和 `data/html_update_queue.json`，网页从索引显示现行报告、自动候选稿、原始 Markdown 与更新状态。
 
-新季度的完整 HTML 使用 `html_quarter_candidate.py` 和 `publish_latest_html.py`：官方来源不足时只保存候选，五类 JSON、分部/利润/现金流和逐期来源核验都齐全时才运行静态与 Chrome 检查并替换正式页面；状态保存在 `data/quarterly_auto_update.json`。
+新季度的完整 HTML 使用 `html_quarter_candidate.py` 和 `publish_latest_html.py`：SEC 10-K 若在同一申报中明确提供三个月的 Q4 单季 XBRL 值，会将它与全年值分开存入官方资料包，并提取为集团指标候选；全年值仍不能代替 Q4。先于 10-Q 发布的公司业绩稿或 SEC 8-K 附件会保存带来源定位的数字摘录，供分部、利润、现金流、指引和量价逐项核对；摘录不会自动进入正式图表。五类 JSON 和逐期来源核验都齐全时才运行静态与 Chrome 检查并替换正式页面；状态保存在 `data/quarterly_auto_update.json`。
 
 ## 资料与验收边界
 

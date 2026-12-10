@@ -1,7 +1,8 @@
 """Collect compact, auditable quarterly source packets from SEC filings.
 
 The SEC companyfacts API supplies only facts whose accession matches the cited
-filing. A 10-K is labelled annual; its facts are never presented as Q4 alone.
+filing. A 10-K annual fact stays annual; an explicit three-month fact from the
+same filing may be labelled Q4 standalone.
 """
 from __future__ import annotations
 
@@ -63,6 +64,30 @@ def metric(facts: dict, accession: str, end: str, form: str, label: str):
     return None
 
 
+def standalone_q4_metric(facts: dict, accession: str, end: str, label: str):
+    """Use a 10-K's own three-month Q4 fact only when its interval is explicit.
+
+    The annual fact and a comparable Q4 fact may share a tag and accession.
+    Choosing by the exact start/end interval avoids relabelling annual data.
+    """
+    gaap = facts.get("facts", {}).get("us-gaap", {})
+    for tag in TAGS[label]:
+        entries = gaap.get(tag, {}).get("units", {}).get("USD", [])
+        candidates = [row for row in entries if row.get("accn") == accession
+                      and row.get("form") == "10-K" and row.get("end") == end
+                      and row.get("start") and isinstance(row.get("val"), (int, float))
+                      and 60 <= (date.fromisoformat(end) - date.fromisoformat(row["start"])).days <= 110]
+        if not candidates:
+            continue
+        values = {row["val"] for row in candidates}
+        starts = {row["start"] for row in candidates}
+        if len(values) != 1 or len(starts) != 1:
+            return None
+        row = candidates[0]
+        return f"{label}: USD {row['val']:,} (quarter; {row['start']} to {end}; US GAAP tag {tag})."
+    return None
+
+
 def files_for_ticker(ticker: str, cik: int) -> tuple[str, int, list[dict]]:
     number = str(cik).zfill(10)
     filings = fetch(f"https://data.sec.gov/submissions/CIK{number}.json")["filings"]
@@ -97,6 +122,8 @@ def collect(ticker: str, cik: int) -> tuple[str, int]:
         accession = row["accessionNumber"]
         url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accession.replace('-', '')}/{row['primaryDocument']}"
         observed = [metric(facts, accession, end, row["form"], label) for label in TAGS]
+        if row["form"] == "10-K":
+            observed.extend(standalone_q4_metric(facts, accession, end, label) for label in TAGS)
         found = [x for x in observed if x]
         if not found:
             continue
@@ -111,9 +138,21 @@ def collect(ticker: str, cik: int) -> tuple[str, int]:
         packet = {"ticker": ticker, "calendar_quarter": quarter, "cutoff": row["filingDate"] + "T23:59:59Z",
                   "sources": [url], "facts": found, "official_release_confirmed": True,
                   "verification_status": "official_filing_text_collected",
-                  "note": "Numbers extracted from SEC XBRL for this accession. 10-K figures are annual, not Q4 standalone; source review pending."}
-        if not (materials / "analysis.json").exists():
-            (materials / "analysis.json").write_text(json.dumps(packet, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                  "note": "Numbers extracted from SEC XBRL for this accession. A 10-K value is Q4 standalone only when its explicit three-month interval is labelled quarter; source review pending."}
+        analysis_path = materials / "analysis.json"
+        if not analysis_path.exists():
+            analysis_path.write_text(json.dumps(packet, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        elif row["form"] == "10-K":
+            current = json.loads(analysis_path.read_text(encoding="utf-8"))
+            # Only enrich this collector's own SEC packet. Human or issuer
+            # research is never replaced by scheduled XBRL collection.
+            if (current.get("verification_status") == "official_filing_text_collected"
+                    and current.get("sources") == [url]):
+                quarter_facts = [fact for fact in found if "(quarter;" in fact]
+                additions = [fact for fact in quarter_facts if fact not in current.get("facts", [])]
+                if additions:
+                    current["facts"] = list(current.get("facts", [])) + additions
+                    analysis_path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         previous = [r for r in ordered if r["reportDate"] < end and r["filingDate"] < row["filingDate"]]
         if previous and not (materials / "preview.json").exists():
             prior = previous[-1]
@@ -127,7 +166,7 @@ def collect(ticker: str, cik: int) -> tuple[str, int]:
                        "note": "Retrospective preview based only on the previous SEC filing; not a contemporaneous prediction."}
             if preview["facts"]:
                 (materials / "preview.json").write_text(json.dumps(preview, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        readable = f"# {ticker} {quarter} SEC 原始资料\n\n- 报告期末：{end}\n- 申报日期：{row['filingDate']}\n- 表格：{row['form']}\n- [SEC 原件]({url})\n\n" + "\n".join(f"- {x}" for x in found) + "\n\n10-K 数值为全年值，不代表单独第四季度。\n"
+        readable = f"# {ticker} {quarter} SEC 原始资料\n\n- 报告期末：{end}\n- 申报日期：{row['filingDate']}\n- 表格：{row['form']}\n- [SEC 原件]({url})\n\n" + "\n".join(f"- {x}" for x in found) + "\n\n10-K 中仅明确标注 quarter 的三个月区间可作为第四季度单季值；全年值不能代替。\n"
         if not (materials / "README.md").exists():
             (materials / "README.md").write_text(readable, encoding="utf-8")
         saved += 1
