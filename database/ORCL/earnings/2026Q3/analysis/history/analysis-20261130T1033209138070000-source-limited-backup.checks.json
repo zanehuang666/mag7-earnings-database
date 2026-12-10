@@ -1,0 +1,14 @@
+{
+  "english_draft": "Oracle official FY2027 Q1 release dated 2026-09-10; quarter ended 2026-08-31.\nTotal revenue USD 19.345 billion, +30% year over year; Cloud revenue USD 11.607 billion, +62% year over year.\nCloud Infrastructure IaaS revenue about USD 7.4 billion, +121% year over year; Cloud Applications SaaS about USD 4.2 billion, +10% year over year.\nGAAP operating income about USD 6.7 billion; non-GAAP operating income about USD 8.2 billion. Distinguish these bases.\nRemaining performance obligations USD 664 billion. Company says Q1 free cash flow was negative USD 5 billion.",
+  "reader_questions": [
+    "财年与自然季度是否被混淆？",
+    "利润与现金流的差异有何证据？",
+    "哪些结论超出已提供的官方来源？"
+  ],
+  "fact_checks": [
+    "只使用所列来源。",
+    "未提供的指引、共识和市场反应标待核。",
+    "全年值不当作单季值。"
+  ],
+  "generation_note": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+}

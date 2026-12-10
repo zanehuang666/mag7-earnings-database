@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-29T09:23:08.382638+00:00",
+  "cutoff": "2026-08-26T23:59:59",
+  "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027/"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "36d7c66a0d0a914bf5869465edc3987fb6acce249726409bb2d7bd604ce94b08",
+  "output_sha256": "f65a0bfe57ffd6361e6fb0edbe4a009c5b9662f7b3f53a045928917108e6b60d"
+}

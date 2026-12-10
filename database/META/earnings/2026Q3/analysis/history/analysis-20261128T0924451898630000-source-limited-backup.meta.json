@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-28T09:24:45.189863+00:00",
+  "cutoff": "2026-11-19T12:00:00+08:00",
+  "sources": [
+    "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "4e1ad21eac8cd83e71bdf690e316ccc825bfb733f58f7c51e9b6b92e6aa9f3fc",
+  "output_sha256": "57f95e462eceb3477941969daf70e8b0574dd452de12efebcccd5d2c6be859c8"
+}

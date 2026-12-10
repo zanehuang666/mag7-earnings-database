@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-30T10:33:20.913807+00:00",
+  "cutoff": "2026-11-19T12:00:00+08:00",
+  "sources": [
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "6a773b5260451ef71f6b0e5ee0647a047cd620b2d0cc9237300ba39b01cea213",
+  "output_sha256": "3356ecdf9da1f50bb5c0f44f03c6c49c51cc33df49559d07582ce3b1bef24fb1"
+}

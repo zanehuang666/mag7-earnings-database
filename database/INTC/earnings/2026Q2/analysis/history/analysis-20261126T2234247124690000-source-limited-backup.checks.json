@@ -1,0 +1,13 @@
+{
+  "english_draft": "Intel's official release (July 23, 2026) reports second-quarter 2026 revenue of $16.1 billion, up 25% year over year, GAAP EPS of $(2.16) and non-GAAP EPS of $0.42. Guidance for third-quarter 2026 is $15.8–16.8 billion revenue, with GAAP EPS of $0.31 and non-GAAP EPS of $0.38. No consensus, segment, margin or stock-reaction data appears in the source. A same-period preview does not exist.",
+  "reader_questions": [
+    "为什么 GAAP 每股 −2.16 美元与非 GAAP 每股 0.42 美元相差 2.58 美元？",
+    "25% 的同比增长对应哪个基期数字，各分部又贡献多少？",
+    "第三季度 158 亿至 168 亿美元指引依赖哪些假设？"
+  ],
+  "fact_checks": [
+    "营收 161 亿美元与同比 +25% 均出自 2026 财年第二季度官方新闻稿，币种为美元。",
+    "GAAP 每股 −2.16 美元与非 GAAP 每股 0.42 美元为公司披露口径，差异原因未在来源中说明。",
+    "第三季度营收与每股数据为前瞻性估计，不是已实现结果；本稿未把任何 10-K 全年值当作单季值。"
+  ]
+}

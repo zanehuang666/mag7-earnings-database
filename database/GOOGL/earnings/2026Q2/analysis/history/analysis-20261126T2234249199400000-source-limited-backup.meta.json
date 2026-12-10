@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-26T22:34:24.919940+00:00",
+  "cutoff": "2026-07-22T23:59:59",
+  "sources": [
+    "https://s206.q4cdn.com/479360582/files/doc_news/2026/Jul/22/attachments/2026q2-alphabet-earnings-release.pdf"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "55744b2b2564d4592a5ec75b22d6a7a452f267cc0488a05bb9cb6f908977fb73",
+  "output_sha256": "8347a486121c6ac4a898a8c655ee7525c2cbdc8fd612c5be87fa58d5361df479"
+}

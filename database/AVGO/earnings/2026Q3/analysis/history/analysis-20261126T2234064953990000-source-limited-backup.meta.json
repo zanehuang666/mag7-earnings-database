@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-26T22:34:06.495399+00:00",
+  "cutoff": "2026-11-19T12:00:00+08:00",
+  "sources": [
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "45fbb79358e6229645e16badeaca337f229f8b9c8e8c75c187bdd7f4fe867e8b",
+  "output_sha256": "7f40e3a1877908e29187c6e1c8d092708a62c20330d0b942d3bd7f6580411c80"
+}

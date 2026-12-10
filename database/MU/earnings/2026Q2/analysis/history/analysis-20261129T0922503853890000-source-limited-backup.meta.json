@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-29T09:22:50.385389+00:00",
+  "cutoff": "2026-06-24T23:59:59",
+  "sources": [
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-Third-Quarter-of-Fiscal-2026/default.aspx"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "17a29dd3675d805ece6bb2934eb5a506323e03ea780ab8663beb97668a002eb3",
+  "output_sha256": "31582b6f2c430133b1d7d13a21449e05aade716d025d561920ea7068ef0d4f2e"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T01:57:57.144444+00:00",
+  "generated_at": "2026-12-10T02:00:43.975484+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -1894,18 +1894,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/AVGO/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/AVGO/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "Broadcom 2026 财年第三季度（截至 2026 年 8 月 2 日）业绩超出市场预期，但第四季度营收指引低于分析师共识，股价承压。据路透社报道，公司第三季度总营收为 295.9 亿美元，超过分析师预期的 293.6 亿美元；AI 半导体营收同比增长超过两倍，达到 167 亿美元。然而，公司对第四季度…",
           "cutoff": "2026-11-19T12:00:00+08:00",
-          "generated_at": "2026-11-26T22:34:06.495399+00:00",
+          "generated_at": "2026-11-26T09:18:54.632520+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/AVGO/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/AVGO/earnings/2026Q3/analysis/history/analysis-20261120130640.md",
             "database/AVGO/earnings/2026Q3/analysis/history/analysis-20261126T091854632061Z.md",
-            "database/AVGO/earnings/2026Q3/analysis/history/analysis-20261126T223406494648Z.md"
+            "database/AVGO/earnings/2026Q3/analysis/history/analysis-20261126T223406494648Z.md",
+            "database/AVGO/earnings/2026Q3/analysis/history/analysis-20261126T2234064953990000-source-limited-backup.md"
           ]
         }
       }
@@ -2787,17 +2788,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/GOOGL/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/GOOGL/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-07-22T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "Alphabet 2026年第二季度营收同比增长24%至1198亿美元，超出华尔街预期的1165.1亿美元；每股收益9.11美元，远超市场预期的2.88美元。据美联社报道，这一业绩表明公司庞大的AI支出正在产生回报，广告收入表现强劲。Investing.com指出，这是Alphabet连续第12个季度实现两位…",
           "cutoff": "2026-07-22T23:59:59",
-          "generated_at": "2026-11-26T22:34:24.919940+00:00",
+          "generated_at": "2026-11-26T09:15:59.847921+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/GOOGL/earnings/2026Q2/analysis/history/analysis-20261120134321.md",
             "database/GOOGL/earnings/2026Q2/analysis/history/analysis-20261126T091559847451Z.md",
-            "database/GOOGL/earnings/2026Q2/analysis/history/analysis-20261126T223424919134Z.md"
+            "database/GOOGL/earnings/2026Q2/analysis/history/analysis-20261126T223424919134Z.md",
+            "database/GOOGL/earnings/2026Q2/analysis/history/analysis-20261126T2234249199400000-source-limited-backup.md"
           ]
         }
       }
@@ -3087,17 +3089,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/INTC/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/INTC/earnings/2026Q2/materials/analysis.json",
-          "summary": "来源：Intel 官方新闻稿《Intel Reports Second-Quarter 2026 Financial Results》，2026 年 7 月 23 日发布（官方链接）。",
+          "summary": "据路透社报道，英特尔对第三财季的营收与利润指引均高于 LSEG 汇总的分析师平均预期，推动其股价在盘后交易中上涨 5.2%。路透社将这一表现归因于 AI 数据中心建设对 CPU 需求的拉动，并称公司因此上调了未来两年的支出计划。英特尔官方新闻稿显示，第二财季营收为 161 亿美元，同比增长 25%，非 GAA…",
           "cutoff": "2026-11-19T06:12:37.962794+00:00",
-          "generated_at": "2026-11-26T22:34:24.712469+00:00",
+          "generated_at": "2026-11-26T09:21:57.326593+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/INTC/earnings/2026Q2/analysis/history/analysis-20261120133319.md",
             "database/INTC/earnings/2026Q2/analysis/history/analysis-20261126T092157326104Z.md",
-            "database/INTC/earnings/2026Q2/analysis/history/analysis-20261126T223424711668Z.md"
+            "database/INTC/earnings/2026Q2/analysis/history/analysis-20261126T223424711668Z.md",
+            "database/INTC/earnings/2026Q2/analysis/history/analysis-20261126T2234247124690000-source-limited-backup.md"
           ]
         }
       }
@@ -3683,18 +3686,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/META/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/META/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-07-29T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "Meta 2026年第二季度营收超预期，但利润与现金流双双承压。据美联社报道，公司当季营收608.01亿美元，同比增长28%，高于FactSet分析师平均预期的602.2亿美元；但每股收益6.18美元，低于预期的7.19美元。路透社指出，自由现金流骤降至仅7.84亿美元，同比暴跌91%，为2022年底以来最大…",
           "cutoff": "2026-07-29T23:59:59",
-          "generated_at": "2026-11-28T09:24:47.894351+00:00",
+          "generated_at": "2026-11-26T09:36:47.501836+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/META/earnings/2026Q2/analysis/history/analysis-20261119170730.md",
             "database/META/earnings/2026Q2/analysis/history/analysis-20261120132400.md",
             "database/META/earnings/2026Q2/analysis/history/analysis-20261126T093647501279Z.md",
-            "database/META/earnings/2026Q2/analysis/history/analysis-20261128T092447893675Z.md"
+            "database/META/earnings/2026Q2/analysis/history/analysis-20261128T092447893675Z.md",
+            "database/META/earnings/2026Q2/analysis/history/analysis-20261128T0924478943510000-source-limited-backup.md"
           ]
         }
       }
@@ -3725,18 +3729,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/META/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/META/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "Meta 2026财年第三季度（截至2026年9月30日）营收646.01亿美元，同比增长26%。据AP报道，营收高于分析师预估，CEO扎克伯格表示Muse账户数已突破1000万。Reuters报道标题显示，Meta股价下跌，市场对AI相关支出的担忧升温。GAAP营业利润为129.88亿美元，其中包含一笔98…",
           "cutoff": "2026-11-19T12:00:00+08:00",
-          "generated_at": "2026-11-28T09:24:45.189863+00:00",
+          "generated_at": "2026-11-26T09:36:24.743172+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/META/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/META/earnings/2026Q3/analysis/history/analysis-20261120125639.md",
             "database/META/earnings/2026Q3/analysis/history/analysis-20261126T093624742721Z.md",
-            "database/META/earnings/2026Q3/analysis/history/analysis-20261128T092445189197Z.md"
+            "database/META/earnings/2026Q3/analysis/history/analysis-20261128T092445189197Z.md",
+            "database/META/earnings/2026Q3/analysis/history/analysis-20261128T0924451898630000-source-limited-backup.md"
           ]
         }
       }
@@ -3987,17 +3992,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/MSFT/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/MSFT/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-07-29T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "据路透社报道，微软 fiscal fourth quarter（截至 2026 年 6 月 30 日）云业务增长超出华尔街预期，Azure 营收同比增长 43%，高于 Visible Alpha 统计的分析师共识预期 39.98%。路透社将这一结果解读为微软巨额 AI 基础设施支出正在产生回报的信号，并称其缓…",
           "cutoff": "2026-07-29T23:59:59",
-          "generated_at": "2026-11-28T09:25:08.200070+00:00",
+          "generated_at": "2026-11-26T09:23:34.907066+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/MSFT/earnings/2026Q2/analysis/history/analysis-20261120132400.md",
             "database/MSFT/earnings/2026Q2/analysis/history/analysis-20261126T092334906590Z.md",
-            "database/MSFT/earnings/2026Q2/analysis/history/analysis-20261128T092508199366Z.md"
+            "database/MSFT/earnings/2026Q2/analysis/history/analysis-20261128T092508199366Z.md",
+            "database/MSFT/earnings/2026Q2/analysis/history/analysis-20261128T0925082000700000-source-limited-backup.md"
           ]
         }
       }
@@ -4027,18 +4033,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/MSFT/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/MSFT/earnings/2026Q3/materials/analysis.json",
-          "summary": "口径说明：用户所称“MSFT 2026Q3”，按日历季度对应微软 FY2027 Q1。该季度截至 2026年9月30日，官方新闻稿/网播于 2026年10月28日 发布。币种为美元。来源：Microsoft FY2027 Q1 press release webcast。",
+          "summary": "Reuters 在 2026 年 10 月 28 日财报发布后的报道中，将微软本季表现概括为“云增长与现金流缓解了 AI 支出担忧”。Reuters 援引 Visible Alpha 数据指出，Azure 收入增长 48% 至 331.7 亿美元，高于 328.4 亿美元的市场预期；自由现金流为 186 亿美…",
           "cutoff": "2026-11-19T10:11:19.336769+00:00",
-          "generated_at": "2026-11-28T09:25:08.357243+00:00",
+          "generated_at": "2026-11-26T09:45:59.608313+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/MSFT/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/MSFT/earnings/2026Q3/analysis/history/analysis-20261120124804.md",
             "database/MSFT/earnings/2026Q3/analysis/history/analysis-20261126T094559607759Z.md",
-            "database/MSFT/earnings/2026Q3/analysis/history/analysis-20261128T092508356597Z.md"
+            "database/MSFT/earnings/2026Q3/analysis/history/analysis-20261128T092508356597Z.md",
+            "database/MSFT/earnings/2026Q3/analysis/history/analysis-20261128T0925083572430000-source-limited-backup.md"
           ]
         }
       }
@@ -4288,17 +4295,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/MU/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/MU/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-06-24T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "美光科技（Micron Technology, Inc.，纳斯达克：MU）于2026年6月24日发布2026财年第三季度（截至2026年5月28日）财报，业绩与指引均大幅超越华尔街预期。据公司官方财报，当季营收414.56亿美元，GAAP净利润282.43亿美元、摊薄每股收益24.67美元，非GAAP净利润2…",
           "cutoff": "2026-06-24T23:59:59",
-          "generated_at": "2026-11-29T09:22:50.385389+00:00",
+          "generated_at": "2026-11-26T09:39:01.350464+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/MU/earnings/2026Q2/analysis/history/analysis-20261120153950.md",
             "database/MU/earnings/2026Q2/analysis/history/analysis-20261126T093901349921Z.md",
-            "database/MU/earnings/2026Q2/analysis/history/analysis-20261129T092250384542Z.md"
+            "database/MU/earnings/2026Q2/analysis/history/analysis-20261129T092250384542Z.md",
+            "database/MU/earnings/2026Q2/analysis/history/analysis-20261129T0922503853890000-source-limited-backup.md"
           ]
         }
       }
@@ -4328,17 +4336,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/MU/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/MU/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T10:11:19.340697+00:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "美光科技（Micron Technology）2026财年第四季度（截至2026年9月3日，对应日历2026年第三季度）营收与盈利均超市场预期，且对下一季度给出高于共识的指引，显示AI驱动的存储芯片景气周期仍在延续。官方财报显示，该季度营收为542.29亿美元。Reuters指出，第四季度营收同比增长超过三倍…",
           "cutoff": "2026-11-19T10:11:19.340697+00:00",
-          "generated_at": "2026-11-29T09:22:49.168814+00:00",
+          "generated_at": "2026-11-26T09:38:38.534847+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/MU/earnings/2026Q3/analysis/history/analysis-20261120125639.md",
             "database/MU/earnings/2026Q3/analysis/history/analysis-20261126T093838534286Z.md",
-            "database/MU/earnings/2026Q3/analysis/history/analysis-20261129T092249168057Z.md"
+            "database/MU/earnings/2026Q3/analysis/history/analysis-20261129T092249168057Z.md",
+            "database/MU/earnings/2026Q3/analysis/history/analysis-20261129T0922491688140000-source-limited-backup.md"
           ]
         }
       }
@@ -4921,17 +4930,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/NVDA/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/NVDA/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-08-26T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "据路透社报道，英伟达在2026年8月26日盘后给出截至2026年10月的第三财季营收指引为1080亿美元（上下浮动2%），高于LSEG汇编的分析师平均预期1041.9亿美元。路透社还报道，公司罕见地给出下一财年（截至2028年1月）营收增长约70%的预测，而分析师平均预期仅为44%；该预测并非官方新闻稿中的指…",
           "cutoff": "2026-08-26T23:59:59",
-          "generated_at": "2026-11-29T09:23:08.382638+00:00",
+          "generated_at": "2026-11-26T09:26:16.850465+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/NVDA/earnings/2026Q3/analysis/history/analysis-20261120130640.md",
             "database/NVDA/earnings/2026Q3/analysis/history/analysis-20261126T092616850012Z.md",
-            "database/NVDA/earnings/2026Q3/analysis/history/analysis-20261129T092308381672Z.md"
+            "database/NVDA/earnings/2026Q3/analysis/history/analysis-20261129T092308381672Z.md",
+            "database/NVDA/earnings/2026Q3/analysis/history/analysis-20261129T0923083826380000-source-limited-backup.md"
           ]
         }
       }
@@ -4961,18 +4971,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/NVDA/earnings/2026Q4/analysis/analysis.md",
           "source_packet": "database/NVDA/earnings/2026Q4/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T10:11:19.339698+00:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "路透报道，英伟达在截至 2026 年 10 月 25 日的 2027 财年第三季度业绩超出华尔街预期，并给出高于分析师共识的第四季度收入指引，股价盘后一度上涨 2%。但路透同时指出，盘后反应相对温和，期权市场此前计入的波动更大，说明投资者更关注增长的资金来源、利润率的可持续性，以及公司在创始人黄仁勋离任后能否…",
           "cutoff": "2026-11-19T10:11:19.339698+00:00",
-          "generated_at": "2026-11-29T09:23:12.918103+00:00",
+          "generated_at": "2026-11-26T09:25:56.800741+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/NVDA/earnings/2026Q4/analysis/history/analysis-20261119170730.md",
             "database/NVDA/earnings/2026Q4/analysis/history/analysis-20261120122927.md",
             "database/NVDA/earnings/2026Q4/analysis/history/analysis-20261126T092556800278Z.md",
-            "database/NVDA/earnings/2026Q4/analysis/history/analysis-20261129T092312917258Z.md"
+            "database/NVDA/earnings/2026Q4/analysis/history/analysis-20261129T092312917258Z.md",
+            "database/NVDA/earnings/2026Q4/analysis/history/analysis-20261129T0923129181030000-source-limited-backup.md"
           ]
         }
       }
@@ -5188,17 +5199,18 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/ORCL/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-06-10T23:59:59。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "Oracle 2026财年第四季度总营收192亿美元，同比增长21%；云收入（IaaS加SaaS）99亿美元，同比增长47%，其中云基础设施58亿美元，同比大增93%，云应用41亿美元，同比增长10%。GAAP每股收益1.45美元，非GAAP每股收益2.11美元。剩余履约义务（RPO）从553亿美元增至638…",
           "cutoff": "2026-06-10T23:59:59",
-          "generated_at": "2026-11-30T10:33:26.382165+00:00",
+          "generated_at": "2026-11-26T09:39:44.615130+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261120134321.md",
             "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261126T093944614625Z.md",
-            "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261130T103326381290Z.md"
+            "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261130T103326381290Z.md",
+            "database/ORCL/earnings/2026Q2/analysis/history/analysis-20261130T1033263821650000-source-limited-backup.md"
           ]
         }
       }
@@ -5229,18 +5241,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/ORCL/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T12:00:00+08:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "路透社报道，甲骨文（Oracle）2027财年第一季度营收超出华尔街预期，并上调全年利润指引，主要受企业AI支出推动的云服务需求提振。公司官方数据显示，截至2026年8月31日的季度总营收为193.45亿美元，同比增长30%；云收入为116.07亿美元，同比增长62%。路透社指出，这一业绩表明甲骨文在数据中心…",
           "cutoff": "2026-11-19T12:00:00+08:00",
-          "generated_at": "2026-11-30T10:33:20.913807+00:00",
+          "generated_at": "2026-11-26T09:26:37.757957+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261120130640.md",
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261126T092637757501Z.md",
-            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T103320910621Z.md"
+            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T103320910621Z.md",
+            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T1033209138070000-source-limited-backup.md"
           ]
         }
       }
@@ -5494,18 +5507,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/SKHX/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/SKHX/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T05:59:14.885795+00:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "SK hynix 于 2026 年 7 月 29 日公布 2026 年第二季度业绩，营收 79.3187 万亿韩元，营业利润 60.5426 万亿韩元，净利润 93.9226 万亿韩元，均创公司单季历史新高（公司原文）。但 Reuters 报道，营业利润低于 LSEG SmartEstimate 的 64 万…",
           "cutoff": "2026-11-19T05:59:14.885795+00:00",
-          "generated_at": "2026-11-30T10:33:51.169272+00:00",
+          "generated_at": "2026-11-26T09:28:00.681123+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261119170730.md",
             "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261120133319.md",
             "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261126T092800680541Z.md",
-            "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261130T103351168359Z.md"
+            "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261130T103351168359Z.md",
+            "database/SKHX/earnings/2026Q2/analysis/history/analysis-20261130T1033511692720000-source-limited-backup.md"
           ]
         }
       }
@@ -5536,18 +5550,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/SKHX/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/SKHX/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T05:59:23.950711+00:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "SK hynix 2026年第三季度营收首次突破100万亿韩元，营业利润创历史新高。公司官方数据显示，第三季度营收为104.6155万亿韩元，营业利润为83.3338万亿韩元，营业利润率80%，净利润39.7756万亿韩元，净利率38%。首席执行官Kwak Noh-Jung在财报说明会上表示，公司已停止对So…",
           "cutoff": "2026-11-19T05:59:23.950711+00:00",
-          "generated_at": "2026-11-30T10:33:50.508724+00:00",
+          "generated_at": "2026-11-26T09:27:35.430701+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261120124804.md",
             "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261126T092735430212Z.md",
-            "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261130T103350507736Z.md"
+            "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261130T103350507736Z.md",
+            "database/SKHX/earnings/2026Q3/analysis/history/analysis-20261130T1033505087240000-source-limited-backup.md"
           ]
         }
       }
@@ -5765,18 +5780,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/SMSN/earnings/2026Q2/analysis/analysis.md",
           "source_packet": "database/SMSN/earnings/2026Q2/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T05:58:29.318383+00:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "三星电子2026年第二季度营收171.5万亿韩元，营业利润89.5万亿韩元，双双创下历史新高，普通股与优先股每股收益增长52%至10,849韩元。设备解决方案（DS）部门是利润核心，营收127.5万亿韩元、营业利润89.2万亿韩元；移动体验（MX）与网络业务则录得营业亏损0.7万亿韩元。业绩预告阶段，路透社报…",
           "cutoff": "2026-11-19T05:58:29.318383+00:00",
-          "generated_at": "2026-12-01T04:11:24.959088+00:00",
+          "generated_at": "2026-11-26T09:40:11.404989+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261119170730.md",
             "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261120132400.md",
             "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261126T094011404457Z.md",
-            "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261201T041124958365Z.md"
+            "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261201T041124958365Z.md",
+            "database/SMSN/earnings/2026Q2/analysis/history/analysis-20261201T0411249590880000-source-limited-backup.md"
           ]
         }
       }
@@ -5807,18 +5823,19 @@
           ]
         },
         "analysis": {
-          "status": "legacy_analysis_market_review_pending",
+          "status": "generated_review_pending",
           "path": "database/SMSN/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/SMSN/earnings/2026Q3/materials/analysis.json",
-          "summary": "资料截止：2026-11-19T05:58:31.328454+00:00。以下仅根据公司或监管原件可确认的项目整理。",
+          "summary": "三星电子2026年第三季度营业利润达到107.4万亿韩元（约801.7亿美元），成为全球首家季度营业利润突破100万亿韩元的科技公司，略高于LSEG SmartEstimate调查的106.1万亿韩元预期。公司官方数据显示，当季合并营收195.3万亿韩元，环比增长14%，创历史新高。这标志着三星连续第四个季度…",
           "cutoff": "2026-11-19T05:58:31.328454+00:00",
-          "generated_at": "2026-12-01T04:11:21.030142+00:00",
+          "generated_at": "2026-11-26T09:28:21.206193+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261120123828.md",
             "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261126T092821205707Z.md",
-            "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261201T041121029424Z.md"
+            "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261201T041121029424Z.md",
+            "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261201T0411210301420000-source-limited-backup.md"
           ]
         }
       }

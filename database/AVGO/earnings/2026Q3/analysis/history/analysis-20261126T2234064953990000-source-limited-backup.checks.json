@@ -1,0 +1,14 @@
+{
+  "english_draft": "Broadcom official FY2026 Q3 release dated 2026-09-02; quarter ended 2026-08-02.\nRevenue about USD 29.6 billion, +86% year over year; GAAP operating income USD 16.0 billion; non-GAAP operating income USD 20.1 billion.\nAI semiconductor revenue USD 16.7 billion, +221% year over year, per company CEO statement.\nOperating cash flow USD 14.2 billion; capex USD 0.5 billion; free cash flow USD 13.7 billion.\nFY2026 Q4 revenue guidance about USD 34.8 billion; expected AI semiconductor revenue USD 21.7 billion. These are company forecasts.",
+  "reader_questions": [
+    "财年与自然季度是否被混淆？",
+    "利润与现金流的差异有何证据？",
+    "哪些结论超出已提供的官方来源？"
+  ],
+  "fact_checks": [
+    "只使用所列来源。",
+    "未提供的指引、共识和市场反应标待核。",
+    "全年值不当作单季值。"
+  ],
+  "generation_note": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+}

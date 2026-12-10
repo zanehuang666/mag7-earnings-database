@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-30T10:33:50.508724+00:00",
+  "cutoff": "2026-11-19T05:59:23.950711+00:00",
+  "sources": [
+    "https://news.skhynix.com/en/q3-2026-business-results/"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "121fded4f94d28992d74aa8567b119635026c07a91b814f8cebe656ab14744b6",
+  "output_sha256": "3febdba5510818546ea3910554df241294b7d55553a2d0a0a36bd1e80d7c2b1c"
+}

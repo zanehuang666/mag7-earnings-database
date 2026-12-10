@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-30T10:33:26.382165+00:00",
+  "cutoff": "2026-06-10T23:59:59",
+  "sources": [
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "f2fc1f905aca633e574d10db6dae46e68b3873fc81d955964a962c8f7f581efe",
+  "output_sha256": "438f2025bcbf8c5250c1cdbafb43cea04c06627a3bde771b5968e3a9a516f03e"
+}

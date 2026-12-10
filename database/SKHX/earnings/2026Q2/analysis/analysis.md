@@ -1,13 +1,21 @@
-# SKHX 2026Q2 财报后分析（资料有限草稿）
+# SKHX 2026Q2 财报后市场分析
 
-资料截止：2026-11-19T05:59:14.885795+00:00。以下仅根据[公司或监管原件](https://news.skhynix.com/en/q2-2026-business-results/)可确认的项目整理。
+## 一、主要结论
 
-## 已核事实
+SK hynix 于 2026 年 7 月 29 日公布 2026 年第二季度业绩，营收 79.3187 万亿韩元，营业利润 60.5426 万亿韩元，净利润 93.9226 万亿韩元，均创公司单季历史新高（[公司原文](https://news.skhynix.com/en/q2-2026-business-results/)）。但 Reuters 报道，营业利润低于 LSEG SmartEstimate 的 64 万亿韩元预测，营收也低于 84 万亿韩元预测，公司将差距归因于部分先进产品出货延迟，拖累了主力 DRAM 的价格涨幅（[Reuters](https://www.reuters.com/world/asia-pacific/sk-hynix-q2-profit-jumps-557-ai-chip-demand-misses-forecasts-2026-07-28/)）。市场反应剧烈：Reuters 报道 SK hynix 股价当日收跌 9.6%，基准 KOSPI 收跌 6%。因此，“创纪录”与“不及预期”并不矛盾，前者是同比与环比口径，后者是相对分析师预期和股价反应口径。
 
-- PRESS SK hynix Announces 2Q26 Financial Results ▪ Reports revenues of 79.3187 trillion won, operating profit of 60.5426 trillion won, net profit of 93.9226 trillion won ▪ Record-Breaking Quarterly Performance Driven by High-Value Product Sales Amid Strong AI Demand; Cumulative First-Half Revenue Surpasses 100 Trillion won for the First Time ▪ Long-Term Agreements with around 10 Key Customers; Multi-Year Contracts and Technological Innovation Address Structural Demand Growth ▪ HBM4 achieves customer-required operating speeds, industry-leading power efficiency, and cost competitiveness, demonstrating differentiated technological edge ▪ Company to reinforce Production Capacity and Financial Health simultaneously by Preparing for Mid-to-Long-Term Growth Opportunities while Adhering to CapEx Discipline Seoul, July 29, 2026 – SK hynix Inc. (or  [来源](https://news.skhynix.com/en/q2-2026-business-results/)
+## 二、核心业务变化及其机制
 
-## 初步判断与待核
+公司原文显示，DRAM 与 NAND 价格环比均大幅上涨，增长由 HBM、AI 服务器 DRAM 和 eSSD 等高附加值产品驱动。HBM4 在第二季度开始量产出货，公司称其在客户要求的运行速度、行业领先的能效和成本竞争力上展现差异化优势，并计划下半年放量。SOCAMM2 第二季度销售显著增长，10 纳米级第六代（1c）工艺产品开始正式出货；NAND 方面，321 层产品已占整体产量最大份额。机制上，公司正把当前需求转化为多年期合约：已与约 10 家客户敲定长期协议（LTA），并继续与主要行业客户磋商。Reuters 报道，这类协议通常为期五年，并包含押金等财务保障条款，以对冲存储行业的需求周期波动。
 
-本季已披露数据可用于观察业务规模及利润变化，但资料包缺少完整分部、指引和可靠市场共识，相关差异待核。
-无同期 Preview；不能事后补写预测再声称判断得到验证。
-现金流与利润差异的原因需回到原始财报附注核对。
+## 三、这些变化如何改变增长、利润、现金流的预期
+
+公司原文显示，营收和营业利润同比分别增长 257% 和 557%，营业利润率 76%，净利润率 118%；Reuters 引述，净利润中包含 63.3 万亿韩元的投资资产收益，因此 118% 的净利润率高于营业利润率，不能直接等同于核心经营盈利能力。现金流方面，第二季度末现金及现金等价物达 88 万亿韩元，环比增加 33.6 万亿韩元；总债务减少 0.7 万亿韩元至 18.6 万亿韩元，净现金头寸扩大至 69.4 万亿韩元。Reuters 报道，公司计划将 2026 年资本开支从 2025 年的 30.2 万亿韩元提高至 40 万亿韩元区间的高位，以扩充产能。但 Reuters 引述分析师指出，长期协议虽提升需求可见度，却可能抑制近期存储价格上行空间，这是业绩不及预期的一个因素；同时公司 HBM 敞口较高，而 HBM 价格涨幅低于传统存储。
+
+## 四、市场如何定价，说明股价反应和具名机构分歧
+
+Reuters 报道，股价当日收跌 9.6%，KOSPI 收跌 6%，市场担忧大型科技公司 AI 基础设施支出能否持续。BNK Investment & Securities 分析师 Lee Min-hee 表示，存在科技公司基础设施支出将暂歇的担忧。DS Investment & Securities 分析师 Lee Su-rim 指出，三星电子拥有更强的定价能力，提价比 SK hynix 更激进。Meritz Securities 高级分析师 Kim Sunwoo 表示，随着现金余额接近长期目标，投资者日益关注现金将如何部署。Hyundai Motor Securities 研究主管 Greg Roh 表示，SK 需要拿出具体的股东回报政策来扭转投资者情绪。公司称尚不能提供股东回报政策的时间、规模或结构细节，计划今年晚些时候披露。
+
+## 五、下一季最重要的业务验证点
+
+公司原文列出的关键验证点包括：HBM4 下半年产能爬坡进度；M15X 量产时间表；龙仁一期洁净室 2027 年初启用；321 层 NAND 到年底扩大至国内产能约 50%；以及今年晚些时候公布股东回报计划。Reuters 报道，公司还计划将净现金提升至 100 万亿韩元以上，以更好响应客户需求并稳定业务运营。对市场而言，HBM4 出货节奏能否兑现、以及股东回报政策能否落地，是判断业绩超预期落差能否修复的核心观察点。

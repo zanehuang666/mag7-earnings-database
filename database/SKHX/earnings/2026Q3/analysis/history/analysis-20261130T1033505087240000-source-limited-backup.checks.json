@@ -1,0 +1,14 @@
+{
+  "english_draft": "PRESS SK hynix Announces 3Q26 Financial Results ▪ Reports revenues of 104.6155 trillion won, operating profit of 83.3338 trillion won, net profit of 39.7756 trillion won; Quarterly sales surpass 100 trillion won for the first time ▪ CEO Kwak Noh-Jung explains the background to the decision to discontinue the review of Solidigm IPO, as well as the company’s shareholder return policy ▪ Sales of HBM4 and high-value-added server products expanded; HBM4 expected to be the mainstream product from the fourth quarter ▪ Long-term agreements secured for more than 50% of 2027~2028 production capacity; A structure that reflects market conditions and ensures stable profitability ▪ Most of the gains from the Kioxia investment to be shared with shareholders, with approximately 100 trillion won in shareholder returns to be executed this year Seoul, Octob",
+  "reader_questions": [
+    "财年与自然季度是否被混淆？",
+    "利润与现金流的差异有何证据？",
+    "哪些结论超出已提供的官方来源？"
+  ],
+  "fact_checks": [
+    "只使用所列来源。",
+    "未提供的指引、共识和市场反应标待核。",
+    "全年值不当作单季值。"
+  ],
+  "generation_note": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+}

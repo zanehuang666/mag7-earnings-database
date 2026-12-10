@@ -1,0 +1,12 @@
+{
+  "status": "generated_review_pending",
+  "model": "DeepSeek-V4.1-Flash",
+  "generated_at": "2026-11-28T09:25:08.357243+00:00",
+  "cutoff": "2026-11-19T10:11:19.336769+00:00",
+  "sources": [
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "cf4440b64a0794deb0d30c6bb7d48106b44f0bf2b6e5598577487c80d947db63",
+  "output_sha256": "4b839cdcd0bb27fa37fd8311ad588a05fb97416a5ff77149ded08676a7adfbb5"
+}

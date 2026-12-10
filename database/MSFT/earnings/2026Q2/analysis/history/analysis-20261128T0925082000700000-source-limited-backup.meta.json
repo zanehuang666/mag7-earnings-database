@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-28T09:25:08.200070+00:00",
+  "cutoff": "2026-07-29T23:59:59",
+  "sources": [
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "8bb8586d44dae38d71daef306b1ddd7e883b9287f8a81ce0e1bfdb4fa23d7212",
+  "output_sha256": "7ac534cf94a670aef6ab93c041a3a86eb78f87e2601146c2c9d8e98d561d3fa6"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-12-01T04:11:24.959088+00:00",
+  "cutoff": "2026-11-19T05:58:29.318383+00:00",
+  "sources": [
+    "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "bbd80ebd45e73f86a6d21fe588812dbc3127b06fa17177e16f2707a22b465d5a",
+  "output_sha256": "5ea2d6b15c10f92cb25b22c1cf6747b0529b1745cf4a3726604d9917bbc63bdf"
+}

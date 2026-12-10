@@ -1,12 +1,15 @@
 {
-  "status": "source_limited_deterministic",
-  "model": null,
-  "generated_at": "2026-11-30T10:33:20.913807+00:00",
+  "status": "generated_review_pending",
+  "source_digest": "1307d92f26e496e48ac0d066e6e72af0e497d972ad592c5ecac55e5f3077ebb8",
   "cutoff": "2026-11-19T12:00:00+08:00",
+  "generated_at": "2026-11-26T09:26:37.757957+00:00",
   "sources": [
-    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/"
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/",
+    "https://www.reuters.com/technology/oracles-quarterly-revenue-beats-estimates-ai-boom-drives-cloud-demand-2026-09-10/",
+    "https://www.investing.com/news/stock-market-news/oracles-quarterly-revenue-beats-estimates-as-ai-boom-drives-cloud-demand-4896875",
+    "https://www.investing.com/news/stock-market-news/oracle-shares-rise-as-ai-cloud-backlog-beats-estimates-4897401"
   ],
-  "historical_reconstruction": false,
-  "source_digest": "6a773b5260451ef71f6b0e5ee0647a047cd620b2d0cc9237300ba39b01cea213",
-  "output_sha256": "3356ecdf9da1f50bb5c0f44f03c6c49c51cc33df49559d07582ce3b1bef24fb1"
+  "rewrite_version": "market-analysis-20261126",
+  "model": "DeepSeek-V4.1-Flash",
+  "output_sha256": "f0144e6cb7f9809eca20333446fd76181934321bbc717f4a5daf8a5b0a2e98d6"
 }

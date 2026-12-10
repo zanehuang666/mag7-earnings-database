@@ -1,0 +1,12 @@
+{
+  "status": "generated_review_pending",
+  "model": "DeepSeek-V4.1-Flash",
+  "generated_at": "2026-11-26T22:34:24.712469+00:00",
+  "cutoff": "2026-11-19T06:12:37.962794+00:00",
+  "sources": [
+    "https://www.intc.com/news-events/press-releases/detail/1776/intel-reports-second-quarter-2026-financial-results"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "f4e7522fdb01fd1a098fc16bd730c4ea350f646d7137149e4a713cabdd7ae185",
+  "output_sha256": "97483de6f8f067606b39158f078a85a12484f6a40c4645f560fcd193d8826cc3"
+}

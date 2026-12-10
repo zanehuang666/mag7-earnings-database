@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-11-29T09:22:49.168814+00:00",
+  "cutoff": "2026-11-19T10:11:19.340697+00:00",
+  "sources": [
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "adeb0742e28e021d085755cf81e1b929346869c74709c205a52842c280df11c5",
+  "output_sha256": "47f348198bfc49a6f77eff3dbe98830011c9107a00aa91c94c50337e2a53e92a"
+}

@@ -1,0 +1,14 @@
+{
+  "english_draft": "Quarter ended June 30, 2026; revenue USD 60.801 billion, up 28% year over year.\nOperating income USD 18.775 billion, down 8% year over year; operating margin 31%, versus 43% a year earlier; diluted EPS USD 6.18.\nCosts and expenses USD 42.026 billion include USD 2.40 billion of legal charges and USD 1.18 billion of severance from May 2026 headcount reduction.\nFamily daily active people averaged 3.60 billion in June 2026; ad impressions grew 14% and average ad price grew 12% year over year.\nCapital expenditure including finance leases USD 31.08 billion; company Q3 revenue outlook USD 61–64 billion is a forecast.",
+  "reader_questions": [
+    "财年与自然季度是否被混淆？",
+    "利润与现金流的差异有何证据？",
+    "哪些结论超出已提供的官方来源？"
+  ],
+  "fact_checks": [
+    "只使用所列来源。",
+    "未提供的指引、共识和市场反应标待核。",
+    "全年值不当作单季值。"
+  ],
+  "generation_note": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+}
