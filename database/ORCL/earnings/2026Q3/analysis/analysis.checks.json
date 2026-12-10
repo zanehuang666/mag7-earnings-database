@@ -1,27 +1,26 @@
 {
-  "version": "market-analysis-20261126",
-  "english_outline": {
-    "section_1_main_conclusion": "Oracle FY2027 Q1 revenue beat estimates. Cloud infrastructure revenue grew triple digits. Backlog rose to USD 664 billion. Reuters reported shares rose nearly 8% after hours.",
-    "section_2_core_business_changes": "IaaS revenue grew 121% to about USD 7.4 billion. SaaS revenue grew 10% to about USD 4.2 billion. Oracle brought 850 megawatts of data center capacity online. It booked over USD 30 billion of additional AI cloud contracts.",
-    "section_3_expectation_changes": "Revenue growth is accelerating. Free cash flow was negative USD 5 billion. Oracle raised FY2027 adjusted EPS forecast to USD 8.10 from USD 8.05. It forecast FY2027 revenue of at least USD 90 billion.",
-    "section_4_market_pricing": "Reuters reported shares rose nearly 8% in extended trading. The stock had fallen more than 20% in 2026. S&P Global downgraded Oracle's credit rating in July. The stock trades at 16.86 times forward earnings, below Microsoft and Amazon multiples.",
-    "section_5_next_quarter_validation": "Watch whether new data center capacity converts into revenue. Watch whether free cash flow improves from negative USD 5 billion. Watch whether the USD 664 billion backlog converts into signed contracts."
-  },
+  "version": "market-analysis-20261210-manual",
+  "body_han_characters": 920,
   "reader_questions": [
-    "稿件标题写的是“2026Q3”，但正文和来源实际对应的是哪一财季？这个季度标签会不会让读者把2026财年第三季度和2027财年第一季度混为一谈？",
-    "稿件把“自由现金流为负50亿美元”与“2026财年第三季度负114.8亿美元”直接比较，但这两个季度在业务节奏和资本开支阶段上是否可比？这种比较会不会误导读者对现金流改善程度的判断？",
-    "稿件提到“标普全球7月下调甲骨文信用评级”，但来源中这一信息来自市场报道，而非公司官方披露；它是否足以支撑“市场定价分歧”这一结论，还是需要更明确地区分事实与解释？"
+    "实际调整后 EPS 与 LSEG 一致预期是否采用相同口径，超预期幅度能否复算？",
+    "合同储备、云基础设施收入与客户预付款之间的关系，是否足以解释市场对现金流的分歧？",
+    "股价与信用市场反应是否分别注明日期，并避免把后续客户新闻误写成财报当天反应？"
   ],
-  "checks": [
-    "核查：官方来源显示，甲骨文发布的是FY2027 Q1业绩，季度截至2026年8月31日，发布日期为2026年9月10日。稿件标题“ORCL 2026Q3”与来源季度标签不一致，容易造成财季混淆。修订时应统一为“FY2027 Q1”，并删除“2026Q3”这一错误标签。",
-    "核查：官方事实确认Q1自由现金流为负50亿美元；市场报道称该现金消耗高于上一季度，但远低于2026财年第三季度负114.8亿美元。两者虽可并列，但直接比较会弱化资本开支阶段差异。修订时应保留负50亿美元这一核心事实，删去与2026财年第三季度的跨期比较，避免为防御而写的补充句。",
-    "核查：标普全球7月下调评级来自路透社市场报道，并非公司官方披露。稿件将其作为“市场定价分歧”的支撑，但未说明来源属性。修订时应保留“市场报道提及评级下调”的表述，同时明确这是市场报道信息，不将其与官方财务数据混同。"
+  "fact_checks": [
+    "Oracle SEC 业绩附件：FY2027 Q1 截至 2026-08-31；营收 19345、云收入 11607、IaaS 7388、SaaS 4219、GAAP 营业利润 6728、OCF 23103、CapEx 28499，单位均为百万美元。",
+    "Reuters/LSEG：调整后 EPS 实际 1.92、共识 1.74；实际 FCF -5.40 十亿美元、市场预期 -9.56 十亿美元；Visible Alpha RPO 预期 639.89 十亿美元。",
+    "Reuters 2026-09-11：盘中最高上涨 7.8% 后收跌约 2%；Morningstar 与 Evercore 对收入增长和现金流时间表看法不同。",
+    "Reuters 2026-12-04：当日股价下跌 7.8%、五年期 CDS 384.87 基点、2031 年债券收益率 8.47%；与财报发布日分开叙述。",
+    "Oracle IR 2026-12-07 公告：FY2027 Q2 结果定于 2026-12-14 美股收盘后发布。"
   ],
   "source_urls": [
     "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/",
-    "https://www.reuters.com/technology/oracles-quarterly-revenue-beats-estimates-ai-boom-drives-cloud-demand-2026-09-10/",
-    "https://www.investing.com/news/stock-market-news/oracles-quarterly-revenue-beats-estimates-as-ai-boom-drives-cloud-demand-4896875",
-    "https://www.investing.com/news/stock-market-news/oracle-shares-rise-as-ai-cloud-backlog-beats-estimates-4897401"
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+    "https://www.marketscreener.com/news/oracle-s-quarterly-revenue-beats-estimates-as-ai-boom-drives-cloud-demand-ce785bded08afe23",
+    "https://www.marketscreener.com/news/oracle-shares-rise-as-ai-cloud-backlog-beats-estimates-ce785bdfda8dfe22",
+    "https://www.investing.com/news/stock-market-news/oracles-fiveyear-cds-widens-to-new-peak-bond-yield-hits-record-high-5067707",
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
   ],
-  "model": "DeepSeek-V4.1-Flash"
+  "verification_status": "manual_source_checked",
+  "model": "Codex editorial"
 }

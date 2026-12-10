@@ -1,6 +1,6 @@
 # ORCL 2026Q4（FY2027 Q2）业绩预览
 
-> 本预览对应自然年2026年第四季度，即甲骨文FY2027 Q2，财报日2026-12-09为估计值。数据来源：甲骨文2026年9月10日发布的FY2027 Q1业绩公告。
+> 本预览对应自然年2026年第四季度，即甲骨文FY2027 Q2。[公司已确认](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/)于美国时间2026年12月14日收盘后发布财报。下述业务基准来自甲骨文2026年9月10日发布的FY2027 Q1业绩公告。
 
 ## 结论
 本季核心不是“增速是否为正”，而是增长质量：云基础设施能否延续三位数增长，以及负自由现金流是否扩大。Q1已把营收和RPO抬到很高基数，Q2的验证意义在于判断AI资本开支是否持续转化为收入和backlog。

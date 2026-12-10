@@ -1,9 +1,11 @@
 {
   "ticker": "ORCL",
   "quarter": "2026Q4",
-  "earnings_date": "2026-12-09",
+  "earnings_date": "2026-12-14",
+  "date_confidence": "confirmed",
+  "date_source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
   "stages": {
-    "preview": "unavailable",
+    "preview": "generated_review_pending",
     "analysis": "unavailable"
   }
 }

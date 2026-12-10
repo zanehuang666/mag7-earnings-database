@@ -9,9 +9,13 @@
   "group_profit_metric": "consolidated_operating_profit",
   "group_profit_label": "集团营业利润",
   "preserve_full_axis": true,
-  "traditional_intro": "2026Q4 集团 GAAP 营业利润 194.36 亿美元；分部营业利润待年度 10-K 披露。",
-  "ai_intro": "AI 半导体收入是半导体分部的子集，仅列示官方公告明确给出实际金额的季度。",
+  "traditional_intro": "已披露 AI 半导体金额的季度，传统收入按集团减 AI 产品收入计算；因 AI 金额只披露到十亿美元一位小数，非 AI 半导体余量为近似值。正式半导体分部利润包含 AI 与非 AI，不拆分至两类产品。",
+  "ai_intro": "AI 半导体为公司直接披露的产品收入，属于半导体分部；FY2027Q1 公司指引约 260 亿美元。",
   "chart_context_notes": {
-    "g10": "管理层 CapEx 指引修订尚未逐次核实。"
-  }
+    "g10": "管理层 CapEx 指引修订尚未逐次核实。",
+    "g2": "非 AI 半导体余量＝半导体分部收入－公司披露的 AI 半导体约数；无 AI 产品金额的季度仍按正式分部列示，跨口径季度不计算同比。",
+    "g3": "正式分部利润包含 AI 与非 AI；不拆分产品利润。",
+    "g5": "公司直接披露的 AI 半导体收入；FY2027Q1 指引约 260 亿美元。"
+  },
+  "updated_at": "2026-12-10"
 }

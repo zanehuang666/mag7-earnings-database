@@ -1,6 +1,45 @@
 {
   "schema_version": "diagnostic-official-v1",
   "company_id": "avgo",
-  "updated_at": "2026-11-26",
-  "records": []
+  "updated_at": "2026-12-10",
+  "records": [
+    {
+      "guidance_id": "avgo_disclosed_ai_split_v1:2027Q1:revenue",
+      "issued_at": "2026-12-09",
+      "source_id": "avgo_fy2026q4_release",
+      "locator": "First Quarter Fiscal Year 2027 Business Outlook",
+      "target_period_id": "2027Q1",
+      "metric_id": "consolidated_revenue",
+      "original_wording": "First quarter revenue guidance of approximately $38.7 billion",
+      "guidance_kind": "point",
+      "point": 38700,
+      "unit": "USD millions",
+      "currency": "USD",
+      "gaap_basis": "company outlook",
+      "definition_version": "FY2027Q1",
+      "display_mode": "reported_amount",
+      "comparability_status": "future",
+      "hit_status": "pending",
+      "avgo_disclosed_ai_split_v1": true
+    },
+    {
+      "guidance_id": "avgo_disclosed_ai_split_v1:2027Q1:ai",
+      "issued_at": "2026-12-09",
+      "source_id": "avgo_fy2026q4_release",
+      "locator": "CEO Hock Tan statement in FY2026Q4 earnings release",
+      "target_period_id": "2027Q1",
+      "metric_id": "ai_revenue",
+      "original_wording": "We expect AI semiconductor revenue of $26.0 billion",
+      "guidance_kind": "point",
+      "point": 26000,
+      "unit": "USD millions",
+      "currency": "USD",
+      "gaap_basis": "company outlook",
+      "definition_version": "FY2027Q1",
+      "display_mode": "reported_amount",
+      "comparability_status": "future",
+      "hit_status": "pending",
+      "avgo_disclosed_ai_split_v1": true
+    }
+  ]
 }

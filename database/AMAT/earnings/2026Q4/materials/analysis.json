@@ -1,0 +1,19 @@
+{
+  "ticker": "AMAT",
+  "calendar_quarter": "2026Q4",
+  "fiscal_period": "FY2026Q4",
+  "cutoff": "2026-12-10",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm"
+  ],
+  "facts": [
+    "Applied Materials released FY2026 Q4 results on 2026-11-12; quarter ended 2026-10-25.",
+    "Quarterly revenue USD 10,409 million; GAAP operating income USD 3,658 million; non-GAAP EPS USD 4.16.",
+    "Semiconductor Systems revenue USD 7,996 million and operating income USD 3,101 million; Applied Global Services revenue USD 1,896 million and operating income USD 578 million.",
+    "Operating cash flow USD 3,300 million; non-GAAP free cash flow USD 2,616 million.",
+    "FY2027 Q1 revenue guidance midpoint USD 11,100 million and non-GAAP EPS midpoint USD 4.35. These are company forecasts."
+  ],
+  "official_release_confirmed": true,
+  "verification_status": "manual_verified",
+  "note": "Official FY2026 Q4 release and segment table checked; market interpretation is sourced separately in analysis.md."
+}

@@ -3,7 +3,7 @@
   "quarter": "2026Q4",
   "earnings_date": "2026-12-09",
   "stages": {
-    "preview": "unavailable",
-    "analysis": "generated_review_pending"
+    "preview": "generated_review_pending",
+    "analysis": "manual_verified"
   }
 }

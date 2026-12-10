@@ -1,11 +1,13 @@
 {
   "ticker": "ORCL",
   "calendar_quarter": "2026Q4",
-  "target_event_date": "2026-12-09",
-  "date_status": "estimated",
-  "cutoff": "2026-11-19T09:52:49.134284+00:00",
+  "target_event_date": "2026-12-14",
+  "date_status": "confirmed",
+  "date_verified_at": "2026-12-10",
+  "cutoff": "2026-12-10T00:00:00+08:00",
   "sources": [
-    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/"
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/",
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
   ],
   "facts": [
     "Oracle official FY2027 Q1 release dated 2026-09-10; quarter ended 2026-08-31.",
@@ -16,5 +18,5 @@
   ],
   "prior_quarter": "2026Q3",
   "verification_status": "manual_verified",
-  "note": "Only prior-quarter materials are provided. Target-quarter results are not yet public. Date is projected or estimated unless company IR confirms it."
+  "note": "Only prior-quarter results are public. Oracle IR confirmed release of FY2027 Q2 results on 2026-12-14 after the US market close; target-quarter results are not yet public."
 }

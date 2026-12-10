@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T15:39:50.487270+00:00",
+  "generated_at": "2026-12-10T02:45:57.019105+00:00",
   "events": {
     "avgo-2026-12-09": {
       "ticker": "AVGO",
@@ -15,26 +15,26 @@
           "historical_reconstruction": false
         },
         "analysis": {
-          "status": "unavailable",
-          "path": null,
-          "source_packet": null,
-          "cutoff": null,
-          "source_digest": null,
+          "status": "manual_verified",
+          "path": "database/AVGO/earnings/2026Q4/analysis/analysis.md",
+          "source_packet": "database/AVGO/earnings/2026Q4/materials/analysis.json",
+          "cutoff": "2026-12-10T10:10:54+08:00",
+          "source_digest": "fece0ad1b65f5e68c54bba5c2f0dce07b11ce51ab7fdb39210bae4683c35765a",
           "historical_reconstruction": false
         }
       }
     },
-    "orcl-2026-12-09": {
+    "orcl-2026-12-14": {
       "ticker": "ORCL",
       "quarter": "2026Q4",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "stages": {
         "preview": {
           "status": "generated_review_pending",
           "path": "database/ORCL/earnings/2026Q4/analysis/preview.md",
           "source_packet": "database/ORCL/earnings/2026Q4/materials/preview.json",
-          "cutoff": "2026-11-19T09:52:49.134284+00:00",
-          "source_digest": "0e47264e4a639ed44d159400cc3f211b79ea8dea6aff752b7f2ceec410732ce3",
+          "cutoff": "2026-12-10T00:00:00+08:00",
+          "source_digest": "dcb2b8bd6a5b906343cd7b476002d6fb11c0ba8e74ba4392d480a115ef1eeace",
           "historical_reconstruction": false
         },
         "analysis": {
@@ -314,10 +314,10 @@
           "historical_reconstruction": true
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "manual_verified",
           "path": "database/ORCL/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
-          "cutoff": "2026-11-19T12:00:00+08:00",
+          "cutoff": "2026-12-10T10:35:48+08:00",
           "source_digest": "1307d92f26e496e48ac0d066e6e72af0e497d972ad592c5ecac55e5f3077ebb8",
           "historical_reconstruction": false
         }

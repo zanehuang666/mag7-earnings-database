@@ -42,14 +42,17 @@
   for (const record of library.events) {
     QUARTER_RESEARCH[record.id] = record;
     if (!record.date || knownEvents.has(record.id)) continue;
+    const officialDate = record.date_confidence === 'confirmed' && Boolean(record.date_source);
     const empty = {verdict: '等待官方资料', summary: '季度原始资料与研究稿见公司文件夹。',
                    points: ['核对官方财报与下一季指引'], risks: ['资料与日期仍需复核']};
     DATA.calendar.formal.events.push({id: record.id, ticker: record.ticker, company: record.company,
       date: record.date, fiscal_period: record.quarter,
-      status: record.released ? 'reported' : 'estimated',
+      status: record.released ? 'reported' : officialDate ? 'confirmed' : 'estimated',
       preview: empty, aftercheck: empty,
-      source: {label: record.date_basis === 'calendar' ? '财报日历' : '公司或监管资料（日期可能为申报日）',
-               url: record.stages.analysis?.source_packet || record.stages.preview?.source_packet || '#'}});
+      source: officialDate
+        ? {label: '公司 IR 已确认', url: record.date_source}
+        : {label: record.date_basis === 'calendar' ? '财报日历' : '公司或监管资料（日期可能为申报日）',
+           url: record.stages.analysis?.source_packet || record.stages.preview?.source_packet || '#'}});
     knownEvents.add(record.id);
   }
 
@@ -104,7 +107,7 @@
       const links = item.versions.map(path => `<li><a href="./${encodeURI(path)}" download>${esc(path.split('/').pop())}</a></li>`).join('');
       box.insertAdjacentHTML('beforeend', `<details><summary>查看历史版本（${item.versions.length}）</summary><ul>${links}</ul></details>`);
     }
-    if (record.date_basis !== 'calendar') {
+    if (record.date_basis !== 'calendar' && record.date_confidence !== 'confirmed') {
       document.getElementById('researchMeta').textContent += ' · 日历日期待 IR 核对';
     }
   };

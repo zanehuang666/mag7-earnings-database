@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:22:55.094477+00:00",
+  "generated_at": "2026-12-10T02:46:38.805477+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -15,8 +15,8 @@
     {
       "ticker": "AMAT",
       "status": "current_or_source_limited",
-      "latest_official_packet": "database/AMAT/earnings/2026Q3/materials/analysis.json",
-      "latest_release_evidence": "database/AMAT/earnings/2026Q4/eps-surprise.json",
+      "latest_official_packet": "database/AMAT/earnings/2026Q4/materials/analysis.json",
+      "latest_release_evidence": "database/AMAT/earnings/2026Q4/materials/analysis.json",
       "latest_verified_html_quarter": null,
       "manual_html_audit_at": null,
       "pending_packets": [],
@@ -59,8 +59,8 @@
     {
       "ticker": "AVGO",
       "status": "current_or_source_limited",
-      "latest_official_packet": "database/AVGO/earnings/2026Q3/materials/analysis.json",
-      "latest_release_evidence": "database/AVGO/earnings/2026Q4/eps-surprise.json",
+      "latest_official_packet": "database/AVGO/earnings/2026Q4/materials/analysis.json",
+      "latest_release_evidence": "database/AVGO/earnings/2026Q4/materials/analysis.json",
       "latest_verified_html_quarter": null,
       "manual_html_audit_at": null,
       "pending_packets": [],

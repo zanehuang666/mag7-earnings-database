@@ -1,0 +1,21 @@
+{
+  "ticker": "AVGO",
+  "calendar_quarter": "2026Q4",
+  "fiscal_period": "FY2026Q4",
+  "cutoff": "2026-12-10",
+  "sources": [
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  ],
+  "facts": [
+    "Broadcom released FY2026 Q4 results on 2026-12-09 for the quarter ended 2026-11-01.",
+    "Quarterly revenue USD 35,442 million; GAAP operating income USD 19,436 million; non-GAAP diluted EPS USD 3.91.",
+    "Semiconductor solutions revenue USD 26,534 million and infrastructure software revenue USD 8,908 million; the two segments reconcile to group revenue.",
+    "Company-reported AI semiconductor revenue approximately USD 22.3 billion, up 245% year over year; this is a rounded product amount within semiconductor solutions.",
+    "Operating cash flow USD 14,289 million; cash purchases of property, plant and equipment USD 945 million; company-reported free cash flow USD 13,344 million.",
+    "FY2027 Q1 company guidance: approximately USD 38.7 billion total revenue and USD 26.0 billion AI semiconductor revenue; projected non-GAAP operating margin approximately 66%. These are forecasts, not actual FY2026 Q4 results.",
+    "FY2026 Q4 segment operating income is not provided in this earnings release; it remains pending the annual Form 10-K."
+  ],
+  "official_release_confirmed": true,
+  "verification_status": "manual_verified",
+  "note": "Official issuer release checked against the FY2026 Q4 ledger and HTML report. Market interpretation is sourced separately in analysis.md."
+}

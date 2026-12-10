@@ -1,5 +1,6 @@
 {
-  "status": "generated_review_pending",
+  "status": "manual_verified",
+  "manual_reviewed_at": "2026-12-10",
   "source_digest": "fece0ad1b65f5e68c54bba5c2f0dce07b11ce51ab7fdb39210bae4683c35765a",
   "cutoff": "2026-12-10T10:10:54+08:00",
   "generated_at": "2026-12-10T02:10:54+00:00",

@@ -1,9 +1,12 @@
 {
   "status": "generated_review_pending",
-  "source_digest": "0e47264e4a639ed44d159400cc3f211b79ea8dea6aff752b7f2ceec410732ce3",
-  "cutoff": "2026-11-19T09:52:49.134284+00:00",
+  "source_digest": "dcb2b8bd6a5b906343cd7b476002d6fb11c0ba8e74ba4392d480a115ef1eeace",
+  "cutoff": "2026-12-10T00:00:00+08:00",
   "generated_at": "2026-11-20T09:56:02.876413+00:00",
   "sources": [
-    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/"
-  ]
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/",
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+  ],
+  "date_verified_at": "2026-12-10",
+  "output_sha256": "c08c627085117b49cc8e3468baa16b88931c22a158e9c822dda2723d83572c4c"
 }

@@ -98,15 +98,24 @@ def build():
                     "historical_reconstruction": bool(meta.get("historical_reconstruction") or packet.get("historical_reconstruction")),
                     "versions": [relative(x) for x in sorted((folder / "analysis" / "history").glob(f"{stage}-*.md"))],
                 }
-            event_id, matched_date = match_event(ticker, folder.name, release_date, calendar, old_index)
+            if event.get("date_confidence") == "confirmed" and event.get("date_source") and release_date:
+                event_id, matched_date = f"{ticker.lower()}-{release_date[:10]}", release_date
+            else:
+                event_id, matched_date = match_event(ticker, folder.name, release_date, calendar, old_index)
             date = matched_date
             date = date[:10] if date else None
-            records.append({"id": event_id, "ticker": ticker, "company": NAMES[ticker],
+            record = {"id": event_id, "ticker": ticker, "company": NAMES[ticker],
                             "tier": 1 if ticker in FIRST else 2, "quarter": folder.name, "date": date,
-                            "date_basis": "calendar" if event_id in {e["id"] for e in calendar} else "filing_or_source_cutoff",
+                            "date_basis": ("company_ir" if event.get("date_confidence") == "confirmed" and event.get("date_source")
+                                           else "calendar" if event_id in {e["id"] for e in calendar}
+                                           else "filing_or_source_cutoff"),
                             "released": released,
                             "folder": relative(folder), "html_path": relative(html) if html.exists() else None,
-                            "stages": stages})
+                            "stages": stages}
+            if event.get("date_confidence"):
+                record["date_confidence"] = event["date_confidence"]
+                record["date_source"] = event.get("date_source")
+            records.append(record)
     result = {"schema_version": 1, "generated_at": datetime.now(timezone.utc).isoformat(),
               "companies": [{"ticker": t, "company": NAMES[t], "tier": 1 if t in FIRST else 2,
                              "html_path": relative(ROOT / "database" / t / "html-research" / "output" / "overview.html")

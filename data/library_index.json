@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:17:11.463145+00:00",
+  "generated_at": "2026-12-10T02:46:58.432485+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -730,7 +730,7 @@
         "analysis": {
           "status": "generated_review_pending",
           "path": "database/AMAT/earnings/2026Q4/analysis/analysis.md",
-          "source_packet": null,
+          "source_packet": "database/AMAT/earnings/2026Q4/materials/analysis.json",
           "summary": "应用材料本季营收、调整后每股收益及下一季指引均超过一致预期，财报后首个交易日股价却下跌。Argus 11 月 13 日的研究把经营改善归于先进逻辑、DRAM 和先进封装设备需求，维持买入，同时将目标价由 600 美元降至 550 美元。Summit Insights 同日的降级则把争论推向设备交付能力与晶圆厂…",
           "cutoff": "2026-12-10",
           "generated_at": "2026-12-10T02:12:04.628647+00:00",
@@ -1938,9 +1938,9 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "manual_verified",
           "path": "database/AVGO/earnings/2026Q4/analysis/analysis.md",
-          "source_packet": null,
+          "source_packet": "database/AVGO/earnings/2026Q4/materials/analysis.json",
           "summary": "Investing.com 的财报后报道把博通本季的关键变化概括为：AI 芯片销售加速，并推动下一季收入指引明显高于分析师共识。公司第四财季收入为 354.42 亿美元，调整后每股收益为 3.91 美元；美联社引用的 Zacks 共识分别为 348.6 亿美元和 3.82 美元。Axios也把当季业绩和下一季…",
           "cutoff": "2026-12-10T10:10:54+08:00",
           "generated_at": "2026-12-10T02:10:54+00:00",
@@ -5241,31 +5241,32 @@
           ]
         },
         "analysis": {
-          "status": "generated_review_pending",
+          "status": "manual_verified",
           "path": "database/ORCL/earnings/2026Q3/analysis/analysis.md",
           "source_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
-          "summary": "路透社报道，甲骨文（Oracle）2027财年第一季度营收超出华尔街预期，并上调全年利润指引，主要受企业AI支出推动的云服务需求提振。公司官方数据显示，截至2026年8月31日的季度总营收为193.45亿美元，同比增长30%；云收入为116.07亿美元，同比增长62%。路透社指出，这一业绩表明甲骨文在数据中心…",
-          "cutoff": "2026-11-19T12:00:00+08:00",
-          "generated_at": "2026-11-26T09:26:37.757957+00:00",
+          "summary": "路透社财报后报道把本季看作 AI 云合同开始转为收入、现金消耗低于市场估计的一次验证。季度营收 193.45 亿美元，超过 191.4 亿美元的市场预期；调整后每股收益 1.92 美元，高于 LSEG 共识 1.74 美元。真正改变市场判断的是云基础设施增长、6640 亿美元合同储备与客户预付款同时出现。随后…",
+          "cutoff": "2026-12-10T10:35:48+08:00",
+          "generated_at": "2026-12-10T02:35:48+00:00",
           "historical_reconstruction": false,
           "versions": [
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261119170730.md",
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261120130640.md",
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261126T092637757501Z.md",
             "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T103320910621Z.md",
-            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T1033209138070000-source-limited-backup.md"
+            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261130T1033209138070000-source-limited-backup.md",
+            "database/ORCL/earnings/2026Q3/analysis/history/analysis-20261210T023548Z-pre-manual-update.md"
           ]
         }
       }
     },
     {
-      "id": "orcl-2026-12-09",
+      "id": "orcl-2026-12-14",
       "ticker": "ORCL",
       "company": "Oracle",
       "tier": 1,
       "quarter": "2026Q4",
-      "date": "2026-12-09",
-      "date_basis": "filing_or_source_cutoff",
+      "date": "2026-12-14",
+      "date_basis": "company_ir",
       "released": false,
       "folder": "database/ORCL/earnings/2026Q4",
       "html_path": "database/ORCL/html-research/output/overview.html",
@@ -5274,8 +5275,8 @@
           "status": "generated_review_pending",
           "path": "database/ORCL/earnings/2026Q4/analysis/preview.md",
           "source_packet": "database/ORCL/earnings/2026Q4/materials/preview.json",
-          "summary": " 本预览对应自然年2026年第四季度，即甲骨文FY2027 Q2，财报日2026-12-09为估计值。数据来源：甲骨文2026年9月10日发布的FY2027 Q1业绩公告。",
-          "cutoff": "2026-11-19T09:52:49.134284+00:00",
+          "summary": " 本预览对应自然年2026年第四季度，即甲骨文FY2027 Q2。公司已确认于美国时间2026年12月14日收盘后发布财报。下述业务基准来自甲骨文2026年9月10日发布的FY2027 Q1业绩公告。",
+          "cutoff": "2026-12-10T00:00:00+08:00",
           "generated_at": "2026-11-20T09:56:02.876413+00:00",
           "historical_reconstruction": false,
           "versions": [
@@ -5292,7 +5293,9 @@
           "historical_reconstruction": false,
           "versions": []
         }
-      }
+      },
+      "date_confidence": "confirmed",
+      "date_source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
     },
     {
       "id": "library-skhx-2025q1",
