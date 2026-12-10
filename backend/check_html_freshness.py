@@ -1,6 +1,7 @@
 """Track official quarter packets not yet reflected in each HTML data series."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from datetime import datetime, timezone
@@ -30,6 +31,8 @@ def period_quarter(row):
 
 def main():
     companies = load(ROOT / "data" / "library_index.json", {}).get("companies", [])
+    manual_audit = load(ROOT / "data" / "legacy_html_period_audit.json", {})
+    legacy_audits = manual_audit.get("records", {})
     rows = []
     for company in companies:
         ticker = company["ticker"]
@@ -62,19 +65,36 @@ def main():
                 available.append((q, eps_path.relative_to(ROOT).as_posix()))
         latest = max(available, default=(None, None))
         current = max(displayed, default=None)
+        html = root / "html-research" / "output" / "overview.html"
+        legacy_html = not records and html.exists()
+        legacy_audit = legacy_audits.get(ticker, {}) if legacy_html else {}
+        audited_quarter = quarter(legacy_audit.get("calendar_quarter"))
+        legacy_verified = bool(
+            audited_quarter and legacy_audit.get("has_group_revenue")
+            and legacy_audit.get("has_group_operating_profit")
+            and legacy_audit.get("html_sha256_lf") == hashlib.sha256(
+                html.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+        ) if legacy_html else False
+        if legacy_verified:
+            current = audited_quarter
         pending = sorted({path for q, path in available if current is None or q > current})
-        legacy_html = not records and (root / "html-research" / "output" / "overview.html").exists()
         status = ("no_public_earnings" if ticker == "SPACEX" else
-                  "legacy_html_unverified" if legacy_html else
+                  "legacy_html_unverified" if legacy_html and not legacy_verified else
                   "needs_source_mapping" if pending and not view.get("auto_generated_from_official_packets") else
-                  "auto_refresh_pending" if pending else "current_or_source_limited")
+                  "auto_refresh_pending" if pending else
+                  "legacy_html_verified_current" if legacy_verified else "current_or_source_limited")
         rows.append({"ticker": ticker, "status": status,
                      "latest_official_packet": max(official_packets, default=(None, None))[1],
                      "latest_release_evidence": latest[1],
-                     "pending_packets": [] if legacy_html else pending,
+                     "latest_verified_html_quarter": legacy_audit.get("calendar_quarter") if legacy_verified else None,
+                     "manual_html_audit_at": manual_audit.get("verified_at") if legacy_verified else None,
+                     "pending_packets": [] if legacy_html and not legacy_verified else pending,
                      "auto_generated_html": bool(view.get("auto_generated_from_official_packets")),
-                     "note": ("No structured period data: review embedded HTML figures manually."
-                              if legacy_html else "A period match does not certify chart completeness or source verification.")})
+                     "note": ("Embedded HTML manually checked; a changed file or newer release reopens review."
+                              if legacy_verified else
+                              "No structured period data: review embedded HTML figures manually."
+                              if legacy_html else
+                              "A period match does not certify chart completeness or source verification.")})
     output = {"generated_at": datetime.now(timezone.utc).isoformat(), "companies": rows}
     (ROOT / "data" / "html_update_queue.json").write_text(
         json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

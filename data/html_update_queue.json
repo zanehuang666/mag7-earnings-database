@@ -1,11 +1,13 @@
 {
-  "generated_at": "2026-12-10T01:57:59.201948+00:00",
+  "generated_at": "2026-12-10T02:22:55.094477+00:00",
   "companies": [
     {
       "ticker": "AAPL",
       "status": "current_or_source_limited",
       "latest_official_packet": "database/AAPL/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/AAPL/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -15,6 +17,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/AMAT/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/AMAT/earnings/2026Q4/eps-surprise.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -24,6 +28,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/AMD/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/AMD/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -33,6 +39,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/AMZN/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/AMZN/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -42,6 +50,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/ASML/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/ASML/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -51,6 +61,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/AVGO/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/AVGO/earnings/2026Q4/eps-surprise.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -60,6 +72,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/CRWV/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/CRWV/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -69,6 +83,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/CSCO/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/CSCO/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -78,42 +94,52 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/GOOGL/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/GOOGL/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
     },
     {
       "ticker": "INTC",
-      "status": "legacy_html_unverified",
+      "status": "legacy_html_verified_current",
       "latest_official_packet": "database/INTC/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/INTC/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": "2026Q3",
+      "manual_html_audit_at": "2026-12-10",
       "pending_packets": [],
       "auto_generated_html": false,
-      "note": "No structured period data: review embedded HTML figures manually."
+      "note": "Embedded HTML manually checked; a changed file or newer release reopens review."
     },
     {
       "ticker": "LRCX",
       "status": "current_or_source_limited",
       "latest_official_packet": "database/LRCX/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/LRCX/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
     },
     {
       "ticker": "META",
-      "status": "legacy_html_unverified",
+      "status": "legacy_html_verified_current",
       "latest_official_packet": "database/META/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/META/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": "2026Q3",
+      "manual_html_audit_at": "2026-12-10",
       "pending_packets": [],
       "auto_generated_html": false,
-      "note": "No structured period data: review embedded HTML figures manually."
+      "note": "Embedded HTML manually checked; a changed file or newer release reopens review."
     },
     {
       "ticker": "MSFT",
       "status": "current_or_source_limited",
       "latest_official_packet": "database/MSFT/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/MSFT/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -123,6 +149,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/MU/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/MU/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -132,6 +160,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/NBIS/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/NBIS/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -141,51 +171,63 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/NVDA/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/NVDA/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
     },
     {
       "ticker": "ORCL",
-      "status": "legacy_html_unverified",
+      "status": "legacy_html_verified_current",
       "latest_official_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/ORCL/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": "2026Q3",
+      "manual_html_audit_at": "2026-12-10",
       "pending_packets": [],
       "auto_generated_html": false,
-      "note": "No structured period data: review embedded HTML figures manually."
+      "note": "Embedded HTML manually checked; a changed file or newer release reopens review."
     },
     {
       "ticker": "SKHX",
-      "status": "legacy_html_unverified",
+      "status": "legacy_html_verified_current",
       "latest_official_packet": "database/SKHX/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/SKHX/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": "2026Q3",
+      "manual_html_audit_at": "2026-12-10",
       "pending_packets": [],
       "auto_generated_html": false,
-      "note": "No structured period data: review embedded HTML figures manually."
+      "note": "Embedded HTML manually checked; a changed file or newer release reopens review."
     },
     {
       "ticker": "SMSN",
       "status": "current_or_source_limited",
       "latest_official_packet": "database/SMSN/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/SMSN/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": true,
       "note": "A period match does not certify chart completeness or source verification."
     },
     {
       "ticker": "SNDK",
-      "status": "legacy_html_unverified",
+      "status": "legacy_html_verified_current",
       "latest_official_packet": "database/SNDK/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/SNDK/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": "2026Q4",
+      "manual_html_audit_at": "2026-12-10",
       "pending_packets": [],
       "auto_generated_html": false,
-      "note": "No structured period data: review embedded HTML figures manually."
+      "note": "Embedded HTML manually checked; a changed file or newer release reopens review."
     },
     {
       "ticker": "SPACEX",
       "status": "no_public_earnings",
       "latest_official_packet": null,
       "latest_release_evidence": null,
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "No structured period data: review embedded HTML figures manually."
@@ -195,6 +237,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/STX/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/STX/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -204,6 +248,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/TSLA/earnings/2026Q3/materials/analysis.json",
       "latest_release_evidence": "database/TSLA/earnings/2026Q3/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
@@ -213,6 +259,8 @@
       "status": "current_or_source_limited",
       "latest_official_packet": "database/WDC/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/WDC/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": null,
+      "manual_html_audit_at": null,
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."

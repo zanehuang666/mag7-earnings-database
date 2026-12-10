@@ -1,0 +1,45 @@
+{
+  "verified_at": "2026-12-10",
+  "records": {
+    "INTC": {
+      "calendar_quarter": "2026Q3",
+      "fiscal_label": "2026Q3",
+      "source_url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
+      "has_group_revenue": true,
+      "has_group_operating_profit": true,
+      "html_sha256_lf": "bf73d8b0c1d98636be0eda67d81f961c7912042dda3661efffb30c2cad4ebe05"
+    },
+    "META": {
+      "calendar_quarter": "2026Q3",
+      "fiscal_label": "2026Q3",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+      "has_group_revenue": true,
+      "has_group_operating_profit": true,
+      "html_sha256_lf": "ee3f3fd9cbb9b5a0ba9725318c40f52b7d8793c6307f8963ad855ee4b0116384"
+    },
+    "ORCL": {
+      "calendar_quarter": "2026Q3",
+      "fiscal_label": "FY2027Q1",
+      "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+      "has_group_revenue": true,
+      "has_group_operating_profit": true,
+      "html_sha256_lf": "c515355999681e2799cbb534ecdcbd41db6bb298a2fa965aabceb52f30af337f"
+    },
+    "SKHX": {
+      "calendar_quarter": "2026Q3",
+      "fiscal_label": "2026Q3",
+      "source_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "has_group_revenue": true,
+      "has_group_operating_profit": true,
+      "html_sha256_lf": "3ae71802e0c5390d16e3c8976c9672b590b0223c337eb284c78a6789dbb4c079"
+    },
+    "SNDK": {
+      "calendar_quarter": "2026Q4",
+      "fiscal_label": "FY2027Q1",
+      "source_url": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results",
+      "has_group_revenue": true,
+      "has_group_operating_profit": true,
+      "html_sha256_lf": "4c45e11b6cf2347e17bdc30d342a30e3c74b704fa0a2c00fb941184d7092eb76"
+    }
+  }
+}
