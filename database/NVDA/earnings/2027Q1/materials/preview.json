@@ -1,0 +1,16 @@
+{
+  "ticker": "NVDA",
+  "calendar_quarter": "2027Q1",
+  "cutoff": "2026-12-09T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  ],
+  "facts": [
+    "Revenue: USD 115,844,000,000 (quarter; 2026-07-27 to 2026-10-25; US GAAP tag Revenues).",
+    "Operating income: USD 77,520,000,000 (quarter; 2026-07-27 to 2026-10-25; US GAAP tag OperatingIncomeLoss).",
+    "Net income: USD 65,287,000,000 (quarter; 2026-07-27 to 2026-10-25; US GAAP tag NetIncomeLoss)."
+  ],
+  "official_release_confirmed": false,
+  "verification_status": "official_filing_text_collected",
+  "note": "Forward preview using latest filed quarter; target release date awaits IR confirmation."
+}

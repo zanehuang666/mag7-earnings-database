@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T13:35:44+00:00",
+  "generated_at": "2026-12-10T04:31:47+00:00",
   "events": [
     {
       "id": "macro-cpi-2026-06-10",
@@ -593,6 +593,35 @@
         "label": "bls",
         "url": "https://www.bls.gov/ces/"
       }
+    },
+    {
+      "id": "macro-fomc-2026-12-09",
+      "type": "macro",
+      "code": "FOMC",
+      "name": "美联储利率决议",
+      "category": "policy",
+      "date": "2026-12-09",
+      "scheduled_at": "2026-12-09T19:00:00.000Z",
+      "period": "December 8-9, 2026 meeting",
+      "actual": 4.125,
+      "actual_display": "4.125%",
+      "previous": 3.875,
+      "previous_display": "3.875%",
+      "forecast": null,
+      "forecast_display": "免费官方链路不提供市场一致预期",
+      "comparison_basis": "实际值 vs 前值（不是市场预期差）",
+      "unit": "%, target range midpoint",
+      "headline": "政策利率上调",
+      "commentary": "相较前次会议更紧缩，通常抬升无风险利率并压制高估值成长股的折现价值。",
+      "source": {
+        "label": "官方数据聚合 / XOOMAR",
+        "url": "https://xoomar.com/markets/api/calendar"
+      },
+      "official_source": {
+        "label": "fed",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      "target_range": "4%–4.25%"
     }
   ],
   "supported": [
@@ -603,7 +632,7 @@
   ],
   "consensus_policy": "unavailable_not_inferred",
   "source": "xoomar.com",
-  "source_updated_at": "2026-12-08T21:30:06.610Z",
+  "source_updated_at": "2026-12-09T19:00:07.242Z",
   "attribution": "Credit XOOMAR with a link to the dataset page on xoomar.com when you republish this data",
   "upstream_attribution": "Release dates and figures: Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau, Federal Reserve Board, FRED (Federal Reserve Bank of St. Louis) and U.S. Treasury. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.",
   "disclaimer": "Released events only. Previous is not consensus. Not investment advice."

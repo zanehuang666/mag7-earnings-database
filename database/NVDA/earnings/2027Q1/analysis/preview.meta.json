@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-12-10T04:32:03.731799+00:00",
+  "cutoff": "2026-12-09T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "1ba3d0dfa41f109dfd9e73b43d7bfa038e9e04a76b5688ef734070ad687afa21",
+  "output_sha256": "64e3e70d26d4ec7ef407ce2ea71b5cf58e28c9467301abf98add6e6d27ddfc33"
+}
