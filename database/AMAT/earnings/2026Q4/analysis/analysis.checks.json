@@ -1,0 +1,31 @@
+{
+  "version": "market-analysis-20261210-manual",
+  "english_outline": {
+    "section_1_main_conclusion": "A beat-and-raise quarter did not lift the shares. Argus maintained Buy but cut its target; Summit downgraded on equipment allocation and installation limits.",
+    "section_2_core_business_change": "AI-related DRAM, advanced logic and packaging increased Semiconductor Systems sales and operating margin. Services grew, but the systems segment drove most of the group profit increase.",
+    "section_3_impact_on_growth_profit_cashflow": "Guidance exceeded consensus. Argus raised FY2027 adjusted EPS on stronger leading-edge mix. Quarterly operating cash flow less capital spending equaled USD 2.616 billion of free cash flow.",
+    "section_4_market_pricing_and_analyst_disagreement": "The stock fell 6.1 percent at 10:15 ET and 3.46 percent at 14:53 ET on November 13. Target cuts reflected multiple compression, while Summit doubted how much of 2027 equipment budgets Applied would capture.",
+    "section_5_next_quarter_validation_point": "Revenue, adjusted EPS, systems margin and cash conversion will test whether demand becomes deliverable and profitable shipments."
+  },
+  "reader_questions": [
+    "股价下跌是否说明第四季业绩或第一季指引低于一致预期？",
+    "Argus 下调目标价是否等于下调盈利预测，和 Summit 降级的理由是否相同？",
+    "半导体系统是否确实主导利润增长，现金流是否与收入增长一致？"
+  ],
+  "checks": [
+    "公司 11 月 12 日公告列第四季收入 104.09 亿美元、调整后 EPS 4.16 美元，下一季收入和调整后 EPS 指引中值 111 亿美元和 4.35 美元；Investing.com 11 月 13 日报道这些数字均高于其所列一致预期。股价跌幅均标明 11 月 13 日美东时间，不将不同时间点混为收盘价。",
+    "Argus 11 月 13 日原件维持 BUY，同时把目标价 600 美元降至 550 美元、2027 财年调整后 EPS 预测 17.84 美元升至 18.63 美元；TIKR 当日报道 Summit Insights 因洁净室与设备预算分配担忧由 Buy 降至 Hold，两者判断不同。",
+    "公司第四季半导体系统营业利润 31.01 亿美元，上年同期 14.30 亿美元；全球服务利润 5.78 亿美元，上年同期 4.33 亿美元，因此集团利润增量主要来自半导体系统。经营现金流 33.00 亿美元减现金资本支出 6.84 亿美元等于自由现金流 26.16 亿美元。"
+  ],
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+    "https://public.fidelityresearch.com/NationalFinancialNet/Api/PDF?doctag=MU_100_20261113&feedID=1463&versionTag=48864MU#page=2",
+    "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5026046",
+    "https://www.investing.com/news/stock-market-news/applied-materials-earnings-analysis-questions-answered-and-next-catalysts-93CH-5026406",
+    "https://www.tikr.com/blog/applied-materials-is-47-off-its-high-summit-insights-downgraded-it-and-its-not-about-demand",
+    "https://247wallst.com/investing/2026/11/13/applied-materials-drops-6-despite-beat-and-raise-quarter-as-jpmorgan-and-goldman-sachs-cut-price-targets-kla-falls-6-lam-research-retreats-5/"
+  ],
+  "body_chinese_characters": 942,
+  "model": "Codex editorial",
+  "method": "source-grounded editorial synthesis"
+}

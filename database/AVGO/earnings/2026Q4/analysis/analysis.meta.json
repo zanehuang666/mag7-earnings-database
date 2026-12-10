@@ -1,0 +1,16 @@
+{
+  "status": "generated_review_pending",
+  "source_digest": "fece0ad1b65f5e68c54bba5c2f0dce07b11ce51ab7fdb39210bae4683c35765a",
+  "cutoff": "2026-12-10T10:10:54+08:00",
+  "generated_at": "2026-12-10T02:10:54+00:00",
+  "sources": [
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+    "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469",
+    "https://www.stocktitan.net/articles/broadcom-q4-2026-earnings-ai-revenue",
+    "https://www.greenwichtime.com/business/article/broadcom-inc-fiscal-q4-earnings-snapshot-22573310.php",
+    "https://www.axios.com/newsletters/axios-closer-d12022aa-50a2-421b-aee4-1c2924fbf943"
+  ],
+  "rewrite_version": "market-analysis-20261126",
+  "model": "Codex editorial",
+  "output_sha256": "db6343617a260a59b6b2e17f0bd9ddc2787019744fd10325fcc919355d713974"
+}

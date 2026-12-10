@@ -1,0 +1,23 @@
+{
+  "version": "market-analysis-20261126",
+  "english_outline": "Post-release news reports a beat and an above-consensus Q1 guide. AI chip revenue reached 62.9% of sales. The Q1 AI increment exceeds total guided growth, shifting the profit and cash-flow test toward AI conversion. Investing.com recorded an early after-hours rise of 2.85%. Verify Q1 AI revenue, margin and cash flow, then contract and lease exposure in the 10-K.",
+  "reader_questions": [
+    "调整后 EPS 一致预期为何有 3.81、3.82、3.83 美元，稿件和数据库是否混用了不同数据商？",
+    "盘后早段上涨 2.85% 与 18:46 上涨 4.25% 是否被误写成次日收盘表现，或被归因于未公开的具名机构观点？",
+    "非 AI 收入下一季减少约 4 亿美元的推算是否与两项季度指引一致？融资和租赁风险来自本季新披露还是此前文件？"
+  ],
+  "checks": [
+    "EPS 实际 3.91 美元与预期 3.82 美元均取自同一篇 AP/Zacks 财报快讯；Investing.com 的 3.83 美元及 Stock Titan 的 LSEG 3.81 美元未混入该比较。",
+    "Investing.com 的 2.85% 是 2026-12-09 财报发布后的早段盘后变动；Stock Titan 在美东时间 18:46 记录 4.25%。稿件分别写明时点，不写下一日收盘，也未添加未经发表的机构看法。",
+    "Stock Titan 以 AI 指引 260 亿减本季 223 亿得 37 亿，以总收入 387 亿减本季约 354 亿得约 33 亿，差额约 4 亿；租赁支持条款取自更早的季度文件，经其财报后研究梳理，稿件没有说成新披露。"
+  ],
+  "source_urls": [
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+    "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469",
+    "https://www.stocktitan.net/articles/broadcom-q4-2026-earnings-ai-revenue",
+    "https://www.greenwichtime.com/business/article/broadcom-inc-fiscal-q4-earnings-snapshot-22573310.php",
+    "https://www.axios.com/newsletters/axios-closer-d12022aa-50a2-421b-aee4-1c2924fbf943"
+  ],
+  "model": "Codex editorial",
+  "han_characters_excluding_title_headings_sources": 924
+}

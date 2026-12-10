@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:00:43.975484+00:00",
+  "generated_at": "2026-12-10T02:17:11.463145+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -728,12 +728,12 @@
           "versions": []
         },
         "analysis": {
-          "status": "awaiting_market_evidence",
-          "path": null,
+          "status": "generated_review_pending",
+          "path": "database/AMAT/earnings/2026Q4/analysis/analysis.md",
           "source_packet": null,
-          "summary": "",
-          "cutoff": null,
-          "generated_at": null,
+          "summary": "应用材料本季营收、调整后每股收益及下一季指引均超过一致预期，财报后首个交易日股价却下跌。Argus 11 月 13 日的研究把经营改善归于先进逻辑、DRAM 和先进封装设备需求，维持买入，同时将目标价由 600 美元降至 550 美元。Summit Insights 同日的降级则把争论推向设备交付能力与晶圆厂…",
+          "cutoff": "2026-12-10",
+          "generated_at": "2026-12-10T02:12:04.628647+00:00",
           "historical_reconstruction": false,
           "versions": []
         }
@@ -1938,12 +1938,12 @@
           ]
         },
         "analysis": {
-          "status": "awaiting_market_evidence",
-          "path": null,
+          "status": "generated_review_pending",
+          "path": "database/AVGO/earnings/2026Q4/analysis/analysis.md",
           "source_packet": null,
-          "summary": "",
-          "cutoff": null,
-          "generated_at": null,
+          "summary": "Investing.com 的财报后报道把博通本季的关键变化概括为：AI 芯片销售加速，并推动下一季收入指引明显高于分析师共识。公司第四财季收入为 354.42 亿美元，调整后每股收益为 3.91 美元；美联社引用的 Zacks 共识分别为 348.6 亿美元和 3.82 美元。Axios也把当季业绩和下一季…",
+          "cutoff": "2026-12-10T10:10:54+08:00",
+          "generated_at": "2026-12-10T02:10:54+00:00",
           "historical_reconstruction": false,
           "versions": []
         }

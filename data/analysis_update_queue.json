@@ -1,37 +1,4 @@
 {
   "schema_version": 1,
-  "items": [
-    {
-      "ticker": "AMAT",
-      "quarter": "2026Q4",
-      "status": "awaiting_market_evidence",
-      "official_source_packet": null,
-      "release_evidence": {
-        "kind": "eps_result",
-        "path": "database/AMAT/earnings/2026Q4/eps-surprise.json",
-        "url": "https://www.marketbeat.com/stocks/NASDAQ/AMAT/earnings/"
-      },
-      "existing_analysis_preserved": false,
-      "required_evidence": [
-        "verified_official_release_facts",
-        "post_release_market_reporting_or_named_institutional_view"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "quarter": "2026Q4",
-      "status": "awaiting_market_evidence",
-      "official_source_packet": null,
-      "release_evidence": {
-        "kind": "eps_result",
-        "path": "database/AVGO/earnings/2026Q4/eps-surprise.json",
-        "url": "https://www.greenwichtime.com/business/article/broadcom-inc-fiscal-q4-earnings-snapshot-22573310.php"
-      },
-      "existing_analysis_preserved": false,
-      "required_evidence": [
-        "verified_official_release_facts",
-        "post_release_market_reporting_or_named_institutional_view"
-      ]
-    }
-  ]
+  "items": []
 }

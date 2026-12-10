@@ -888,5 +888,57 @@
       "snippet": "",
       "article_text": ""
     }
+  ],
+  "AVGO_2026Q4": [
+    {
+      "title": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
+      "url": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469",
+      "snippet": "Published December 9, 2026 at 4:22 PM ET, after results. Investing.com recorded shares up 2.85% in early after-hours trading and attributed the move to accelerating AI semiconductor sales and a $38.7 billion next-quarter revenue forecast above $36.98 billion consensus.",
+      "article_text": "The post-release report says fiscal Q4 revenue was $35.4 billion versus $34.9 billion expected, semiconductor solutions revenue rose 140% year over year and infrastructure software rose 28%. AI semiconductor sales reached $22.3 billion and management forecast $26 billion for fiscal 2027 Q1. It reports Q4 free cash flow of $13.3 billion versus $7.5 billion a year earlier, and a $20 billion share-repurchase authorization."
+    },
+    {
+      "title": "Broadcom (AVGO) Earnings Put AI Chips at 62.9% of Revenue",
+      "url": "https://www.stocktitan.net/articles/broadcom-q4-2026-earnings-ai-revenue",
+      "snippet": "Published December 9, 2026 at 4:22 PM EST, after results. Stock Titan calculates that AI semiconductor sales were 62.9% of group revenue and the fiscal 2027 Q1 AI sales forecast rises $3.7 billion sequentially against only a $3.3 billion increase in total revenue guidance.",
+      "article_text": "Stock Titan's post-release research interprets the guide as an implied $0.4 billion sequential fall in non-AI revenue. It highlights $13.34 billion quarterly free cash flow, no repurchases in fiscal Q4, and AI rack financing and lease-support commitments as points for future cash-flow verification."
+    },
+    {
+      "title": "Axios Closer: Nvidia just under the wire",
+      "url": "https://www.axios.com/newsletters/axios-closer-d12022aa-50a2-421b-aee4-1c2924fbf943",
+      "snippet": "Published December 9, 2026 after the Broadcom release. Axios says Broadcom's Q4 results beat expectations as AI chip sales rose 245% year over year and the current-quarter forecast also topped estimates.",
+      "article_text": "Axios's post-release news summary attributes the double beat to strong AI chip sales; it cites CNBC for the detailed earnings story."
+    },
+    {
+      "title": "Broadcom Inc.: Fiscal Q4 Earnings Snapshot",
+      "url": "https://www.greenwichtime.com/business/article/broadcom-inc-fiscal-q4-earnings-snapshot-22573310.php",
+      "snippet": "Associated Press, published December 9, 2026 after the release. Adjusted EPS was $3.91 versus a $3.82 Zacks Investment Research average of 12 analysts.",
+      "article_text": "AP/Zacks supplies a comparable adjusted EPS actual and consensus pair for the EPS surprise record; it does not provide a detailed market interpretation."
+    }
+  ],
+  "AMAT_2026Q4": [
+    {
+      "title": "Argus Market Update: AMAT attractive valuation after pullback (Jim Kelleher, November 13, 2026)",
+      "url": "https://public.fidelityresearch.com/NationalFinancialNet/Api/PDF?doctag=MU_100_20261113&feedID=1463&versionTag=48864MU#page=2",
+      "snippet": "Post-earnings Argus original report: maintained BUY while reducing its target from $600 to $550; raised FY2027 adjusted EPS estimate from $17.84 to $18.63. It ties growth and margins to leading-edge DRAM, logic, advanced packaging and a lower China share, while discussing sector valuation compression.",
+      "article_text": ""
+    },
+    {
+      "title": "Why is Applied Materials stock sliding today? (Investing.com, November 13, 2026, 10:15 ET)",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5026046",
+      "snippet": "Shares were down 6.1% in morning trading despite a revenue and adjusted-EPS beat and stronger next-quarter guide. Needham and JPMorgan cut targets but retained positive ratings; Summit Insights downgraded to Hold. The report discusses equipment-sector multiple compression and broad market pressure.",
+      "article_text": ""
+    },
+    {
+      "title": "Applied Materials earnings analysis: questions answered and next catalysts (Investing.com, November 13, 2026, 15:02 ET)",
+      "url": "https://www.investing.com/news/stock-market-news/applied-materials-earnings-analysis-questions-answered-and-next-catalysts-93CH-5026406",
+      "snippet": "At 14:53 ET, AMAT was down 3.46%. The article ties the beat to advanced logic, DRAM and packaging demand, cites an $11.1 billion revenue and $4.35 adjusted EPS next-quarter guidance midpoint above consensus, and identifies cleanroom capacity, China mix and valuation as the main disputes.",
+      "article_text": ""
+    },
+    {
+      "title": "Summit Insights downgrade after record quarter (TIKR, November 13, 2026)",
+      "url": "https://www.tikr.com/blog/applied-materials-is-47-off-its-high-summit-insights-downgraded-it-and-its-not-about-demand",
+      "snippet": "TIKR attributes a post-earnings Buy-to-Hold downgrade to Summit Insights analyst Kinngai Chan. The concern is limited cleanroom installation capacity and more 2027 equipment budget flowing toward ASML lithography rather than Applied Materials' etch and deposition tools; it does not dispute industry demand growth.",
+      "article_text": ""
+    }
   ]
 }

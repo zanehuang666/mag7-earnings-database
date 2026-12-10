@@ -1,0 +1,18 @@
+{
+  "status": "generated_review_pending",
+  "model": "Codex editorial",
+  "generated_at": "2026-12-10T02:12:04.628647+00:00",
+  "cutoff": "2026-12-10",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+    "https://public.fidelityresearch.com/NationalFinancialNet/Api/PDF?doctag=MU_100_20261113&feedID=1463&versionTag=48864MU#page=2",
+    "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5026046",
+    "https://www.investing.com/news/stock-market-news/applied-materials-earnings-analysis-questions-answered-and-next-catalysts-93CH-5026406",
+    "https://www.tikr.com/blog/applied-materials-is-47-off-its-high-summit-insights-downgraded-it-and-its-not-about-demand",
+    "https://247wallst.com/investing/2026/11/13/applied-materials-drops-6-despite-beat-and-raise-quarter-as-jpmorgan-and-goldman-sachs-cut-price-targets-kla-falls-6-lam-research-retreats-5/"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "e7333cf833afc9a40f3fd23508cb82e8d94bf5ff9e68e99ed183a019aa84f79f",
+  "output_sha256": "7b3f6b719ec7d5c09fa4cdf8dee7f14fbc645dec96893160555b6e7dbaceda9b",
+  "rewrite_version": "market-analysis-20261210-manual"
+}
