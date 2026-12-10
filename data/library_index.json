@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:32:03.989462+00:00",
+  "generated_at": "2026-12-10T06:08:51.750862+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -1918,7 +1918,7 @@
       "tier": 1,
       "quarter": "2026Q4",
       "date": "2026-12-09",
-      "date_basis": "filing_or_source_cutoff",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/AVGO/earnings/2026Q4",
       "html_path": "database/AVGO/html-research/output/overview.html",
@@ -1947,7 +1947,9 @@
           "historical_reconstruction": false,
           "versions": []
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
     },
     {
       "id": "library-crwv-2025q1",
@@ -5853,7 +5855,7 @@
       "tier": 1,
       "quarter": "2026Q3",
       "date": "2026-10-29",
-      "date_basis": "calendar",
+      "date_basis": "company_ir",
       "released": true,
       "folder": "database/SMSN/earnings/2026Q3",
       "html_path": "database/SMSN/html-research/output/overview.html",
@@ -5887,7 +5889,9 @@
             "database/SMSN/earnings/2026Q3/analysis/history/analysis-20261201T0411210301420000-source-limited-backup.md"
           ]
         }
-      }
+      },
+      "date_confidence": "reported",
+      "date_source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
     },
     {
       "id": "library-sndk-2025q1",
