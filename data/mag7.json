@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T04:31:46+00:00",
+  "generated_at": "2026-12-10T06:13:06+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -13282,25 +13282,24 @@
     "automatic": true,
     "schedule_timezone": "Asia/Shanghai",
     "schedule": [
-      "工作日 09:37",
-      "工作日 21:37",
-      "周末 09:37 心跳验证"
+      "每日 08:00",
+      "每日 21:00"
     ],
     "run": {
-      "trigger": "schedule",
-      "run_id": "48472462500",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/48472462500"
+      "trigger": "workflow_dispatch",
+      "run_id": "48485398849",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/48485398849"
     },
     "source_check": {
-      "checked_at": "2026-12-10T04:31:46+00:00",
+      "checked_at": "2026-12-10T06:13:06+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 3
     },
     "audit": {
-      "previous_generated_at": "2026-12-09T13:35:12+00:00",
-      "current_generated_at": "2026-12-10T04:31:46+00:00",
+      "previous_generated_at": "2026-12-10T04:31:46+00:00",
+      "current_generated_at": "2026-12-10T06:13:06+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
       "content_change_count": 0,
