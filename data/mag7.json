@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T06:27:41+00:00",
+  "generated_at": "2026-12-11T13:21:42+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -6089,57 +6089,6 @@
           }
         },
         {
-          "id": "aapl-2027-01-28",
-          "ticker": "AAPL",
-          "company": "Apple",
-          "date": "2027-01-28",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
-          "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
-          },
-          "ir_source": {
-            "label": "Apple IR",
-            "url": "https://investor.apple.com/"
-          },
-          "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 91
-          },
-          "date_range": {
-            "from": "2027-01-21",
-            "to": "2027-02-04"
-          },
-          "preview": {
-            "verdict": "Apple 财报前检查清单（简版）",
-            "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
-            "points": [
-              "iPhone 产品周期",
-              "服务收入",
-              "大中华区需求"
-            ],
-            "risks": [
-              "预计日期可能调整，应以公司 IR 最终公告为准",
-              "简版内容不代表完整卖方一致预期"
-            ]
-          },
-          "aftercheck": {
-            "verdict": "尚未发布，Analysis 将在财报后生成",
-            "summary": "当前仅保留结构化占位，不提前生成事后结论。",
-            "points": [
-              "iPhone 产品周期",
-              "服务收入",
-              "大中华区需求"
-            ],
-            "risks": [
-              "不得把预测写成已发生事实",
-              "等待正式结果和来源验证"
-            ]
-          }
-        },
-        {
           "id": "googl-2027-02-03",
           "ticker": "GOOGL",
           "company": "Alphabet",
@@ -6189,29 +6138,76 @@
           }
         },
         {
+          "id": "aapl-2027-02-04",
+          "ticker": "AAPL",
+          "company": "Apple",
+          "date": "2027-02-04",
+          "fiscal_period": "Dec/2026",
+          "status": "estimated",
+          "date_confidence": "estimated",
+          "source": {
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-04"
+          },
+          "ir_source": {
+            "label": "Apple IR",
+            "url": "https://investor.apple.com/"
+          },
+          "forecast": {
+            "eps": "$2.94",
+            "analyst_count": "10",
+            "session": "time-not-supplied"
+          },
+          "date_range": {},
+          "preview": {
+            "verdict": "Apple 财报前检查清单（简版）",
+            "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
+            "points": [
+              "iPhone 产品周期",
+              "服务收入",
+              "大中华区需求"
+            ],
+            "risks": [
+              "预计日期可能调整，应以公司 IR 最终公告为准",
+              "简版内容不代表完整卖方一致预期"
+            ]
+          },
+          "aftercheck": {
+            "verdict": "尚未发布，Analysis 将在财报后生成",
+            "summary": "当前仅保留结构化占位，不提前生成事后结论。",
+            "points": [
+              "iPhone 产品周期",
+              "服务收入",
+              "大中华区需求"
+            ],
+            "risks": [
+              "不得把预测写成已发生事实",
+              "等待正式结果和来源验证"
+            ]
+          }
+        },
+        {
           "id": "amzn-2027-02-04",
           "ticker": "AMZN",
           "company": "Amazon",
           "date": "2027-02-04",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
+          "fiscal_period": "Dec/2026",
+          "status": "estimated",
+          "date_confidence": "estimated",
           "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-04"
           },
           "ir_source": {
             "label": "Amazon IR",
             "url": "https://ir.aboutamazon.com/"
           },
           "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 91
+            "eps": "$2.47",
+            "analyst_count": "14",
+            "session": "time-not-supplied"
           },
-          "date_range": {
-            "from": "2027-01-28",
-            "to": "2027-02-11"
-          },
+          "date_range": {},
           "preview": {
             "verdict": "Amazon 财报前检查清单（简版）",
             "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
@@ -13271,8 +13267,8 @@
   },
   "sync": {
     "reported_count": 138,
-    "projected_count": 24,
-    "estimated_count": 4,
+    "projected_count": 22,
+    "estimated_count": 6,
     "confirmed_count": 0,
     "source": "Nasdaq public earnings endpoints",
     "errors": [],
@@ -13285,28 +13281,28 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "48728293821",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/48728293821"
+      "run_id": "48790630170",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/48790630170"
     },
     "source_check": {
-      "checked_at": "2026-12-11T06:27:41+00:00",
+      "checked_at": "2026-12-11T13:21:42+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
-      "future_observed": 4
+      "future_observed": 6
     },
     "audit": {
-      "previous_generated_at": "2026-12-10T06:33:17+00:00",
-      "current_generated_at": "2026-12-11T06:27:41+00:00",
-      "event_ids_added": 0,
-      "event_ids_removed": 0,
+      "previous_generated_at": "2026-12-11T06:27:41+00:00",
+      "current_generated_at": "2026-12-11T13:21:42+00:00",
+      "event_ids_added": 1,
+      "event_ids_removed": 1,
       "content_change_count": 6,
       "date_changes": [],
       "status_changes": [
         {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
+          "id": "amzn-2027-02-04",
+          "ticker": "AMZN",
+          "date": "2027-02-04",
           "fiscal_period": "Dec/2026",
           "from": "projected",
           "to": "estimated"
@@ -13314,53 +13310,51 @@
       ],
       "field_changes": [
         {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
+          "id": "amzn-2027-02-04",
+          "ticker": "AMZN",
+          "date": "2027-02-04",
           "field": "eps_forecast",
           "label": "EPS 预期",
           "from": null,
-          "to": "$3.11"
+          "to": "$2.47"
         },
         {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
+          "id": "amzn-2027-02-04",
+          "ticker": "AMZN",
+          "date": "2027-02-04",
           "field": "analyst_count",
           "label": "分析师数量",
           "from": null,
           "to": "14"
         },
         {
-          "id": "googl-2027-02-03",
-          "ticker": "GOOGL",
-          "date": "2027-02-03",
+          "id": "amzn-2027-02-04",
+          "ticker": "AMZN",
+          "date": "2027-02-04",
           "field": "session",
           "label": "发布时间段",
           "from": null,
           "to": "time-not-supplied"
-        },
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": "$8.14",
-          "to": "$8.12"
-        },
-        {
-          "id": "meta-2027-01-27",
-          "ticker": "META",
-          "date": "2027-01-27",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": "11",
-          "to": "12"
         }
       ],
-      "added_events": [],
-      "removed_events": [],
+      "added_events": [
+        {
+          "id": "aapl-2027-02-04",
+          "ticker": "AAPL",
+          "date": "2027-02-04",
+          "status": "estimated",
+          "fiscal_period": "Dec/2026"
+        }
+      ],
+      "removed_events": [
+        {
+          "id": "aapl-2027-01-28",
+          "ticker": "AAPL",
+          "date": "2027-01-28",
+          "status": "projected",
+          "fiscal_period": "Projected quarter +1"
+        }
+      ],
       "heartbeat_changed": true
     }
   },
