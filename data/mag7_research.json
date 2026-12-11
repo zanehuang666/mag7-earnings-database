@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "2026-10-04_V13",
-  "generated_at": "2026-12-10T06:33:18+00:00",
+  "generated_at": "2026-12-11T06:27:43+00:00",
   "coverage": {
     "from": "2024-01-01",
     "reported_events": 77,
@@ -21010,11 +21010,11 @@
       "date": "2027-01-27",
       "sample_role": "全量未来 Preview",
       "status": "estimated",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Meta · 2027-01-27 财报前 Preview",
         "verdict": "当前日期状态：Nasdaq 市场日历预计，等待公司 IR 确认。研究重点为广告展示量、价格和推荐效率、Family of Apps 用户参与度与利润率。",
-        "summary": "这是 Meta 下一次财报的确定性研究清单。日期状态由日历同步流程控制，不由模型判断；当前为“Nasdaq 市场日历预计，等待公司 IR 确认”。可获得的 EPS 一致预期为 $8.14，分析师样本为 11。在正式结果发布前，页面只展示需要核验的业务指标、市场关注点和风险，不提前生成 Analysis，也不把市场预计写成公司确认。",
+        "summary": "这是 Meta 下一次财报的确定性研究清单。日期状态由日历同步流程控制，不由模型判断；当前为“Nasdaq 市场日历预计，等待公司 IR 确认”。可获得的 EPS 一致预期为 $8.12，分析师样本为 12。在正式结果发布前，页面只展示需要核验的业务指标、市场关注点和风险，不提前生成 Analysis，也不把市场预计写成公司确认。",
         "summary_points": [
           {
             "title": "日期可信度",
@@ -21023,7 +21023,7 @@
           },
           {
             "title": "当前量化锚点",
-            "text": "EPS $8.14；分析师样本 11",
+            "text": "EPS $8.12；分析师样本 12",
             "tone": "neutral"
           },
           {
@@ -21058,7 +21058,7 @@
           },
           {
             "name": "EPS consensus",
-            "expectation": "$8.14",
+            "expectation": "$8.12",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21069,7 +21069,7 @@
           },
           {
             "name": "Analyst sample",
-            "expectation": "11",
+            "expectation": "12",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21170,7 +21170,7 @@
       "date": "2027-01-27",
       "sample_role": "全量未来 Preview",
       "status": "estimated",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Microsoft · 2027-01-27 财报前 Preview",
         "verdict": "当前日期状态：Nasdaq 市场日历预计，等待公司 IR 确认。研究重点为Azure 增速与 AI 工作负载构成、Microsoft Cloud 毛利率与资本开支。",
@@ -21330,7 +21330,7 @@
       "date": "2027-01-27",
       "sample_role": "全量未来 Preview",
       "status": "estimated",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Tesla · 2027-01-27 财报前 Preview",
         "verdict": "当前日期状态：Nasdaq 市场日历预计，等待公司 IR 确认。研究重点为汽车收入、交付量和平均售价、汽车毛利率、降价与成本下降。",
@@ -21490,7 +21490,7 @@
       "date": "2027-01-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Apple · 2027-01-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为iPhone 收入、产品组合与换机周期、Services 增速和毛利率。",
@@ -21646,24 +21646,24 @@
       "id": "googl-2027-02-03",
       "ticker": "GOOGL",
       "company": "Alphabet",
-      "period": "Projected quarter +1",
+      "period": "Dec/2026",
       "date": "2027-02-03",
       "sample_role": "全量未来 Preview",
-      "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "status": "estimated",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Alphabet · 2027-02-03 财报前 Preview",
-        "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Search 广告增长及 AI 对变现的影响、Google Cloud 增速与营业利润率。",
-        "summary": "这是 Alphabet 下一次财报的确定性研究清单。日期状态由日历同步流程控制，不由模型判断；当前为“依据历史披露节奏推算，属于低置信度日期区间”。可获得的 EPS 一致预期为 不可得（推算日期不生成 EPS 预期），分析师样本为 不适用。在正式结果发布前，页面只展示需要核验的业务指标、市场关注点和风险，不提前生成 Analysis，也不把市场预计写成公司确认。",
+        "verdict": "当前日期状态：Nasdaq 市场日历预计，等待公司 IR 确认。研究重点为Search 广告增长及 AI 对变现的影响、Google Cloud 增速与营业利润率。",
+        "summary": "这是 Alphabet 下一次财报的确定性研究清单。日期状态由日历同步流程控制，不由模型判断；当前为“Nasdaq 市场日历预计，等待公司 IR 确认”。可获得的 EPS 一致预期为 $3.11，分析师样本为 14。在正式结果发布前，页面只展示需要核验的业务指标、市场关注点和风险，不提前生成 Analysis，也不把市场预计写成公司确认。",
         "summary_points": [
           {
             "title": "日期可信度",
-            "text": "依据历史披露节奏推算，属于低置信度日期区间",
+            "text": "Nasdaq 市场日历预计，等待公司 IR 确认",
             "tone": "neutral"
           },
           {
             "title": "当前量化锚点",
-            "text": "EPS 不可得（推算日期不生成 EPS 预期）；分析师样本 不适用",
+            "text": "EPS $3.11；分析师样本 14",
             "tone": "neutral"
           },
           {
@@ -21676,7 +21676,7 @@
         "metrics": [
           {
             "name": "日期状态",
-            "expectation": "依据历史披露节奏推算，属于低置信度日期区间",
+            "expectation": "Nasdaq 市场日历预计，等待公司 IR 确认",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21687,7 +21687,7 @@
           },
           {
             "name": "日期 / 区间",
-            "expectation": "2027-01-27 至 2027-02-10",
+            "expectation": "2027-02-03",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21698,7 +21698,7 @@
           },
           {
             "name": "EPS consensus",
-            "expectation": "不可得（推算日期不生成 EPS 预期）",
+            "expectation": "$3.11",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21709,7 +21709,7 @@
           },
           {
             "name": "Analyst sample",
-            "expectation": "不适用",
+            "expectation": "14",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21720,7 +21720,7 @@
           },
           {
             "name": "Fiscal period",
-            "expectation": "Projected quarter +1",
+            "expectation": "Dec/2026",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21731,7 +21731,7 @@
           },
           {
             "name": "Release session",
-            "expectation": "发布时间未提供",
+            "expectation": "time-not-supplied",
             "actual": null,
             "delta": null,
             "assessment": null,
@@ -21810,7 +21810,7 @@
       "date": "2027-02-04",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Amazon · 2027-02-04 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为AWS 增速、积压订单与 AI 容量、北美及国际零售利润率。",
@@ -21970,7 +21970,7 @@
       "date": "2027-02-24",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "NVIDIA · 2027-02-24 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Data Center 增速和大型客户需求、Blackwell 等新品供给、交付与产品切换。",
@@ -22130,7 +22130,7 @@
       "date": "2027-04-21",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Tesla · 2027-04-21 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为汽车收入、交付量和平均售价、汽车毛利率、降价与成本下降。",
@@ -22290,7 +22290,7 @@
       "date": "2027-04-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Amazon · 2027-04-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为AWS 增速、积压订单与 AI 容量、北美及国际零售利润率。",
@@ -22450,7 +22450,7 @@
       "date": "2027-04-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Alphabet · 2027-04-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Search 广告增长及 AI 对变现的影响、Google Cloud 增速与营业利润率。",
@@ -22610,7 +22610,7 @@
       "date": "2027-04-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Meta · 2027-04-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为广告展示量、价格和推荐效率、Family of Apps 用户参与度与利润率。",
@@ -22770,7 +22770,7 @@
       "date": "2027-04-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Microsoft · 2027-04-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Azure 增速与 AI 工作负载构成、Microsoft Cloud 毛利率与资本开支。",
@@ -22930,7 +22930,7 @@
       "date": "2027-04-29",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Apple · 2027-04-29 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为iPhone 收入、产品组合与换机周期、Services 增速和毛利率。",
@@ -23090,7 +23090,7 @@
       "date": "2027-05-19",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "NVIDIA · 2027-05-19 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Data Center 增速和大型客户需求、Blackwell 等新品供给、交付与产品切换。",
@@ -23250,7 +23250,7 @@
       "date": "2027-07-21",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Alphabet · 2027-07-21 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Search 广告增长及 AI 对变现的影响、Google Cloud 增速与营业利润率。",
@@ -23410,7 +23410,7 @@
       "date": "2027-07-21",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Tesla · 2027-07-21 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为汽车收入、交付量和平均售价、汽车毛利率、降价与成本下降。",
@@ -23570,7 +23570,7 @@
       "date": "2027-07-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Meta · 2027-07-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为广告展示量、价格和推荐效率、Family of Apps 用户参与度与利润率。",
@@ -23730,7 +23730,7 @@
       "date": "2027-07-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Microsoft · 2027-07-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Azure 增速与 AI 工作负载构成、Microsoft Cloud 毛利率与资本开支。",
@@ -23890,7 +23890,7 @@
       "date": "2027-07-29",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Apple · 2027-07-29 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为iPhone 收入、产品组合与换机周期、Services 增速和毛利率。",
@@ -24050,7 +24050,7 @@
       "date": "2027-07-29",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Amazon · 2027-07-29 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为AWS 增速、积压订单与 AI 容量、北美及国际零售利润率。",
@@ -24210,7 +24210,7 @@
       "date": "2027-08-25",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "NVIDIA · 2027-08-25 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Data Center 增速和大型客户需求、Blackwell 等新品供给、交付与产品切换。",
@@ -24370,7 +24370,7 @@
       "date": "2027-10-20",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Meta · 2027-10-20 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为广告展示量、价格和推荐效率、Family of Apps 用户参与度与利润率。",
@@ -24530,7 +24530,7 @@
       "date": "2027-10-20",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Tesla · 2027-10-20 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为汽车收入、交付量和平均售价、汽车毛利率、降价与成本下降。",
@@ -24690,7 +24690,7 @@
       "date": "2027-10-27",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Alphabet · 2027-10-27 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Search 广告增长及 AI 对变现的影响、Google Cloud 增速与营业利润率。",
@@ -24850,7 +24850,7 @@
       "date": "2027-10-27",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Microsoft · 2027-10-27 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Azure 增速与 AI 工作负载构成、Microsoft Cloud 毛利率与资本开支。",
@@ -25010,7 +25010,7 @@
       "date": "2027-10-28",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Amazon · 2027-10-28 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为AWS 增速、积压订单与 AI 容量、北美及国际零售利润率。",
@@ -25170,7 +25170,7 @@
       "date": "2027-11-01",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "Apple · 2027-11-01 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为iPhone 收入、产品组合与换机周期、Services 增速和毛利率。",
@@ -25330,7 +25330,7 @@
       "date": "2027-11-16",
       "sample_role": "全量未来 Preview",
       "status": "projected",
-      "information_cutoff": "2026-12-10T06:33:18+00:00 · 自动日历快照",
+      "information_cutoff": "2026-12-11T06:27:43+00:00 · 自动日历快照",
       "preview": {
         "title": "NVIDIA · 2027-11-16 财报前 Preview",
         "verdict": "当前日期状态：依据历史披露节奏推算，属于低置信度日期区间。研究重点为Data Center 增速和大型客户需求、Blackwell 等新品供给、交付与产品切换。",
@@ -25885,8 +25885,8 @@
       "type": "calendar"
     },
     "calendar_googl_2027_02_03": {
-      "label": "Historical cadence projection",
-      "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制",
+      "label": "Nasdaq earnings calendar",
+      "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-03",
       "type": "calendar"
     },
     "calendar_amzn_2027_02_04": {
