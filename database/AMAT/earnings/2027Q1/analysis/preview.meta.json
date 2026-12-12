@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-12-12T06:27:33.427953+00:00",
+  "cutoff": "2026-12-11T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "2ade415cfcecf46640e380e9f09535e76e9c10a8c16e195ee214a6e3782670bc",
+  "output_sha256": "b0a5d6f0f7d71ebaad28f69b720602136b9c26b75fd8e2ee7fdcd51066fdb53c"
+}

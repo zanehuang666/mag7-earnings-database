@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:21:58.281151+00:00",
+  "generated_at": "2026-12-12T06:27:34.519418+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -734,6 +734,40 @@
           "summary": "应用材料本季营收、调整后每股收益及下一季指引均超过一致预期，财报后首个交易日股价却下跌。Argus 11 月 13 日的研究把经营改善归于先进逻辑、DRAM 和先进封装设备需求，维持买入，同时将目标价由 600 美元降至 550 美元。Summit Insights 同日的降级则把争论推向设备交付能力与晶圆厂…",
           "cutoff": "2026-12-10",
           "generated_at": "2026-12-10T02:12:04.628647+00:00",
+          "historical_reconstruction": false,
+          "versions": []
+        }
+      }
+    },
+    {
+      "id": "library-amat-2027q1",
+      "ticker": "AMAT",
+      "company": "Applied Materials",
+      "tier": 2,
+      "quarter": "2027Q1",
+      "date": null,
+      "date_basis": "filing_or_source_cutoff",
+      "released": false,
+      "folder": "database/AMAT/earnings/2027Q1",
+      "html_path": "database/AMAT/html-research/output/overview.html",
+      "stages": {
+        "preview": {
+          "status": "source_limited_deterministic",
+          "path": "database/AMAT/earnings/2027Q1/analysis/preview.md",
+          "source_packet": "database/AMAT/earnings/2027Q1/materials/preview.json",
+          "summary": "资料截止：2026-12-11T23:59:59Z。以下仅根据公司或监管原件可确认的项目整理。",
+          "cutoff": "2026-12-11T23:59:59Z",
+          "generated_at": "2026-12-12T06:27:33.427953+00:00",
+          "historical_reconstruction": false,
+          "versions": []
+        },
+        "analysis": {
+          "status": "unavailable",
+          "path": null,
+          "source_packet": null,
+          "summary": "",
+          "cutoff": null,
+          "generated_at": null,
           "historical_reconstruction": false,
           "versions": []
         }
