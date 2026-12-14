@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T11:22:01+00:00",
+  "generated_at": "2026-12-14T04:13:00+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -41,7 +41,7 @@
   "calendar": {
     "formal": {
       "label": "正式日历",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "message": "历史日期来自 Nasdaq 日历并由最近四季接口自动校准；未来日期明确标记为预计，最终以公司 IR 为准。",
       "events": [
         {
@@ -13281,19 +13281,19 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "49103007987",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/49103007987"
+      "run_id": "49210259820",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/49210259820"
     },
     "source_check": {
-      "checked_at": "2026-12-13T11:22:01+00:00",
+      "checked_at": "2026-12-14T04:13:00+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 6
     },
     "audit": {
-      "previous_generated_at": "2026-12-13T05:08:19+00:00",
-      "current_generated_at": "2026-12-13T11:22:01+00:00",
+      "previous_generated_at": "2026-12-13T11:22:01+00:00",
+      "current_generated_at": "2026-12-14T04:13:00+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
       "content_change_count": 0,
