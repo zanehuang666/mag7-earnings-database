@@ -6,7 +6,7 @@
 
 GitHub Actions 每天北京时间 **08:00 和 21:00** 启动 `sync-data.yml`（GitHub 排队可能使实际开始时间稍晚）。它先采集 SEC 8-K Item 2.02 业绩附件、10-Q／10-K 和可定位的公司 IR 公告，只有确认真实业绩稿及公司季度后才将日历改为 `reported`；发布日期来自业绩稿／8-K 的事件日期，改期时删除旧事件键。来源日期不明确的公司写入 `data/calendar_update_queue.json`。
 
-`sync-watchdog.yml` 在 08:17、08:47、21:17 和 21:47 检查主任务是否排队、运行或成功；缺跑或已失败才补发一次 `workflow_dispatch`。每次同步的 Actions 摘要列出 Analysis、EPS、HTML 的完成状态，未完成项显示警告。GitHub Actions 的成功只表示同步程序运行完毕，季度是否完整以 `data/quarterly_auto_update.json` 为准。
+`sync-watchdog.yml` 在 08:17、08:47、21:17 和 21:47 检查主任务是否排队、运行或成功；缺跑或已失败才补发一次 `workflow_dispatch`。补发的同步完成后显式启动 Pages 部署；正常定时同步仍由 `workflow_run` 部署。每次同步的 Actions 摘要列出 Analysis、EPS、HTML 的完成状态，未完成项显示警告。GitHub Actions 的成功只表示同步程序运行完毕，季度是否完整以 `data/quarterly_auto_update.json` 为准。
 
 自 2026-12-10 起新发布的季度进入 `data/quarterly_auto_update.json`，自动重试三项更新：
 

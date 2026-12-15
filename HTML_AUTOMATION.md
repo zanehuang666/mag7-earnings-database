@@ -6,7 +6,7 @@
 
 `.github/workflows/sync-data.yml` 每天北京时间 08:00 和 21:00 检查快照，依次执行：
 
-GitHub 定时任务可能延迟或漏跑。`.github/workflows/sync-watchdog.yml` 在北京时间 08:17、08:47、21:17 和 21:47 检查对应时段是否已有同步任务排队、运行或成功；若没有，则通过 `workflow_dispatch` 补跑。备用任务不会跳过来源和质量检查。若连备用任务也未触发，需在 GitHub Actions 核对运行记录并手动启动 `Sync earnings data`。
+GitHub 定时任务可能延迟或漏跑。`.github/workflows/sync-watchdog.yml` 在北京时间 08:17、08:47、21:17 和 21:47 检查对应时段是否已有同步任务排队、运行或成功；若没有，则通过 `workflow_dispatch` 补跑。备用任务不会跳过来源和质量检查；补跑成功后由同步工作流显式启动 Pages 部署。若连备用任务也未触发，需在 GitHub Actions 核对运行记录并手动启动 `Sync earnings data`。
 
 1. 从 SEC 及公司官网发现已发布财报，保存原件链接、日期和可核查资料包。2021—2024 年 SEC 摘要存入 `html-research/materials/official-filings/`，2025 年以来的季度资料存入 `earnings/`。
 2. 通过 `research-tools/generate_budgeted.py` 生成 Preview 草稿；费用计入 `data/generation_budget_2025_2026.json`。另由 `auto_market_analysis.py` 以财报后市场报道生成最新 Analysis，通过来源、结构和字数校验后才写入正式路径。人工稿或被人工修改的文件不会自动覆盖。

@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: earnings-database-sync
@@ -97,3 +98,8 @@ jobs:
           git add data/ database/ calendar.html RESEARCH_EXPANSION_INDEX.md
           git diff --cached --quiet || git commit -m 'data: refresh earnings snapshot'
           git push
+      - name: Deploy Pages after a dispatched sync
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main
