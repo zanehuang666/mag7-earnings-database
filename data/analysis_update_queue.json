@@ -436,20 +436,6 @@
       ]
     },
     {
-      "ticker": "ORCL",
-      "quarter": "2026Q2",
-      "status": "legacy_analysis_market_review_pending",
-      "official_source_packet": "database/ORCL/earnings/2026Q2/materials/analysis.json",
-      "release_evidence": {
-        "kind": "official_packet",
-        "path": "database/ORCL/earnings/2026Q2/materials/analysis.json"
-      },
-      "existing_analysis_preserved": true,
-      "required_evidence": [
-        "post_release_market_reporting_or_named_institutional_view"
-      ]
-    },
-    {
       "ticker": "SKHX",
       "quarter": "2026Q2",
       "status": "legacy_analysis_market_review_pending",
