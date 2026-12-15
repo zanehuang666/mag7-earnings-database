@@ -1,0 +1,24 @@
+{
+  "ticker": "ORCL",
+  "calendar_quarter": "2026Q4",
+  "fiscal_period": "FY2027Q2",
+  "period_end": "2026-11-30",
+  "release_date": "2026-12-14",
+  "cutoff": "2026-12-15",
+  "sources": [
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  ],
+  "facts": [
+    "Oracle released FY2027 Q2 results on 2026-12-14 for the quarter ended 2026-11-30.",
+    "Quarterly revenue USD 22,089 million, GAAP operating income USD 7,430 million, and non-GAAP diluted EPS USD 2.04.",
+    "Cloud Infrastructure USD 10,037 million; Cloud Applications USD 4,291 million; Software license USD 793 million; Software support USD 4,844 million; Hardware USD 723 million; Services USD 1,401 million. These offering categories reconcile to group revenue.",
+    "Operating cash flow USD 6,407 million; cash capital expenditures USD 30,825 million; company-reported free cash flow negative USD 24,418 million.",
+    "Remaining performance obligations USD 638 billion; new cloud infrastructure contracts total USD 42 billion.",
+    "FY2027 Q3 company guidance: total revenue growth 36%-40% in USD and total Cloud growth 75%-81% in USD; non-GAAP EPS USD 2.03-2.11. These are forecasts, not FY2027 Q2 actual results.",
+    "FY2027 Q2 reportable-segment Total Margin is pending the Form 10-Q; the earnings release's operating-expense categories are not a substitute for segment Total Margin."
+  ],
+  "official_release_confirmed": true,
+  "verification_status": "manual_verified",
+  "note": "Issuer and SEC earnings release checked against Oracle FY2027 Q2 supplemental offering and cash-flow tables. Market interpretation is sourced separately in analysis.md."
+}

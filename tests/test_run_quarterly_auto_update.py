@@ -1,4 +1,5 @@
 import importlib.util
+import hashlib
 import json
 import tempfile
 import unittest
@@ -19,6 +20,22 @@ def put(path, payload):
 
 
 class QuarterlyAutoUpdateTests(unittest.TestCase):
+    def test_manual_legacy_html_requires_matching_quarter_and_file_hash(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            MODULE.ROOT = Path(tmp)
+            output = MODULE.ROOT / "database/ORCL/html-research/output/overview.html"
+            output.parent.mkdir(parents=True)
+            output.write_text("<html>FY2027Q2</html>\n", encoding="utf-8")
+            digest = hashlib.sha256(output.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+            audit = {"calendar_quarter": "2026Q4", "source_url": "https://example.com/results",
+                     "has_group_revenue": True, "has_group_operating_profit": True,
+                     "html_sha256_lf": digest}
+            put(MODULE.ROOT / "data/legacy_html_period_audit.json", {"records": {"ORCL": audit}})
+            self.assertTrue(MODULE.manual_html_ready("ORCL", "2026Q4"))
+            self.assertFalse(MODULE.manual_html_ready("ORCL", "2027Q1"))
+            output.write_text("<html>changed</html>\n", encoding="utf-8")
+            self.assertFalse(MODULE.manual_html_ready("ORCL", "2026Q4"))
+
     def test_only_new_verified_release_enters_rolling_queue(self):
         with tempfile.TemporaryDirectory() as tmp:
             MODULE.ROOT = Path(tmp)

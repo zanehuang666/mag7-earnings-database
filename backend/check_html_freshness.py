@@ -87,7 +87,8 @@ def main():
                      "latest_official_packet": max(official_packets, default=(None, None))[1],
                      "latest_release_evidence": latest[1],
                      "latest_verified_html_quarter": legacy_audit.get("calendar_quarter") if legacy_verified else None,
-                     "manual_html_audit_at": manual_audit.get("verified_at") if legacy_verified else None,
+                    "manual_html_audit_at": (legacy_audit.get("verified_at") or manual_audit.get("verified_at"))
+                    if legacy_verified else None,
                      "pending_packets": [] if legacy_html and not legacy_verified else pending,
                      "auto_generated_html": bool(view.get("auto_generated_from_official_packets")),
                      "note": ("Embedded HTML manually checked; a changed file or newer release reopens review."

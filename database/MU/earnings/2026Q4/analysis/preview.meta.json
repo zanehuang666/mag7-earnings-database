@@ -1,9 +1,11 @@
 {
   "status": "generated_review_pending",
-  "source_digest": "9cc77cec579954e03543b6159f86f7a8da8c8c62233ce5bc4cbeec0beea9d2d2",
-  "cutoff": "2026-11-19T11:15:13.845836+00:00",
+  "source_digest": "f8370b5d28bfba06f33f42da4e7440d4adfbfbecd10b6e5e3ba121963e74e679",
+  "cutoff": "2026-12-15T03:50:50.983721+00:00",
   "generated_at": "2026-11-20T12:29:27.390405+00:00",
   "sources": [
-    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
-  ]
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+  ],
+  "date_source_updated_at": "2026-12-15T03:50:50.983721+00:00"
 }

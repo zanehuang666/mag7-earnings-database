@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:45:57.019105+00:00",
+  "generated_at": "2026-12-15T03:54:40.754163+00:00",
   "events": {
     "avgo-2026-12-09": {
       "ticker": "AVGO",
@@ -38,26 +38,26 @@
           "historical_reconstruction": false
         },
         "analysis": {
-          "status": "unavailable",
-          "path": null,
-          "source_packet": null,
-          "cutoff": null,
-          "source_digest": null,
+          "status": "manual_verified",
+          "path": "database/ORCL/earnings/2026Q4/analysis/analysis.md",
+          "source_packet": "database/ORCL/earnings/2026Q4/materials/analysis.json",
+          "cutoff": "2026-12-15T11:51:53+08:00",
+          "source_digest": "91a3ba52a51a5520200d5a49afef26b2afefa3729dd656271b46c7cfe847ec97",
           "historical_reconstruction": false
         }
       }
     },
-    "mu-2026-12-16": {
+    "mu-2026-12-17": {
       "ticker": "MU",
       "quarter": "2026Q4",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "stages": {
         "preview": {
           "status": "generated_review_pending",
           "path": "database/MU/earnings/2026Q4/analysis/preview.md",
           "source_packet": "database/MU/earnings/2026Q4/materials/preview.json",
-          "cutoff": "2026-11-19T11:15:13.845836+00:00",
-          "source_digest": "9cc77cec579954e03543b6159f86f7a8da8c8c62233ce5bc4cbeec0beea9d2d2",
+          "cutoff": "2026-12-15T03:50:50.983721+00:00",
+          "source_digest": "f8370b5d28bfba06f33f42da4e7440d4adfbfbecd10b6e5e3ba121963e74e679",
           "historical_reconstruction": false
         },
         "analysis": {

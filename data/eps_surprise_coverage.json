@@ -1,8 +1,8 @@
 {
   "scope_start": "2024-11-26",
-  "scope_end": "2026-12-09",
+  "scope_end": "2026-12-14",
   "companies": 23,
-  "records": 183,
+  "records": 184,
   "by_company": {
     "AAPL": 8,
     "AMAT": 8,
@@ -20,7 +20,7 @@
     "MU": 8,
     "NBIS": 7,
     "NVDA": 8,
-    "ORCL": 8,
+    "ORCL": 9,
     "SKHX": 8,
     "SMSN": 8,
     "SNDK": 8,

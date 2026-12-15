@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T12:05:45.731739+00:00",
+  "generated_at": "2026-12-15T03:54:48.451845+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -4391,13 +4391,13 @@
       }
     },
     {
-      "id": "mu-2026-12-16",
+      "id": "mu-2026-12-17",
       "ticker": "MU",
       "company": "Micron",
       "tier": 1,
       "quarter": "2026Q4",
-      "date": "2026-12-16",
-      "date_basis": "filing_or_source_cutoff",
+      "date": "2026-12-17",
+      "date_basis": "company_ir",
       "released": false,
       "folder": "database/MU/earnings/2026Q4",
       "html_path": "database/MU/html-research/output/overview.html",
@@ -4406,8 +4406,8 @@
           "status": "generated_review_pending",
           "path": "database/MU/earnings/2026Q4/analysis/preview.md",
           "source_packet": "database/MU/earnings/2026Q4/materials/preview.json",
-          "summary": "美光预计将于 2026 年 12 月 16 日左右发布 2027 财年第一季度（对应 2026 日历 Q4）财报。本预览仅依据美光于 2026 年 9 月 30 日披露的 2026 财年第四季度及全年业绩新闻稿 撰写。",
-          "cutoff": "2026-11-19T11:15:13.845836+00:00",
+          "summary": "美光已确认于 2026 年 12 月 17 日（美国时间；美光 IR 官方公告）发布 2027 财年第一季度（对应 2026 日历 Q4）财报。本预览仅依据美光于 2026 年 9 月 30 日披露的 2026 财年第四季度及全年业绩新闻稿 撰写。",
+          "cutoff": "2026-12-15T03:50:50.983721+00:00",
           "generated_at": "2026-11-20T12:29:27.390405+00:00",
           "historical_reconstruction": false,
           "versions": []
@@ -4422,7 +4422,9 @@
           "historical_reconstruction": false,
           "versions": []
         }
-      }
+      },
+      "date_confidence": "confirmed",
+      "date_source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
     },
     {
       "id": "library-nbis-2025q1",
@@ -5339,7 +5341,7 @@
       "quarter": "2026Q4",
       "date": "2026-12-14",
       "date_basis": "company_ir",
-      "released": false,
+      "released": true,
       "folder": "database/ORCL/earnings/2026Q4",
       "html_path": "database/ORCL/html-research/output/overview.html",
       "stages": {
@@ -5356,18 +5358,18 @@
           ]
         },
         "analysis": {
-          "status": "unavailable",
-          "path": null,
-          "source_packet": null,
-          "summary": "",
-          "cutoff": null,
-          "generated_at": null,
+          "status": "manual_verified",
+          "path": "database/ORCL/earnings/2026Q4/analysis/analysis.md",
+          "source_packet": "database/ORCL/earnings/2026Q4/materials/analysis.json",
+          "summary": "Reuters将本季概括为云收入和下一季指引强于预期，但合同积压与现金消耗仍牵制股价。Oracle 收入 220.89 亿美元，高于 LSEG 共识 213.2 亿美元；调整后每股收益 2.04 美元，高于 1.89 美元。OCI 收入升至 100.37 亿美元，同比增长 146%，说明新交付的数据中心容量已…",
+          "cutoff": "2026-12-15T11:51:53+08:00",
+          "generated_at": "2026-12-15T03:51:53Z",
           "historical_reconstruction": false,
           "versions": []
         }
       },
-      "date_confidence": "confirmed",
-      "date_source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+      "date_confidence": "reported",
+      "date_source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
     },
     {
       "id": "library-skhx-2025q1",

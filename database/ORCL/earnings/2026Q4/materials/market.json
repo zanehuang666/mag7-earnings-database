@@ -1,0 +1,37 @@
+{
+  "ticker": "ORCL",
+  "quarter": "2026Q4",
+  "release_date": "2026-12-14",
+  "articles": [
+    {
+      "publisher": "Reuters",
+      "title": "Oracle's contracted backlog falls despite $42 billion in new deals",
+      "url": "https://new.streetinsider.com/Reuters/Oracle%27s%2Bcontracted%2Bbacklog%2Bfalls%2Bdespite%2B%2442%2Bbillion%2Bin%2Bnew%2Bdeals/27470380.html",
+      "published_date": "2026-12-14"
+    },
+    {
+      "publisher": "TheStreet",
+      "title": "Oracle's Cloud Beat Comes With Backlog and Cash Flow Misses",
+      "url": "https://pro.thestreet.com/trade-ideas/oracles-cloud-beat-comes-with-backlog-and-cash-flow-misses-but-says-its-funded-through-fiscal-2030",
+      "published_date": "2026-12-14"
+    },
+    {
+      "publisher": "CNBC TV18",
+      "title": "Oracle Corp results beat expectations; Co sets timeline for return to cash flow positive",
+      "url": "https://www.tradingview.com/news/cnbctv:89ecba4ad094b:0/",
+      "published_date": "2026-12-14"
+    },
+    {
+      "publisher": "UOB Kay Hian",
+      "title": "Oracle Cloud Sales Surge; US Stocks Slide",
+      "url": "https://uobkh.com.sg/en/research/wealth-daily-15122026",
+      "published_date": "2026-12-15"
+    },
+    {
+      "publisher": "Axios",
+      "title": "Oracle's cloud beat",
+      "url": "https://www.axios.com/newsletters/axios-closer-51742b3c-86f0-49ec-b431-7d8b18d32288",
+      "published_date": "2026-12-14"
+    }
+  ]
+}

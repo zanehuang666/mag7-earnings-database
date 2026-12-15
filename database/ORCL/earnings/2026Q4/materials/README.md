@@ -12,3 +12,9 @@
 ### 来源
 
 - https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/
+
+## Analysis
+
+- 财报发布：2026-12-14（美国当地时间）；报告期：FY2027Q2，截至 2026-11-30。
+- 核实状态：manual_verified。
+- [官方财报事实](analysis.json) · [财报后市场报道](market.json) · [EPS 超预期](../eps-surprise.json) · [市场分析](../analysis/analysis.md)。

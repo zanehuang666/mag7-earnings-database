@@ -18,12 +18,13 @@
       "html_sha256_lf": "ee3f3fd9cbb9b5a0ba9725318c40f52b7d8793c6307f8963ad855ee4b0116384"
     },
     "ORCL": {
-      "calendar_quarter": "2026Q3",
-      "fiscal_label": "FY2027Q1",
-      "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+      "calendar_quarter": "2026Q4",
+      "fiscal_label": "FY2027Q2",
+      "verified_at": "2026-12-15",
+      "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
       "has_group_revenue": true,
       "has_group_operating_profit": true,
-      "html_sha256_lf": "c515355999681e2799cbb534ecdcbd41db6bb298a2fa965aabceb52f30af337f"
+      "html_sha256_lf": "1913be6daa2c4310ecb60047083c6e260312c8f5ca4492918427eac69953f082"
     },
     "SKHX": {
       "calendar_quarter": "2026Q3",

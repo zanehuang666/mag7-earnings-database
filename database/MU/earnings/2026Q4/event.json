@@ -1,9 +1,11 @@
 {
   "ticker": "MU",
   "quarter": "2026Q4",
-  "earnings_date": "2026-12-16",
+  "earnings_date": "2026-12-17",
   "stages": {
     "preview": "unavailable",
     "analysis": "unavailable"
-  }
+  },
+  "date_confidence": "confirmed",
+  "date_source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
 }

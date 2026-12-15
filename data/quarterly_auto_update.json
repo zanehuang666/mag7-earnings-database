@@ -2,5 +2,16 @@
   "schema_version": 1,
   "activation_date": "2026-12-10",
   "cursor": 0,
-  "items": []
+  "items": [
+    {
+      "ticker": "ORCL",
+      "quarter": "2026Q4",
+      "release_date": "2026-12-14",
+      "status": "complete",
+      "analysis": "complete",
+      "eps": "complete",
+      "html": "manual_verified",
+      "reasons": []
+    }
+  ]
 }

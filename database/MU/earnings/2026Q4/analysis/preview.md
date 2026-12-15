@@ -1,6 +1,6 @@
-# 美光（MU）2026 日历 Q4 财报预览（预计 2026-12-16 发布）
+# 美光（MU）2026 日历 Q4 财报预览（2026-12-17 发布，IR 已确认）
 
-美光预计将于 2026 年 12 月 16 日左右发布 2027 财年第一季度（对应 2026 日历 Q4）财报。本预览仅依据美光于 2026 年 9 月 30 日披露的 [2026 财年第四季度及全年业绩新闻稿](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) 撰写。
+美光已确认于 2026 年 12 月 17 日（美国时间；[美光 IR 官方公告](https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx)）发布 2027 财年第一季度（对应 2026 日历 Q4）财报。本预览仅依据美光于 2026 年 9 月 30 日披露的 [2026 财年第四季度及全年业绩新闻稿](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) 撰写。
 
 该新闻稿显示，美光 2026 财年第四季度及全年业绩均创历史新高；新闻稿表格中列示营收为 542.29 亿美元（表格单位：百万美元，对应期间需以原文为准）。新闻稿中“GAAP 毛利率”一项显示为 470.47 亿美元，该数值与营收规模比较明显异常，本稿在核实前不据其作任何结论。
 

@@ -2,10 +2,12 @@
   "ticker": "ORCL",
   "quarter": "2026Q4",
   "earnings_date": "2026-12-14",
-  "date_confidence": "confirmed",
-  "date_source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+  "date_confidence": "reported",
+  "date_source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+  "fiscal_period": "FY2027Q2",
+  "period_end": "2026-11-30",
   "stages": {
     "preview": "generated_review_pending",
-    "analysis": "unavailable"
+    "analysis": "manual_verified"
   }
 }

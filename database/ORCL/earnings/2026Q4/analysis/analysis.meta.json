@@ -1,0 +1,19 @@
+{
+  "status": "manual_verified",
+  "manual_reviewed_at": "2026-12-15",
+  "source_digest": "91a3ba52a51a5520200d5a49afef26b2afefa3729dd656271b46c7cfe847ec97",
+  "cutoff": "2026-12-15T11:51:53+08:00",
+  "generated_at": "2026-12-15T03:51:53Z",
+  "sources": [
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "https://new.streetinsider.com/Reuters/Oracle%27s%2Bcontracted%2Bbacklog%2Bfalls%2Bdespite%2B%2442%2Bbillion%2Bin%2Bnew%2Bdeals/27470380.html",
+    "https://pro.thestreet.com/trade-ideas/oracles-cloud-beat-comes-with-backlog-and-cash-flow-misses-but-says-its-funded-through-fiscal-2030",
+    "https://www.tradingview.com/news/cnbctv:89ecba4ad094b:0/",
+    "https://uobkh.com.sg/en/research/wealth-daily-15122026",
+    "https://www.axios.com/newsletters/axios-closer-51742b3c-86f0-49ec-b431-7d8b18d32288"
+  ],
+  "rewrite_version": "market-analysis-20261215-manual",
+  "model": "Codex editorial",
+  "output_sha256": "8efc3cd4440ce13438da5d16c2de699e01942db7dc53d4fbefee12c0c689a1fc"
+}

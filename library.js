@@ -93,10 +93,13 @@
     const info = coverage.get(ticker);
     if (info) {
       const labels = {diagnostic_draft: 'HTML 诊断草稿', periods_2021_onward_present: '已有 2021 年起期间数据',
+        legacy_html_verified_current: 'HTML 人工核验',
         html_exists_but_history_incomplete: 'HTML 历史数据待补', html_missing: 'HTML 待制作'};
       const note = document.createElement('div');
       note.className = 'library-coverage';
-      note.textContent = `${labels[info.status] || 'HTML 状态待核'} · 已录入 ${info.sourced_revenue_quarters || 0} 季集团营收原始值；分部和图表仍以页面标注为准。`;
+      note.textContent = info.status === 'legacy_html_verified_current'
+        ? `${labels[info.status]}至 ${info.last_period || '最新季度'}。`
+        : `${labels[info.status] || 'HTML 状态待核'} · 已录入 ${info.sourced_revenue_quarters || 0} 季集团营收原始值；分部和图表仍以页面标注为准。`;
       document.getElementById('companyReport').appendChild(note);
     }
     const update = updates.get(ticker);

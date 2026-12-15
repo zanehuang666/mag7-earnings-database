@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:05:45.909579+00:00",
+  "generated_at": "2026-12-15T04:00:22.384018+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -180,10 +180,10 @@
     {
       "ticker": "ORCL",
       "status": "legacy_html_verified_current",
-      "latest_official_packet": "database/ORCL/earnings/2026Q3/materials/analysis.json",
-      "latest_release_evidence": "database/ORCL/earnings/2026Q3/materials/analysis.json",
-      "latest_verified_html_quarter": "2026Q3",
-      "manual_html_audit_at": "2026-12-10",
+      "latest_official_packet": "database/ORCL/earnings/2026Q4/materials/analysis.json",
+      "latest_release_evidence": "database/ORCL/earnings/2026Q4/materials/analysis.json",
+      "latest_verified_html_quarter": "2026Q4",
+      "manual_html_audit_at": "2026-12-15",
       "pending_packets": [],
       "auto_generated_html": false,
       "note": "Embedded HTML manually checked; a changed file or newer release reopens review."

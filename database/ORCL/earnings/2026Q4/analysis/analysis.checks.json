@@ -1,0 +1,28 @@
+{
+  "version": "market-analysis-20261215-manual",
+  "english_outline": "Post-release reporting pairs a cloud and guidance beat with a backlog decline and large cash burn. OCI drove almost all revenue growth after early capacity delivery. Higher infrastructure cost compressed gross margin and increased financing pressure. After-hours gains narrowed. Test Q3 revenue, OCI capacity conversion, backlog cash conversion and the second-half cash-flow guide.",
+  "reader_questions": [
+    "EPS 的 2.04 美元实际和 1.89 美元预期是否来自同一 Reuters/LSEG 报道，超预期比例能否复算？",
+    "OCI 增量约占集团同比增量 99%，与云应用、软件业务及合并收入是否勾稽？季度资本开支与自由现金流是否同属 FY2027Q2？",
+    "盘后上涨 3.1% 和随后约 0.9% 是否都有时间语境？RPO 下降原因与一年内转化比例是否来自财报后资料，而非 Preview 推测？"
+  ],
+  "checks": [
+    "Reuters/LSEG 在同一篇 2026-12-14 财报后报道中给出调整后 EPS 实际 2.04、预期 1.89 美元；(2.04-1.89)/1.89 = 7.94%。Oracle SEC Exhibit 99.1 核对实际 2.04。",
+    "Oracle FY2027Q2 截至 2026-11-30：收入 22,089、OCI 10,037、云应用 4,291、GAAP 营业利润 7,430、经营现金流 6,407、现金资本开支 30,825、自由现金流 -24,418，单位均为百万美元；六项最细收入类别合计 22,089。",
+    "TheStreet 按 OCI 同比增加 5,958、集团增加 6,031 百万美元计算约 99% 的增量贡献，并引述季度资本开支与自由现金流的市场预测。",
+    "TheStreet 的 3.1% 为美东时间 2026-12-14 16:23 的早段盘后涨幅；CNBC TV18 后续观察约 0.9%；文中未写成次日收盘。",
+    "Reuters 引述 Zacks Investment Management 策略师及 Oracle CFO 对 RPO 回落的解释；当季 6380 亿美元、前季 6640 亿美元和未来一年约 15% 转化均可复核。"
+  ],
+  "source_urls": [
+    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "https://new.streetinsider.com/Reuters/Oracle%27s%2Bcontracted%2Bbacklog%2Bfalls%2Bdespite%2B%2442%2Bbillion%2Bin%2Bnew%2Bdeals/27470380.html",
+    "https://pro.thestreet.com/trade-ideas/oracles-cloud-beat-comes-with-backlog-and-cash-flow-misses-but-says-its-funded-through-fiscal-2030",
+    "https://www.tradingview.com/news/cnbctv:89ecba4ad094b:0/",
+    "https://uobkh.com.sg/en/research/wealth-daily-15122026",
+    "https://www.axios.com/newsletters/axios-closer-51742b3c-86f0-49ec-b431-7d8b18d32288"
+  ],
+  "verification_status": "manual_source_checked",
+  "model": "Codex editorial",
+  "body_han_characters": 932
+}

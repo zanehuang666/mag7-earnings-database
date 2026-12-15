@@ -123,6 +123,18 @@ def eps_ready(folder: Path, ticker: str, quarter: str, release_date: str) -> boo
     return True
 
 
+def manual_html_ready(ticker: str, quarter: str) -> bool:
+    """Accept a human-verified legacy report only while its audited bytes match."""
+    audit = load(ROOT / "data" / "legacy_html_period_audit.json").get("records", {}).get(ticker, {})
+    output = ROOT / "database" / ticker / "html-research" / "output" / "overview.html"
+    if (audit.get("calendar_quarter") != quarter or not output.exists()
+            or not audit.get("has_group_revenue") or not audit.get("has_group_operating_profit")
+            or not str(audit.get("source_url", "")).startswith("https://")):
+        return False
+    digest = hashlib.sha256(output.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+    return digest == audit.get("html_sha256_lf")
+
+
 def update_one(row: dict) -> dict:
     ticker, quarter = row["ticker"], row["quarter"]
     folder = ROOT / row["folder"]
@@ -134,12 +146,15 @@ def update_one(row: dict) -> dict:
 
     eps_run = component("update_eps_latest.py", "--ticker", ticker, "--quarter", quarter, timeout=90)
     market_run = component("auto_market_analysis.py", "--ticker", ticker, "--quarter", quarter, timeout=900)
-    candidate = component("html_quarter_candidate.py", "--ticker", ticker, "--quarter", quarter, timeout=90)
-    html = component("publish_latest_html.py", "--ticker", ticker, "--quarter", quarter,
-                     pending_code=2, timeout=180)
+    if manual_html_ready(ticker, quarter):
+        candidate, html = {}, {"status": "manual_verified"}
+    else:
+        candidate = component("html_quarter_candidate.py", "--ticker", ticker, "--quarter", quarter, timeout=90)
+        html = component("publish_latest_html.py", "--ticker", ticker, "--quarter", quarter,
+                         pending_code=2, timeout=180)
     analysis_ok = analysis_ready(folder)
     eps_ok = eps_ready(folder, ticker, quarter, row["date"])
-    html_ok = html.get("status") in {"published", "current"}
+    html_ok = html.get("status") in {"published", "current", "manual_verified"}
     reasons = []
     if not analysis_ok:
         market_rows = market_run.get("items", [])
