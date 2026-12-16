@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-12-16T06:21:56.227582+00:00",
+  "cutoff": "2026-12-15T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "49442415424e3023b75f32cd77d34752f974eb99dd5d0f96fd05a0d7ec289662",
+  "output_sha256": "ad5328eb5d7b404678a2b5cc29718747f3e28605f518e4c6aec6636531c285e8"
+}
