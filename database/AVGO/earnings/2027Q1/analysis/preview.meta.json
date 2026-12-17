@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-12-17T04:21:56.494029+00:00",
+  "cutoff": "2026-12-16T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "c805827b7c0edd11da083abe64e0975b806279d92fedb30f84a2d5fbdeaa8476",
+  "output_sha256": "4d4f583610a64532796be6b5ae3c1095d387aea7ba0667998d174264cd956e49"
+}

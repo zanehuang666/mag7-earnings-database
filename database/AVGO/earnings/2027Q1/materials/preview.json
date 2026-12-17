@@ -1,0 +1,17 @@
+{
+  "ticker": "AVGO",
+  "calendar_quarter": "2027Q1",
+  "cutoff": "2026-12-16T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+  ],
+  "facts": [
+    "Revenue: USD 106,531,000,000 (full fiscal year, not Q4 alone; 2025-11-03 to 2026-11-01; US GAAP tag RevenueFromContractWithCustomerExcludingAssessedTax).",
+    "Operating income: USD 54,742,000,000 (full fiscal year, not Q4 alone; 2025-11-03 to 2026-11-01; US GAAP tag OperatingIncomeLoss).",
+    "Net income: USD 45,466,000,000 (full fiscal year, not Q4 alone; 2025-11-03 to 2026-11-01; US GAAP tag ProfitLoss).",
+    "Operating cash flow: USD 47,239,000,000 (full fiscal year, not Q4 alone; 2025-11-03 to 2026-11-01; US GAAP tag NetCashProvidedByUsedInOperatingActivities)."
+  ],
+  "official_release_confirmed": false,
+  "verification_status": "official_filing_text_collected",
+  "note": "Forward preview using latest filed quarter; target release date awaits IR confirmation."
+}
