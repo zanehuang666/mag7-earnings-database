@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T10:24:32.603690+00:00",
+  "generated_at": "2026-12-18T17:59:37.054427+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -4459,6 +4459,40 @@
       },
       "date_confidence": "reported",
       "date_source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    },
+    {
+      "id": "library-mu-2027q1",
+      "ticker": "MU",
+      "company": "Micron",
+      "tier": 1,
+      "quarter": "2027Q1",
+      "date": null,
+      "date_basis": "filing_or_source_cutoff",
+      "released": false,
+      "folder": "database/MU/earnings/2027Q1",
+      "html_path": "database/MU/html-research/output/overview.html",
+      "stages": {
+        "preview": {
+          "status": "source_limited_deterministic",
+          "path": "database/MU/earnings/2027Q1/analysis/preview.md",
+          "source_packet": "database/MU/earnings/2027Q1/materials/preview.json",
+          "summary": "资料截止：2026-12-18T23:59:59Z。以下仅根据公司或监管原件可确认的项目整理。",
+          "cutoff": "2026-12-18T23:59:59Z",
+          "generated_at": "2026-12-18T17:59:32.535437+00:00",
+          "historical_reconstruction": false,
+          "versions": []
+        },
+        "analysis": {
+          "status": "unavailable",
+          "path": null,
+          "source_packet": null,
+          "summary": "",
+          "cutoff": null,
+          "generated_at": null,
+          "historical_reconstruction": false,
+          "versions": []
+        }
+      }
     },
     {
       "id": "library-nbis-2025q1",

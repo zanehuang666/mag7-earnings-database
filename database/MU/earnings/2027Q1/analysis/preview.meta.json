@@ -1,0 +1,12 @@
+{
+  "status": "source_limited_deterministic",
+  "model": null,
+  "generated_at": "2026-12-18T17:59:32.535437+00:00",
+  "cutoff": "2026-12-18T23:59:59Z",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  ],
+  "historical_reconstruction": false,
+  "source_digest": "928f454b5d0e9e643751dcd6c7bd8fe4e36517aba1580dffa7328ea63d10e1c0",
+  "output_sha256": "d67c8860f6c3a9efb4dc149638014843a9575303b5b8acdb04c2a07b14f03d17"
+}
