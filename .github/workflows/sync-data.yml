@@ -89,8 +89,6 @@ jobs:
           python -m unittest discover -s tests -p 'test_*.py'
           node tests/library_calendar.test.js
           git diff --check
-      - name: Surface incomplete quarterly updates
-        run: python backend/summarize_quarterly_auto_update.py
       - name: Commit public data changes
         run: |
           git config user.name 'earnings-database-bot'
@@ -102,3 +100,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy-pages.yml --ref main
+      - name: Alert if released-quarter content is incomplete
+        run: python backend/summarize_quarterly_auto_update.py --fail-on-pending

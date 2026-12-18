@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:43:11.593188+00:00",
+  "generated_at": "2026-12-18T10:20:57.412281+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -146,14 +146,12 @@
     },
     {
       "ticker": "MU",
-      "status": "needs_source_mapping",
+      "status": "current_or_source_limited",
       "latest_official_packet": "database/MU/earnings/2026Q4/materials/analysis.json",
       "latest_release_evidence": "database/MU/earnings/2026Q4/materials/analysis.json",
       "latest_verified_html_quarter": null,
       "manual_html_audit_at": null,
-      "pending_packets": [
-        "database/MU/earnings/2026Q4/materials/analysis.json"
-      ],
+      "pending_packets": [],
       "auto_generated_html": false,
       "note": "A period match does not certify chart completeness or source verification."
     },

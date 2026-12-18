@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:40:50.193286+00:00",
+  "generated_at": "2026-12-18T10:20:34.014639+00:00",
   "events": {
     "avgo-2026-12-09": {
       "ticker": "AVGO",
@@ -61,11 +61,11 @@
           "historical_reconstruction": false
         },
         "analysis": {
-          "status": "source_ready",
-          "path": null,
+          "status": "manual_verified",
+          "path": "database/MU/earnings/2026Q4/analysis/analysis.md",
           "source_packet": "database/MU/earnings/2026Q4/materials/analysis.json",
-          "cutoff": "2026-12-18T03:40:48.658443+00:00",
-          "source_digest": null,
+          "cutoff": "2026-12-18T18:11:33+08:00",
+          "source_digest": "f8965e4343cf03752e12f1463c492c8d33171cb46e6ad08987eb7b87eb312bb4",
           "historical_reconstruction": false
         }
       }

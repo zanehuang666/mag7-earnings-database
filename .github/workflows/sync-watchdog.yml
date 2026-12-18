@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Dispatch sync only if this slot has not run successfully
+      - name: Dispatch sync only if this slot has not reached publication
         uses: actions/github-script@v7
         with:
           script: |
@@ -42,7 +42,25 @@ jobs:
               core.info(`Sync already queued, running, or successful since ${slotStart.toISOString()}.`);
               return;
             }
-            core.warning(`No live or successful sync since ${slotStart.toISOString()}; dispatching recovery.`);
+            // The main sync marks incomplete quarterly research as failed only
+            // after committing verified data and dispatching Pages. That is an
+            // alert, not an infrastructure failure requiring another sync.
+            for (const run of slotRuns) {
+              try {
+                const { data: jobs } = await github.rest.actions.listJobsForWorkflowRun({
+                  owner, repo, run_id: run.id, per_page: 100
+                });
+                if (jobs.jobs.some(job => (job.steps || []).some(step =>
+                  step.name === 'Deploy Pages after sync' && step.conclusion === 'success'
+                ))) {
+                  core.info(`Sync ${run.id} reached Pages dispatch; content alert does not need a recovery run.`);
+                  return;
+                }
+              } catch (error) {
+                core.warning(`Could not inspect sync ${run.id} steps: ${error.message}`);
+              }
+            }
+            core.warning(`No live, successful, or published sync since ${slotStart.toISOString()}; dispatching recovery.`);
             await github.rest.actions.createWorkflowDispatch({
               owner, repo, workflow_id: 'sync-data.yml', ref: 'main'
             });

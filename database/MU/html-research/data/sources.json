@@ -1,7 +1,7 @@
 {
   "schema_version": "full-history-draft-v1",
   "company_id": "micron",
-  "updated_at": "2026-11-18",
+  "updated_at": "2026-12-18T10:15:04.326085+00:00",
   "records": [
     {
       "source_id": "release",
@@ -334,6 +334,24 @@
       "title": "Micron FY2026Q4 earnings deck",
       "url": "https://investors.micron.com/files/doc_financials/2026/q4/Q4-26-Earnings-Deck.pdf",
       "published_at": "2026-09-30",
+      "is_company_official": true
+    },
+    {
+      "source_id": "micron_release_FY2027Q1",
+      "publisher": "Micron Technology, Inc.",
+      "document_type": "SEC 8-K Exhibit 99.1 earnings release",
+      "title": "Micron FY2027Q1 earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "published_at": "2026-12-17",
+      "is_company_official": true
+    },
+    {
+      "source_id": "micron_deck_FY2027Q1",
+      "publisher": "Micron Technology, Inc.",
+      "document_type": "official earnings deck",
+      "title": "Micron FY2027Q1 earnings deck",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf",
+      "published_at": "2026-12-17",
       "is_company_official": true
     }
   ]

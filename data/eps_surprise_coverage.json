@@ -1,8 +1,8 @@
 {
   "scope_start": "2024-11-26",
-  "scope_end": "2026-12-14",
+  "scope_end": "2026-12-17",
   "companies": 23,
-  "records": 184,
+  "records": 185,
   "by_company": {
     "AAPL": 8,
     "AMAT": 8,
@@ -17,7 +17,7 @@
     "LRCX": 8,
     "META": 8,
     "MSFT": 8,
-    "MU": 8,
+    "MU": 9,
     "NBIS": 7,
     "NVDA": 8,
     "ORCL": 9,

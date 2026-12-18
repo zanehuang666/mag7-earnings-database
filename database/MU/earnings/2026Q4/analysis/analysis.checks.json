@@ -1,0 +1,28 @@
+{
+  "version": "market-analysis-20261218-manual",
+  "ok": true,
+  "official_sources_count": 2,
+  "market_sources_count": 4,
+  "chinese_characters": 968,
+  "english_outline": "Revenue, adjusted EPS and next-quarter guidance beat consensus, but shares fell after hours. Post-release reporting focused on a softer NAND tightness outlook, slower memory price gains and flat 87% gross margins as startup and other costs offset pricing. AI data-center sales, contracted HBM output and customer agreements support demand visibility. The next-quarter test is whether revenue growth converts into higher margins and cash flow.",
+  "reader_questions": [
+    "Are GAAP EPS and adjusted EPS distinguished when comparing the release with consensus?",
+    "Are DRAM/NAND pricing and 2027-2028 market-outlook changes attributed to post-release sources rather than the author's preview?",
+    "Are all after-hours share-price changes labeled by time, and do the data-center revenue, free-cash-flow and guidance figures use consistent USD units and fiscal/calendar quarters?"
+  ],
+  "checks": [
+    "Official FY2027Q1 release shows revenue $63.613bn, non-GAAP EPS $39.93 and GAAP EPS $41.19; Investing.com comparison uses adjusted EPS consensus $38.44, and ($39.93-$38.44)/$38.44 = 3.88%.",
+    "TheStreet's 2026-12-17 post-release updates connect NAND tightness revision, slower price gains and flat margin expectations with the after-hours decline; Nasdaq/MarketBeat's 20:13 ET report independently confirms management's call comments on costs and gross margin.",
+    "TheStreet records about -5.4% at 16:39 ET, about -6.8% at 21:15 ET and a roughly -8% intraperiod low; the report does not state a December 18 regular-session closing return.",
+    "Official business-unit revenues $20.909bn and $20.892bn sum to $41.801bn, or 65.7% of $63.613bn total; official adjusted free cash flow is $36.515bn and FY2027Q2 revenue guidance is $68.0bn +/- $1.5bn.",
+    "Official prepared remarks identify calendar-2027 HBM sellout, 29 strategic customer agreements and $172bn remaining performance obligations; FY2027 volume commitment exceeding 80% is separately attributed to the post-call Nasdaq/MarketBeat report."
+  ],
+  "source_urls": [
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+    "https://pro.thestreet.com/stock-market-today/2026-12-17",
+    "https://www.nasdaq.com/articles/what-micron-technology-mu-said-its-q1-earnings-call",
+    "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5020116"
+  ]
+}

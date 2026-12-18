@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T03:43:11.346500+00:00",
+  "generated_at": "2026-12-18T10:20:46.124161+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -4447,12 +4447,12 @@
           "versions": []
         },
         "analysis": {
-          "status": "awaiting_market_evidence",
-          "path": null,
+          "status": "manual_verified",
+          "path": "database/MU/earnings/2026Q4/analysis/analysis.md",
           "source_packet": "database/MU/earnings/2026Q4/materials/analysis.json",
-          "summary": "",
-          "cutoff": "2026-12-18T03:40:48.658443+00:00",
-          "generated_at": null,
+          "summary": "美光本季收入 636.13 亿美元、调整后每股收益 39.93 美元，均高于 Investing.com 记录的市场共识：621.6 亿美元和 38.44 美元，超出幅度分别为 2.34% 和 3.88%。下一季收入及盈利指引也高于共识，股价却在财报后盘后下跌。TheStreet 的财报后追踪将分歧归于 NA…",
+          "cutoff": "2026-12-18T18:11:33+08:00",
+          "generated_at": "2026-12-18T10:11:33Z",
           "historical_reconstruction": false,
           "versions": []
         }

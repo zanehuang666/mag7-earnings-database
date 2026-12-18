@@ -101,7 +101,11 @@ def api(model: str, system: str, user: dict, max_tokens=4000):
             with urllib.request.urlopen(req, timeout=200) as response:
                 return json.load(response)
         except urllib.error.HTTPError as exc:
-            if exc.code not in (429, 503) or attempt == 2:
+            if exc.code not in (429, 502, 503, 504) or attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
                 raise
             time.sleep(5 * (attempt + 1))
 

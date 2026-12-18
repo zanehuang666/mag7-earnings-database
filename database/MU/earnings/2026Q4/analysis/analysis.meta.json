@@ -1,0 +1,19 @@
+{
+  "status": "manual_verified",
+  "manual_reviewed_at": "2026-12-18",
+  "source_digest": "f8965e4343cf03752e12f1463c492c8d33171cb46e6ad08987eb7b87eb312bb4",
+  "cutoff": "2026-12-18T18:11:33+08:00",
+  "generated_at": "2026-12-18T10:11:33Z",
+  "sources": [
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+    "https://pro.thestreet.com/stock-market-today/2026-12-17",
+    "https://www.nasdaq.com/articles/what-micron-technology-mu-said-its-q1-earnings-call",
+    "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5020116"
+  ],
+  "rewrite_version": "market-analysis-20261218-manual",
+  "verification_status": "manual_source_checked",
+  "model": "Codex editorial",
+  "output_sha256": "a109a6f742cbeefe10b02a791b4a0944a0c4f62b0e5f374736ea0eee5a947d24"
+}

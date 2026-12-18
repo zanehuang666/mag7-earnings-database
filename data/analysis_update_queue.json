@@ -366,20 +366,6 @@
       ]
     },
     {
-      "ticker": "MU",
-      "quarter": "2026Q4",
-      "status": "awaiting_market_evidence",
-      "official_source_packet": "database/MU/earnings/2026Q4/materials/analysis.json",
-      "release_evidence": {
-        "kind": "official_packet",
-        "path": "database/MU/earnings/2026Q4/materials/analysis.json"
-      },
-      "existing_analysis_preserved": false,
-      "required_evidence": [
-        "post_release_market_reporting_or_named_institutional_view"
-      ]
-    },
-    {
       "ticker": "NBIS",
       "quarter": "2026Q2",
       "status": "legacy_analysis_market_review_pending",

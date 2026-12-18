@@ -17,15 +17,11 @@
       "ticker": "MU",
       "quarter": "2026Q4",
       "release_date": "2026-12-17",
-      "status": "pending",
-      "analysis": "pending",
-      "eps": "pending",
-      "html": "pending",
-      "reasons": [
-        "Analysis: <urlopen error [Errno 110] Connection timed out>",
-        "EPS: no_comparable_nasdaq_row",
-        "HTML: 2026Q4: reported quarter with period end is absent"
-      ]
+      "status": "complete",
+      "analysis": "complete",
+      "eps": "complete",
+      "html": "current",
+      "reasons": []
     }
   ]
 }

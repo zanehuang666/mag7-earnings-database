@@ -2,11 +2,14 @@
 
 import json
 import hashlib
+import io
 import sys
 import tempfile
 import unittest
+import urllib.error
 from datetime import date
 from pathlib import Path
+from unittest.mock import patch
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "research-tools"))
@@ -14,6 +17,17 @@ import auto_market_analysis as auto  # noqa: E402
 
 
 class AutoMarketAnalysisTests(unittest.TestCase):
+    def test_analysis_api_retries_a_transient_connection_timeout(self):
+        response = io.BytesIO(b'{"choices": [{"message": {"content": "ok"}}]}')
+        with patch.dict("os.environ", {"PARATERA_API_KEY": "test-key"}), \
+             patch.object(auto.writer.urllib.request, "urlopen",
+                          side_effect=[urllib.error.URLError(TimeoutError("temporary")), response]) as request, \
+             patch.object(auto.writer.time, "sleep") as pause:
+            result = auto.writer.api("test-model", "system", {"test": True})
+        self.assertEqual(result["choices"][0]["message"]["content"], "ok")
+        self.assertEqual(request.call_count, 2)
+        pause.assert_called_once_with(5)
+
     def test_pending_market_draft_can_retry_but_manual_edit_is_preserved(self):
         with tempfile.TemporaryDirectory() as temporary:
             folder = Path(temporary) / "database" / "AVGO" / "earnings" / "2026Q4"

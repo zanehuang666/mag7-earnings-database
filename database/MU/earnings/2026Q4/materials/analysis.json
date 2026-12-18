@@ -1,10 +1,43 @@
 {
   "ticker": "MU",
   "calendar_quarter": "2026Q4",
-  "cutoff": "2026-12-18T03:40:48.658443+00:00",
+  "cutoff": "2026-12-18T10:04:26+00:00",
   "release_date": "2026-12-17",
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+    "https://pro.thestreet.com/stock-market-today/2026-12-17",
+    "https://www.nasdaq.com/articles/what-micron-technology-mu-said-its-q1-earnings-call",
+    "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5020116"
+  ],
+  "market_consensus": {
+    "source": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+    "basis": "non-GAAP EPS and revenue",
+    "actual_eps_usd": 39.93,
+    "estimated_eps_usd": 38.44,
+    "eps_surprise_pct": 3.88,
+    "actual_revenue_billion_usd": 63.613,
+    "estimated_revenue_billion_usd": 62.16,
+    "revenue_surprise_pct": 2.34
+  },
+  "market_source_notes": [
+    {
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-17",
+      "published_at_et": "2026-12-17 16:42; updated 21:22",
+      "finding": "NAND 2027-2028 tightness outlook softened; margin expected around 87% for fiscal year; shares down 5.4% at 16:39 and 6.8% at 21:15 ET."
+    },
+    {
+      "url": "https://www.nasdaq.com/articles/what-micron-technology-mu-said-its-q1-earnings-call",
+      "published_at_et": "2026-12-17 20:13",
+      "finding": "Price gains offset by startup, material and incentive costs; over 80% of remaining FY2027 volume committed; NAND outlook revised."
+    },
+    {
+      "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5020116",
+      "published_at_et": "2026-12-17 18:54",
+      "finding": "Results beat consensus; after-hours reversal linked to margin sustainability and factory startup costs."
+    }
   ],
   "facts": [
     "Revenue $ 63,613 $ 54,229 $ 13,643 $ 63,613 $ 54,229 $ 13,643",

@@ -1,6 +1,6 @@
 {
   "scope": "HTML research from FY2021Q1 to latest officially published quarter",
-  "generated_at": "2026-12-18T03:43:11.509132+00:00",
+  "generated_at": "2026-12-18T10:20:53.634896+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -162,11 +162,11 @@
       "ticker": "MU",
       "tier": 1,
       "status": "periods_2021_onward_present",
-      "period_count": 24,
-      "sourced_revenue_quarters": 24,
+      "period_count": 25,
+      "sourced_revenue_quarters": 25,
       "research_status": "financial_history_draft",
       "first_period": "FY2021Q1",
-      "last_period": "FY2026Q4",
+      "last_period": "FY2027Q1",
       "html_path": "database/MU/html-research/output/overview.html",
       "note": "Period coverage alone does not validate chart values or source quality."
     },

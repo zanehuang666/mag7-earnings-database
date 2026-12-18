@@ -1,7 +1,7 @@
 {
   "schema_version": "full-history-draft-v1",
   "company_id": "micron",
-  "updated_at": "2026-11-18",
+  "updated_at": "2026-12-18T10:15:04.326085+00:00",
   "records": [
     {
       "guidance_id": "g:2027Q1",
@@ -52,6 +52,22 @@
       "currency": "USD",
       "comparability_status": "incomparable",
       "wording_basis_note": "扣政府激励后的净额指引；年度实际为现金购置毛额"
+    },
+    {
+      "guidance_id": "g:2027Q2",
+      "issued_at": "2026-12-17",
+      "source_id": "micron_release_FY2027Q1",
+      "locator": "Business Outlook, FQ2-27, revenue $68.0 billion ± $1.5 billion",
+      "target_period_id": "FY2027Q2",
+      "metric_id": "consolidated_revenue",
+      "original_wording": "$68.0 billion ± $1.5 billion",
+      "guidance_kind": "range",
+      "low": 66500,
+      "high": 69500,
+      "point": 68000,
+      "unit": "million",
+      "currency": "USD",
+      "comparability_status": "comparable"
     }
   ]
 }
