@@ -1,12 +1,4 @@
 {
-  "checked_at": "2026-12-18T03:40:50.039174+00:00",
-  "items": [
-    {
-      "ticker": "MU",
-      "quarter": "2026Q4",
-      "release_date": "2026-12-17",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-      "status": "official_release_discovered"
-    }
-  ]
+  "checked_at": "2026-12-18T10:24:10.600006+00:00",
+  "items": []
 }
