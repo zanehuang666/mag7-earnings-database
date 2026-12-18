@@ -1,4 +1,11 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "ticker": "MU",
+      "quarter": "2026Q4",
+      "reason": "no_comparable_nasdaq_row",
+      "official_release_source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    }
+  ]
 }

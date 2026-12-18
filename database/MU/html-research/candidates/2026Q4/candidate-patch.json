@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "ticker": "MU",
+  "earnings_quarter": "2026Q4",
+  "html_period": "2026Q4",
+  "status": "candidate_only",
+  "reason": "official release excerpts collected; structured segments and cash-flow topics require source review",
+  "source_packet": "database/MU/earnings/2026Q4/materials/analysis.json",
+  "patch": {
+    "sources": [
+      {
+        "source_id": "candidate_release_2026Q4",
+        "publisher": "MU",
+        "document_type": "issuer earnings release or SEC 8-K exhibit",
+        "title": "MU 2026Q4 official earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "published_at": "2026-12-17",
+        "is_company_official": true
+      }
+    ],
+    "periods": [],
+    "facts": [],
+    "classification": [],
+    "guidance": []
+  },
+  "review_evidence": [
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[0]",
+      "excerpt": "Revenue $ 63,613 $ 54,229 $ 13,643 $ 63,613 $ 54,229 $ 13,643"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[1]",
+      "excerpt": "Percent of revenue 86.7 % 86.8 % 56.0 % 87.0 % 87.0 % 56.8 %"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[2]",
+      "excerpt": "Operating income 52,763 43,751 6,136 53,177 44,636 6,419"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[3]",
+      "excerpt": "Percent of revenue 82.9 % 80.7 % 45.0 % 83.6 % 82.3 % 47.0 %"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[4]",
+      "excerpt": "Net income 47,211 37,701 5,240 45,895 38,304 5,478"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[6]",
+      "excerpt": "Adjusted free cash flow (2) $ 36,515"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[7]",
+      "excerpt": "Revenue $ 20,909 $ 16,283 $ 5,284"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[8]",
+      "excerpt": "Revenue $ 20,892 $ 18,002 $ 2,379"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[9]",
+      "excerpt": "Revenue $ 13,485 $ 13,114 $ 4,255"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[10]",
+      "excerpt": "Revenue $ 8,323 $ 6,824 $ 1,720"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[11]",
+      "excerpt": "FQ2-27 GAAP (1) Outlook Non-GAAP (2) Outlook"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[12]",
+      "excerpt": "Revenue $68.0 billion ± $1.5 billion $68.0 billion ± $1.5 billion"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[14]",
+      "excerpt": "Revenue $ 63,613 $ 54,229 $ 13,643"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[15]",
+      "excerpt": "Operating income 52,763 43,751 6,136"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[16]",
+      "excerpt": "Other non-operating income (expense), net 1,422 (42) (132)"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[17]",
+      "excerpt": "Net income $ 47,211 $ 37,701 $ 5,240"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[18]",
+      "excerpt": "Net income $ 47,211 $ 5,240"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[19]",
+      "excerpt": "GAAP operating income $ 52,763 $ 43,751 $ 6,136"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[20]",
+      "excerpt": "Non-GAAP operating income $ 53,177 $ 44,636 $ 6,419"
+    },
+    {
+      "source_id": "candidate_release_2026Q4",
+      "locator": "materials/analysis.json facts[21]",
+      "excerpt": "GAAP net income $ 47,211 $ 37,701 $ 5,240"
+    }
+  ],
+  "research_coverage": {
+    "source": "not_verified",
+    "business_classification": "not_verified",
+    "revenue": "not_verified",
+    "profit": "not_verified",
+    "cash_flow": "not_verified",
+    "guidance": "not_verified",
+    "quantity_price": "not_verified"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:14:13.222213+00:00",
+  "generated_at": "2026-12-18T03:43:11.346500+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -4432,7 +4432,7 @@
       "quarter": "2026Q4",
       "date": "2026-12-17",
       "date_basis": "company_ir",
-      "released": false,
+      "released": true,
       "folder": "database/MU/earnings/2026Q4",
       "html_path": "database/MU/html-research/output/overview.html",
       "stages": {
@@ -4447,18 +4447,18 @@
           "versions": []
         },
         "analysis": {
-          "status": "unavailable",
+          "status": "awaiting_market_evidence",
           "path": null,
-          "source_packet": null,
+          "source_packet": "database/MU/earnings/2026Q4/materials/analysis.json",
           "summary": "",
-          "cutoff": null,
+          "cutoff": "2026-12-18T03:40:48.658443+00:00",
           "generated_at": null,
           "historical_reconstruction": false,
           "versions": []
         }
       },
-      "date_confidence": "confirmed",
-      "date_source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      "date_confidence": "reported",
+      "date_source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
     },
     {
       "id": "library-nbis-2025q1",

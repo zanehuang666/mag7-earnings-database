@@ -1,4 +1,11 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "ticker": "MU",
+      "quarter": "2026Q4",
+      "status": "waiting",
+      "reason": "<urlopen error [Errno 110] Connection timed out>"
+    }
+  ]
 }
