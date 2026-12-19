@@ -98,6 +98,23 @@ class HtmlQuarterCandidateTests(unittest.TestCase):
             self.assertEqual(result["patch"]["sources"][0]["url"],
                              "https://www.sec.gov/Archives/edgar/data/1/ex991.htm")
 
+    def test_issuer_release_bootstraps_period_without_claiming_review(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root / "database/MU/earnings/2026Q4/materials"
+            folder.mkdir(parents=True)
+            (folder / "analysis.json").write_text(json.dumps({
+                "official_release_confirmed": True,
+                "verification_status": "sec_8k_earnings_exhibit_discovered",
+                "fiscal_period": "FY2027Q1", "period_end": "2026-12-03",
+                "sources": ["https://www.sec.gov/Archives/edgar/data/1/ex991.htm"],
+                "facts": ["Revenue $63.61 billion."]}), encoding="utf-8")
+            result = module.extract("MU", "2026Q4", root)
+            self.assertEqual(result["html_period"], "FY2027Q1")
+            self.assertEqual(result["patch"]["periods"][0]["quarter_end"], "2026-12-03")
+            self.assertEqual(result["patch"]["periods"][0]["research_coverage"]["revenue"]["status"],
+                             "not_verified")
+
 
 if __name__ == "__main__":
     unittest.main()

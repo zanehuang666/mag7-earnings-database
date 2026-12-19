@@ -58,6 +58,16 @@ def extract(ticker: str, quarter: str, root: Path = ROOT) -> dict:
             "title": f"{ticker} {quarter} official earnings release",
             "url": source, "published_at": packet.get("release_date") or event.get("earnings_date"),
             "is_company_official": True})
+        period_end = packet.get("period_end") or event.get("period_end")
+        fiscal = re.fullmatch(r"FY(20\d{2})Q([1-4])", period)
+        if fiscal and period_end:
+            result["patch"]["periods"].append({
+                "period_id": period, "fiscal_year": int(fiscal.group(1)),
+                "fiscal_quarter": int(fiscal.group(2)), "fiscal_label": period,
+                "quarter_end": period_end, "status": "reported",
+                "comparability_events": [],
+                "research_coverage": {topic: {"status": "not_verified", "source_ids": [source_id]}
+                                      for topic in TOPICS}})
         result["review_evidence"] = [
             {"source_id": source_id, "locator": f"materials/analysis.json facts[{index}]",
              "excerpt": " ".join(str(line).split())[:450]}

@@ -19,6 +19,13 @@ def put(path, payload):
 
 
 class DiscoverUsEarningsTest(unittest.TestCase):
+    def test_explicit_fiscal_period_and_end_are_captured_from_issuer_release(self):
+        release = ("Micron reports results for the first quarter of fiscal 2027, "
+                   "which ended December 3, 2026. Revenue was $63.61 billion.")
+        self.assertEqual(MODULE.fiscal_period_from_release(release, date(2026, 12, 17)),
+                         {"fiscal_period": "FY2027Q1", "period_end": "2026-12-03"})
+        self.assertEqual(MODULE.fiscal_period_from_release(release, date(2026, 9, 17)), {})
+
     def test_only_recent_item_202_and_unambiguous_quarter(self):
         submissions = {"filings": {"recent": {
             "form": ["8-K", "8-K", "8-K"], "items": ["2.02,9.01", "8.01", "2.02"],

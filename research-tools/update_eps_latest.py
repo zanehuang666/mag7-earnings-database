@@ -8,15 +8,18 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
+from bs4 import BeautifulSoup
 
 
 ROOT = Path(__file__).resolve().parents[1]
 QUEUE = Path("data/eps_update_queue.json")
 NASDAQ = "https://api.nasdaq.com/api/company/{ticker}/earnings-surprise"
+YAHOO = "https://finance.yahoo.com/quote/{ticker}/analysis/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; Mag7-Earnings-Radar/1.0; research demo)",
            "Accept": "application/json, text/plain, */*"}
 VALID_RESULTS = {"beat", "miss", "in_line"}
@@ -63,6 +66,60 @@ def fetch_nasdaq(ticker: str) -> dict:
         return json.load(response)
 
 
+def fetch_yahoo(ticker: str) -> str:
+    request = urllib.request.Request(YAHOO.format(ticker=ticker), headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return response.read(2_000_000).decode("utf-8", "replace")
+
+
+def select_yahoo_row(html: str, release_date: date, period_end: str | None,
+                     official_facts: list[str]) -> tuple[dict | None, str]:
+    """Accept one comparable Earnings History column backed by issuer EPS text."""
+    soup = BeautifulSoup(html, "html.parser")
+    heading = soup.find("h2", string=lambda value: value and "Earnings History" in value)
+    table = heading.find_next("table") if heading else None
+    if not table:
+        return None, "yahoo_earnings_history_absent"
+    headers = [cell.get_text(" ", strip=True) for cell in table.select("thead th")]
+    rows = {}
+    for tr in table.select("tbody tr"):
+        cells = [cell.get_text(" ", strip=True) for cell in tr.select("td")]
+        if len(cells) == len(headers):
+            rows[cells[0].lower()] = cells[1:]
+    estimates, actuals = rows.get("eps est."), rows.get("eps actual")
+    differences, surprises = rows.get("difference"), rows.get("surprise %")
+    if not estimates or not actuals or not differences or not surprises:
+        return None, "yahoo_eps_pair_absent"
+    try:
+        official_end = date.fromisoformat(period_end) if period_end else None
+    except ValueError:
+        return None, "invalid_official_period_end"
+    candidates = []
+    for index, label in enumerate(headers[1:]):
+        day = report_day(label)
+        actual, consensus = numeric(actuals[index]), numeric(estimates[index])
+        difference, percentage = numeric(differences[index]), numeric(surprises[index].rstrip("%"))
+        if not day or actual is None or consensus in (None, 0) or difference is None or percentage is None:
+            continue
+        if not 0 <= (release_date - day).days <= 90:
+            continue
+        if official_end and abs((official_end - day).days) > 10:
+            continue
+        computed = actual - consensus
+        if abs(computed - difference) > Decimal("0.05") or abs(computed / abs(consensus) * 100 - percentage) > Decimal("0.75"):
+            continue
+        eps_lines = [line for line in official_facts if re.search(r"EPS|earnings per share", line, re.I)]
+        if not any(re.search(r"(?<![\d.])" + re.escape(format(actual, "f")) + r"(?![\d.])", line)
+                   for line in eps_lines):
+            continue
+        candidates.append((day, actual, consensus))
+    if len(candidates) != 1:
+        return None, "yahoo_comparable_row_absent_or_ambiguous"
+    day, actual, consensus = candidates[0]
+    return {"source_date": day, "actual": actual, "consensus": consensus,
+            "source_period": day.isoformat(), "provider": "yahoo"}, "ok"
+
+
 def report_day(value: object) -> date | None:
     try:
         return datetime.strptime(str(value), "%m/%d/%Y").date()
@@ -102,16 +159,18 @@ def make_record(ticker: str, quarter: str, release_date: date, official_url: str
     actual, consensus = source["actual"], source["consensus"]
     difference = actual - consensus
     percentage = (difference / abs(consensus) * 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    yahoo = source.get("provider") == "yahoo"
     record = {"ticker": ticker, "quarter": quarter, "report_date": release_date.isoformat(),
               "source_reported_period": source.get("source_period"),
-              "source_period_type": "Nasdaq fiscal quarter end, mapped by report date",
-              "currency": "USD", "eps_basis": "Nasdaq EPS actual and consensus shown in the same earnings-surprise row",
+              "source_period_type": "Yahoo earnings-history period end, cross-checked with issuer" if yahoo else "Nasdaq fiscal quarter end, mapped by report date",
+              "currency": "USD", "eps_basis": "Yahoo Finance EPS actual and estimate shown in the same Earnings History column" if yahoo else "Nasdaq EPS actual and consensus shown in the same earnings-surprise row",
               "actual_eps": float(actual), "consensus_eps": float(consensus),
               "difference": float(difference), "surprise_pct": float(percentage),
               "result": "beat" if difference > 0 else "miss" if difference < 0 else "in_line",
-              "source_url": NASDAQ.format(ticker=ticker), "source_name": "Nasdaq earnings-surprise table",
+              "source_url": YAHOO.format(ticker=ticker) if yahoo else NASDAQ.format(ticker=ticker),
+              "source_name": "Yahoo Finance Earnings History" if yahoo else "Nasdaq earnings-surprise table",
               "supporting_source_urls": [official_url], "verified_at": checked_at.isoformat(),
-              "review_note": "Actual and consensus are from one Nasdaq row; issuer source verifies the release date and quarter."}
+              "review_note": "Actual and estimate are from one Yahoo column; issuer EPS and period end were cross-checked." if yahoo else "Actual and consensus are from one Nasdaq row; issuer source verifies the release date and quarter."}
     if source["source_date"] != release_date:
         record["eps_source_date"] = source["source_date"].isoformat()
         record["official_report_date_source_url"] = official_url
@@ -119,7 +178,8 @@ def make_record(ticker: str, quarter: str, release_date: date, official_url: str
 
 
 def update(root: Path = ROOT, *, today: date | None = None, ticker_only: str | None = None,
-           quarter_only: str | None = None, dry_run: bool = False, source=fetch_nasdaq) -> dict:
+           quarter_only: str | None = None, dry_run: bool = False,
+           source=fetch_nasdaq, fallback=fetch_yahoo) -> dict:
     today = today or date.today()
     known = {row["ticker"] for row in load(root / "data/library_index.json").get("companies", [])}
     created, pending = [], []
@@ -159,6 +219,14 @@ def update(root: Path = ROOT, *, today: date | None = None, ticker_only: str | N
             match, reason = select_row(source(ticker), release_date)
         except (OSError, ValueError, json.JSONDecodeError):
             match, reason = None, "nasdaq_source_unavailable"
+        if match is None:
+            try:
+                match, fallback_reason = select_yahoo_row(fallback(ticker), release_date,
+                    event.get("period_end") or packet.get("period_end"), packet.get("facts") or [])
+            except (OSError, ValueError):
+                fallback_reason = "yahoo_source_unavailable"
+            if match is None:
+                reason += "; " + fallback_reason
         if match is None:
             pending.append({"ticker": ticker, "quarter": quarter, "reason": reason,
                             "official_release_source": event["date_source"]})

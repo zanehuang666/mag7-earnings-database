@@ -54,8 +54,6 @@ def period_for(ticker: str, quarter: str, root: Path = ROOT) -> str:
     folder = root / "database" / ticker.upper() / "earnings" / quarter
     data = root / "database" / ticker.upper() / "html-research" / "data"
     periods = load(data / "periods.json", {}).get("records") or []
-    if not periods:
-        return quarter
     event = load(folder / "event.json", {})
     packet = load(folder / "materials" / "analysis.json", {})
     eps = load(folder / "eps-surprise.json", {})
@@ -63,6 +61,10 @@ def period_for(ticker: str, quarter: str, root: Path = ROOT) -> str:
     if explicit and any(row.get("period_id") == explicit for row in periods):
         return explicit
     period_end = event.get("period_end") or packet.get("period_end")
+    if explicit and period_end and re.fullmatch(r"FY20\d{2}Q[1-4]", explicit):
+        return explicit  # Correctly name a newly released quarter before its report data exists.
+    if not periods:
+        return quarter
     release = (packet.get("release_date") or event.get("release_date")
                or event.get("earnings_date") or eps.get("report_date"))
 

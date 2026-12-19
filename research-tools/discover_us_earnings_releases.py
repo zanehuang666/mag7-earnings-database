@@ -28,6 +28,7 @@ US_TICKERS = {"MSFT", "AAPL", "AMZN", "META", "GOOGL", "TSLA", "ORCL", "NVDA",
 RESULT_TERMS = re.compile(r"financial results|quarterly results|earnings release|results of operations", re.I)
 FACT_TERMS = re.compile(r"revenue|operating income|net income|earnings per|cash flow|capital expenditure|guidance|outlook|segment", re.I)
 MONTH_DATE = re.compile(r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d{2}\b", re.I)
+QUARTER_WORDS = {"first": 1, "second": 2, "third": 3, "fourth": 4}
 
 
 def get(url: str) -> str:
@@ -129,6 +130,32 @@ def relevant_facts(html: str) -> list[str]:
     return found
 
 
+def fiscal_period_from_release(html: str, reported: date) -> dict:
+    """Capture only an explicit fiscal quarter and quarter end in the issuer exhibit."""
+    text = " ".join(BeautifulSoup(html, "html.parser").get_text(" ", strip=True).split())[:3500]
+    year_match = re.search(r"\b(?:first|second|third|fourth) quarter of fiscal (20\d{2})\b", text, re.I)
+    if year_match:
+        nearby = text[max(0, year_match.start() - 15):year_match.end()]
+        word = re.search(r"first|second|third|fourth", nearby, re.I)
+        fiscal_quarter = QUARTER_WORDS[word.group().lower()] if word else None
+        fiscal_year = year_match.group(1)
+    else:
+        match = re.search(r"\bfiscal (?:Q([1-4])|(?:20\d{2}) (?:first|second|third|fourth))\s*(20\d{2})?", text, re.I)
+        if not match or not match.group(1) or not match.group(2):
+            return {}
+        fiscal_quarter, fiscal_year = int(match.group(1)), match.group(2)
+    end_match = re.search(r"\b(?:quarter|period|which)\s+ended\s+((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d{2})", text, re.I)
+    if not end_match or not fiscal_quarter:
+        return {}
+    try:
+        period_end = datetime.strptime(end_match.group(1).replace(",", ""), "%B %d %Y").date()
+    except ValueError:
+        return {}
+    if not 0 <= (reported - period_end).days <= 120:
+        return {}
+    return {"fiscal_period": f"FY{fiscal_year}Q{fiscal_quarter}", "period_end": period_end.isoformat()}
+
+
 def earnings_release_date(primary_html: str) -> date | None:
     text = " ".join(BeautifulSoup(primary_html, "html.parser").get_text(" ", strip=True).split())
     match = re.search(r"Item\s+2\.02\b", text, re.I)
@@ -197,6 +224,7 @@ def discover(ticker: str, cik: int, today: date, lookback: int, dry_run: bool) -
         if current.get("official_release_confirmed") and current.get("release_date"):
             continue
         facts = relevant_facts(exhibit_html)
+        fiscal = fiscal_period_from_release(exhibit_html, reported)
         if len(facts) < 3:
             output.append({"ticker": ticker, "quarter": quarter, "release_date": reported.isoformat(),
                            "source_url": exhibit, "status": "numeric_facts_review"})
@@ -209,6 +237,7 @@ def discover(ticker: str, cik: int, today: date, lookback: int, dry_run: bool) -
                        "sources": list(dict.fromkeys([*current.get("sources", []), exhibit])),
                        "earnings_release_excerpt_for_review": BeautifulSoup(
                            exhibit_html, "html.parser").get_text(" ", strip=True)[:15000]}
+            payload.update({key: value for key, value in fiscal.items() if not payload.get(key)})
         else:
             payload = {"ticker": ticker, "calendar_quarter": quarter,
                        "cutoff": datetime.now(timezone.utc).isoformat(), "release_date": reported.isoformat(),
@@ -216,6 +245,7 @@ def discover(ticker: str, cik: int, today: date, lookback: int, dry_run: bool) -
                        "verification_status": "sec_8k_earnings_exhibit_discovered",
                        "source_excerpt_for_review": BeautifulSoup(exhibit_html, "html.parser").get_text(" ", strip=True)[:15000],
                        "note": "SEC Item 2.02 earnings exhibit; extracted lines are source excerpts pending numeric audit."}
+            payload.update(fiscal)
         if not dry_run:
             save(target, payload)
         output.append({"ticker": ticker, "quarter": quarter, "release_date": reported.isoformat(),
