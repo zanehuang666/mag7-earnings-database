@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-26T04:16:07+00:00",
+  "generated_at": "2026-12-26T17:55:59+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -13281,35 +13281,25 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "51895446828",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/51895446828"
+      "run_id": "51985909322",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/51985909322"
     },
     "source_check": {
-      "checked_at": "2026-12-26T04:16:07+00:00",
+      "checked_at": "2026-12-26T17:55:59+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 6
     },
     "audit": {
-      "previous_generated_at": "2026-12-25T19:13:52+00:00",
-      "current_generated_at": "2026-12-26T04:16:07+00:00",
+      "previous_generated_at": "2026-12-26T04:16:07+00:00",
+      "current_generated_at": "2026-12-26T17:55:59+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 1,
+      "content_change_count": 0,
       "date_changes": [],
       "status_changes": [],
-      "field_changes": [
-        {
-          "id": "tsla-2027-01-27",
-          "ticker": "TSLA",
-          "date": "2027-01-27",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": "$0.24",
-          "to": "$0.25"
-        }
-      ],
+      "field_changes": [],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
