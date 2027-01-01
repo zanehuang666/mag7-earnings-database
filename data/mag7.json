@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T05:00:17+00:00",
+  "generated_at": "2027-01-01T20:41:23+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -13279,62 +13279,25 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "53091633651",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/53091633651"
+      "run_id": "53196682786",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/53196682786"
     },
     "source_check": {
-      "checked_at": "2027-01-01T05:00:17+00:00",
+      "checked_at": "2027-01-01T20:41:23+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
       "future_observed": 7
     },
     "audit": {
-      "previous_generated_at": "2026-12-31T20:26:02+00:00",
-      "current_generated_at": "2027-01-01T05:00:17+00:00",
+      "previous_generated_at": "2027-01-01T05:00:17+00:00",
+      "current_generated_at": "2027-01-01T20:41:23+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 4,
+      "content_change_count": 0,
       "date_changes": [],
-      "status_changes": [
-        {
-          "id": "nvda-2027-02-24",
-          "ticker": "NVDA",
-          "date": "2027-02-24",
-          "fiscal_period": "Jan/2027",
-          "from": "projected",
-          "to": "estimated"
-        }
-      ],
-      "field_changes": [
-        {
-          "id": "nvda-2027-02-24",
-          "ticker": "NVDA",
-          "date": "2027-02-24",
-          "field": "eps_forecast",
-          "label": "EPS 预期",
-          "from": null,
-          "to": "$2.87"
-        },
-        {
-          "id": "nvda-2027-02-24",
-          "ticker": "NVDA",
-          "date": "2027-02-24",
-          "field": "analyst_count",
-          "label": "分析师数量",
-          "from": null,
-          "to": "15"
-        },
-        {
-          "id": "nvda-2027-02-24",
-          "ticker": "NVDA",
-          "date": "2027-02-24",
-          "field": "session",
-          "label": "发布时间段",
-          "from": null,
-          "to": "time-not-supplied"
-        }
-      ],
+      "status_changes": [],
+      "field_changes": [],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
