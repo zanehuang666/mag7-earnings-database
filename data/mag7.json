@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T20:26:02+00:00",
+  "generated_at": "2027-01-01T05:00:17+00:00",
   "companies": [
     {
       "ticker": "MSFT",
@@ -41,7 +41,7 @@
   "calendar": {
     "formal": {
       "label": "正式日历",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "message": "历史日期来自 Nasdaq 日历并由最近四季接口自动校准；未来日期明确标记为预计，最终以公司 IR 为准。",
       "events": [
         {
@@ -6240,25 +6240,23 @@
           "ticker": "NVDA",
           "company": "NVIDIA",
           "date": "2027-02-24",
-          "fiscal_period": "Projected quarter +1",
-          "status": "projected",
-          "date_confidence": "projected",
+          "fiscal_period": "Jan/2027",
+          "status": "estimated",
+          "date_confidence": "estimated",
           "source": {
-            "label": "Historical cadence projection",
-            "url": "https://github.com/zanehuang666/mag7-earnings-radar#日期同步机制"
+            "label": "Nasdaq earnings calendar",
+            "url": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-24"
           },
           "ir_source": {
             "label": "NVIDIA IR",
             "url": "https://investor.nvidia.com/"
           },
           "forecast": {
-            "method": "same_quarter_plus_52_weeks",
-            "cadence_days_fallback": 91
+            "eps": "$2.87",
+            "analyst_count": "15",
+            "session": "time-not-supplied"
           },
-          "date_range": {
-            "from": "2027-02-17",
-            "to": "2027-03-03"
-          },
+          "date_range": {},
           "preview": {
             "verdict": "NVIDIA 财报前检查清单（简版）",
             "summary": "本阶段先验证日期与流程；研究内容将在下一阶段扩充。",
@@ -13267,8 +13265,8 @@
   },
   "sync": {
     "reported_count": 138,
-    "projected_count": 22,
-    "estimated_count": 6,
+    "projected_count": 21,
+    "estimated_count": 7,
     "confirmed_count": 0,
     "source": "Nasdaq public earnings endpoints",
     "errors": [],
@@ -13281,25 +13279,62 @@
     ],
     "run": {
       "trigger": "schedule",
-      "run_id": "53033015989",
-      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/53033015989"
+      "run_id": "53091633651",
+      "url": "https://github.com/zanehuang666/mag7-earnings-database/actions/runs/53091633651"
     },
     "source_check": {
-      "checked_at": "2026-12-31T20:26:02+00:00",
+      "checked_at": "2027-01-01T05:00:17+00:00",
       "provider": "Nasdaq public earnings endpoints",
       "successful": true,
       "reported_observed": 28,
-      "future_observed": 6
+      "future_observed": 7
     },
     "audit": {
-      "previous_generated_at": "2026-12-31T04:45:53+00:00",
-      "current_generated_at": "2026-12-31T20:26:02+00:00",
+      "previous_generated_at": "2026-12-31T20:26:02+00:00",
+      "current_generated_at": "2027-01-01T05:00:17+00:00",
       "event_ids_added": 0,
       "event_ids_removed": 0,
-      "content_change_count": 0,
+      "content_change_count": 4,
       "date_changes": [],
-      "status_changes": [],
-      "field_changes": [],
+      "status_changes": [
+        {
+          "id": "nvda-2027-02-24",
+          "ticker": "NVDA",
+          "date": "2027-02-24",
+          "fiscal_period": "Jan/2027",
+          "from": "projected",
+          "to": "estimated"
+        }
+      ],
+      "field_changes": [
+        {
+          "id": "nvda-2027-02-24",
+          "ticker": "NVDA",
+          "date": "2027-02-24",
+          "field": "eps_forecast",
+          "label": "EPS 预期",
+          "from": null,
+          "to": "$2.87"
+        },
+        {
+          "id": "nvda-2027-02-24",
+          "ticker": "NVDA",
+          "date": "2027-02-24",
+          "field": "analyst_count",
+          "label": "分析师数量",
+          "from": null,
+          "to": "15"
+        },
+        {
+          "id": "nvda-2027-02-24",
+          "ticker": "NVDA",
+          "date": "2027-02-24",
+          "field": "session",
+          "label": "发布时间段",
+          "from": null,
+          "to": "time-not-supplied"
+        }
+      ],
       "added_events": [],
       "removed_events": [],
       "heartbeat_changed": true
